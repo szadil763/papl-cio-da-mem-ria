@@ -25,6 +25,12 @@
   --facil-fundo: #e2f2e5;
   --sombra: 0 1px 2px rgb(0 0 0 / .06), 0 6px 18px rgb(0 0 0 / .05);
   --fx-fogo: #c2410c;
+  --ramo-1: #b42318;
+  --ramo-2: #9a5b00;
+  --ramo-3: #0f6b5c;
+  --ramo-4: #175cd3;
+  --ramo-5: #7a2eb8;
+  --ramo-6: #4d5b0a;
   --fx-brasa: rgb(255 120 30 / .55);
   --fx-gelo: #0369a1;
   --fx-neon: #a21caf;
@@ -62,6 +68,12 @@
     --facil-fundo: #1a3323;
     --sombra: 0 1px 2px rgb(0 0 0 / .4);
     --fx-fogo: #ff8a3d;
+    --ramo-1: #ff8f86;
+    --ramo-2: #f1c46e;
+    --ramo-3: #5cc9b0;
+    --ramo-4: #84b4ff;
+    --ramo-5: #d4a2ff;
+    --ramo-6: #c3d46a;
     --fx-brasa: rgb(255 120 30 / .6);
     --fx-gelo: #7cc8ff;
     --fx-neon: #f0abfc;
@@ -93,6 +105,12 @@
   --facil-fundo: #1a3323;
   --sombra: 0 1px 2px rgb(0 0 0 / .4);
   --fx-fogo: #ff8a3d;
+  --ramo-1: #ff8f86;
+  --ramo-2: #f1c46e;
+  --ramo-3: #5cc9b0;
+  --ramo-4: #84b4ff;
+  --ramo-5: #d4a2ff;
+  --ramo-6: #c3d46a;
   --fx-brasa: rgb(255 120 30 / .6);
   --fx-gelo: #7cc8ff;
   --fx-neon: #f0abfc;
@@ -169,7 +187,7 @@ a { color: var(--destaque-forte); }
 
 .navegacao {
   position: fixed; inset: auto 0 0 0; z-index: 20;
-  display: grid; grid-template-columns: repeat(4, 1fr);
+  display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
   height: calc(var(--altura-nav) + env(safe-area-inset-bottom));
   padding-bottom: env(safe-area-inset-bottom);
   background: var(--superficie);
@@ -183,7 +201,7 @@ a { color: var(--destaque-forte); }
 }
 .navegacao a[aria-current="page"] { color: var(--destaque-forte) !important; }
 .navegacao a[aria-current="page"] svg {
-  background: var(--destaque-suave); border-radius: 999px; padding: 2px 14px; box-sizing: content-box;
+  background: var(--destaque-suave); border-radius: 999px; padding: 2px 10px; box-sizing: content-box;
 }
 .navegacao a:focus-visible { outline-offset: -4px; }
 
@@ -529,6 +547,53 @@ progress::-moz-progress-bar { background: var(--destaque); border-radius: 999px;
   .filme-locus { font-size: 3rem; }
   .filme-cena { font-size: 1.5rem; }
 }
+
+/* ---------- Mapas mentais ----------
+   Árvore recolhível; cada ramo principal tem sua cor (--cor). */
+
+[data-cor="1"] { --cor: var(--ramo-1); }
+[data-cor="2"] { --cor: var(--ramo-2); }
+[data-cor="3"] { --cor: var(--ramo-3); }
+[data-cor="4"] { --cor: var(--ramo-4); }
+[data-cor="5"] { --cor: var(--ramo-5); }
+[data-cor="6"] { --cor: var(--ramo-6); }
+
+.trilha-ramos li + li::before { content: none; }
+.trilha-ramos span { border-left: 4px solid var(--cor); border-radius: 6px; }
+
+.mapa-mental { margin-top: 1rem; }
+.mapa-centro {
+  display: inline-block; margin: 0 0 .5rem; padding: .6rem 1rem;
+  font-family: var(--serif); font-size: 1.25rem; font-weight: 700; line-height: 1.2;
+  background: var(--texto); color: var(--fundo); border-radius: 999px;
+}
+.mapa-arvore, .mapa-filhos { list-style: none; margin: 0; padding: 0; }
+.mapa-arvore { display: grid; gap: .5rem; border-left: 3px solid var(--borda); margin-left: 1.1rem; padding-left: .75rem; }
+.mapa-no.nivel-1 > details {
+  background: var(--superficie); border: 1px solid var(--borda); border-left: 6px solid var(--cor);
+  border-radius: var(--raio-p); padding: 0 .75rem;
+}
+.mapa-no summary {
+  display: flex; align-items: center; justify-content: space-between; gap: .75rem;
+  min-height: 44px; cursor: pointer; list-style: none;
+}
+.mapa-no summary::-webkit-details-marker { display: none; }
+.mapa-no summary::before {
+  content: "▸"; color: var(--cor); font-size: .9rem; transition: transform .15s; flex: none;
+}
+.mapa-no details[open] > summary::before { transform: rotate(90deg); }
+.mapa-texto { flex: 1; min-width: 0; font-weight: 650; }
+.nivel-1 > details > summary .mapa-texto { color: var(--cor); font-size: 1.1rem; font-weight: 750; }
+.mapa-conta { flex: none; color: var(--texto-suave); font-size: .82rem; font-weight: 600; }
+.mapa-filhos { display: grid; gap: .1rem; padding: 0 0 .5rem 1rem; border-left: 2px solid var(--cor); margin-left: .3rem; }
+.mapa-no.nivel-2 > details > summary { min-height: 40px; }
+.mapa-folha {
+  position: relative; padding: .3rem 0 .3rem .75rem; font-size: .95rem; color: var(--texto);
+}
+.mapa-folha::before {
+  content: ""; position: absolute; left: -1rem; top: 1.05em; width: 1.4rem; border-top: 2px solid var(--cor); opacity: .6;
+}
+.mapa-acoes { display: flex; flex-wrap: wrap; gap: 0 1rem; padding-left: 1rem; }
 
 /* ---------- Diálogo ---------- */
 
