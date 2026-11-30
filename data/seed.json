@@ -1,0 +1,116 @@
+{
+  "versao": 1,
+  "palacios": [
+    {
+      "id": "palacio-oficina",
+      "nome": "Minha oficina",
+      "criadoEm": null,
+      "fotoURL": null,
+      "loci": [
+        { "id": "locus-porta", "ordem": 1, "nome": "porta" },
+        { "id": "locus-quadro-de-luz", "ordem": 2, "nome": "quadro de luz" },
+        { "id": "locus-bancada", "ordem": 3, "nome": "bancada" },
+        { "id": "locus-laser-cnc", "ordem": 4, "nome": "laser CNC" },
+        { "id": "locus-pc-lightburn", "ordem": 5, "nome": "PC do LightBurn" },
+        { "id": "locus-impressora-3d", "ordem": 6, "nome": "impressora 3D" }
+      ]
+    }
+  ],
+  "baralhos": [
+    {
+      "id": "baralho-nr10-desenergizacao",
+      "nome": "NR-10 · desenergização",
+      "area": "Segurança em eletricidade",
+      "criadoEm": null,
+      "itens": [
+        { "id": "item-des-1", "ordem": 1, "texto": "seccionamento", "palavraChave": "chave seccionadora" },
+        { "id": "item-des-2", "ordem": 2, "texto": "impedimento de reenergização", "palavraChave": "cadeado" },
+        { "id": "item-des-3", "ordem": 3, "texto": "constatação da ausência de tensão", "palavraChave": "detector de tensão" },
+        { "id": "item-des-4", "ordem": 4, "texto": "instalação de aterramento temporário com equipotencialização", "palavraChave": "cabo de aterramento" },
+        { "id": "item-des-5", "ordem": 5, "texto": "proteção dos elementos energizados na zona controlada", "palavraChave": "lona isolante" },
+        { "id": "item-des-6", "ordem": 6, "texto": "instalação da sinalização de impedimento", "palavraChave": "placa de impedimento" }
+      ]
+    },
+    {
+      "id": "baralho-nr10-reenergizacao",
+      "nome": "NR-10 · reenergização",
+      "area": "Segurança em eletricidade",
+      "criadoEm": null,
+      "itens": [
+        { "id": "item-ree-1", "ordem": 1, "texto": "retirada das ferramentas, utensílios e equipamentos", "palavraChave": "caixa de ferramentas" },
+        { "id": "item-ree-2", "ordem": 2, "texto": "retirada dos trabalhadores não envolvidos", "palavraChave": "trabalhadores" },
+        { "id": "item-ree-3", "ordem": 3, "texto": "remoção do aterramento, equipotencialização e proteções adicionais", "palavraChave": "cabo de aterramento" },
+        { "id": "item-ree-4", "ordem": 4, "texto": "remoção da sinalização de impedimento", "palavraChave": "placa de impedimento" },
+        { "id": "item-ree-5", "ordem": 5, "texto": "destravamento e religação dos dispositivos de seccionamento", "palavraChave": "chave seccionadora" }
+      ]
+    },
+    {
+      "id": "baralho-velocidade-sincrona",
+      "nome": "Velocidade síncrona em 60 Hz",
+      "area": "Máquinas elétricas",
+      "criadoEm": null,
+      "itens": [
+        { "id": "item-vel-1", "ordem": 1, "texto": "2 polos 3600 rpm" },
+        { "id": "item-vel-2", "ordem": 2, "texto": "4 polos 1800 rpm" },
+        { "id": "item-vel-3", "ordem": 3, "texto": "6 polos 1200 rpm" },
+        { "id": "item-vel-4", "ordem": 4, "texto": "8 polos 900 rpm" }
+      ]
+    }
+  ],
+  "vinculos": [
+    {
+      "id": "vinculo-des-1",
+      "palacioId": "palacio-oficina",
+      "baralhoId": "baralho-nr10-desenergizacao",
+      "locusId": "locus-porta",
+      "itemId": "item-des-1",
+      "imagem": "No lugar da maçaneta da porta há uma chave seccionadora gigante. Para entrar, você puxa a alavanca com as duas mãos e ouve um CLAC que corta a luz do bairro inteiro.",
+      "srs": { "caixa": 1, "proximaRevisao": null, "acertos": 0, "erros": 0 }
+    },
+    {
+      "id": "vinculo-des-2",
+      "palacioId": "palacio-oficina",
+      "baralhoId": "baralho-nr10-desenergizacao",
+      "locusId": "locus-quadro-de-luz",
+      "itemId": "item-des-2",
+      "imagem": "O quadro de luz está trancado por um cadeado do tamanho de uma melancia, que morde os dedos de quem tenta abrir a portinhola.",
+      "srs": { "caixa": 1, "proximaRevisao": null, "acertos": 0, "erros": 0 }
+    },
+    {
+      "id": "vinculo-des-3",
+      "palacioId": "palacio-oficina",
+      "baralhoId": "baralho-nr10-desenergizacao",
+      "locusId": "locus-bancada",
+      "itemId": "item-des-3",
+      "imagem": "Um detector de tensão em chamas pula pela bancada encostando a ponta em cada ferramenta e gritando: \"ZERO VOLT! ZERO VOLT!\"",
+      "srs": { "caixa": 1, "proximaRevisao": null, "acertos": 0, "erros": 0 }
+    },
+    {
+      "id": "vinculo-des-4",
+      "palacioId": "palacio-oficina",
+      "baralhoId": "baralho-nr10-desenergizacao",
+      "locusId": "locus-laser-cnc",
+      "itemId": "item-des-4",
+      "imagem": "O laser CNC está amarrado ao chão por cem cabos de aterramento verde-amarelos, todos emendados uns nos outros, e o cabeçote se debate sem conseguir sair do lugar.",
+      "srs": { "caixa": 1, "proximaRevisao": null, "acertos": 0, "erros": 0 }
+    },
+    {
+      "id": "vinculo-des-5",
+      "palacioId": "palacio-oficina",
+      "baralhoId": "baralho-nr10-desenergizacao",
+      "locusId": "locus-pc-lightburn",
+      "itemId": "item-des-5",
+      "imagem": "Uma lona isolante laranja enrola o PC do LightBurn como uma múmia; só a tela fica de fora, piscando em vermelho: ZONA CONTROLADA.",
+      "srs": { "caixa": 1, "proximaRevisao": null, "acertos": 0, "erros": 0 }
+    },
+    {
+      "id": "vinculo-des-6",
+      "palacioId": "palacio-oficina",
+      "baralhoId": "baralho-nr10-desenergizacao",
+      "locusId": "locus-impressora-3d",
+      "itemId": "item-des-6",
+      "imagem": "A impressora 3D imprime sem parar placas vermelhas de \"NÃO LIGUE\", que saem cuspidas pelo bico e se empilham até o teto.",
+      "srs": { "caixa": 1, "proximaRevisao": null, "acertos": 0, "erros": 0 }
+    }
+  ]
+}
