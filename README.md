@@ -49,6 +49,8 @@ funciona sem internet.
 
 ## Como usar
 
+0. **Mapas**: veja o conteúdo organizado como mapa mental, do tema central
+   até os tópicos. Cada ramo que é um baralho leva direto a ele.
 1. **Palácios**: crie um palácio e liste os lugares na ordem em que você anda
    por ele. Para reordenar, arraste pela alça ⠿, use os botões ↑ ↓ ou Alt+↑/↓.
 2. **Baralhos**: crie o conteúdo, item por item, em ordem. A palavra-chave
@@ -67,9 +69,18 @@ funciona sem internet.
    É só texto animado, sem imagem gerada, e **não conta como revisão**: serve
    para reforçar a cena antes de percorrer sem ajuda.
 
-O app já vem com o palácio *Minha oficina*, os baralhos de NR-10
-(desenergização e reenergização) e a tabela de velocidade síncrona em 60 Hz.
-O de desenergização vem ancorado, para você percorrer logo de cara.
+O app já vem com o conteúdo do **mapa SENAI 106-2026 (Eletroeletrônica e
+Automação)**:
+
+- um mapa mental com 6 áreas, 19 baralhos e 92 tópicos;
+- os 19 baralhos, de NR-10 e proteções a CLP, sensores, PID, portas lógicas e fórmulas;
+- três palácios: *Minha oficina*, *Minha casa (AJUSTAR)* e *Trajeto até a escola
+  (AJUSTAR)*. Os dois últimos são modelos: troque os lugares pelos seus;
+- o NR-10 ancorado na oficina: a desenergização na ida (da porta para a
+  impressora) e a reenergização na volta (da impressora para o quadro de luz).
+
+Quem já usava o app recebe o conteúdo novo ao abrir a versão nova, sem
+duplicar o que já tinha e sem perder o histórico de revisão.
 
 ### Repetição espaçada
 
@@ -101,9 +112,10 @@ css/estilo.css         estilos, tema claro e escuro
 js/app.js              roteamento por hash e inicialização
 js/storage.js          camada de persistência (localStorage hoje, Firestore depois)
 js/srs.js              caixas de Leitner
+js/semente.js          aplica a semente nova sem duplicar o que já existe
 js/mnemonic.js         gerador de cenas por template
 js/efeitos.js          efeitos de texto do modo filme (por sentido da palavra)
-js/ui/                 uma tela por módulo (palacios, baralhos, ancorar, percurso, filme)
+js/ui/                 uma tela por módulo (mapas, palacios, baralhos, ancorar, percurso, filme)
 data/seed.json         dados semente da primeira execução
 assets/icons/          ícones do PWA
 ```
@@ -131,6 +143,12 @@ instalabilidade estão atendidos (manifesto, ícones 192/512, service worker),
 mas o teste final no aparelho fica a cargo de quem publicar.
 
 ## O que ficou de fora do MVP
+
+- **Transformar mapa mental em palácio.** O mapa hoje só é visualizado;
+  criar e editar mapas também ficou para depois.
+- **Percorrer o palácio ao contrário.** O percurso sempre anda da porta para a
+  impressora. Por isso a reenergização da semente, ancorada na volta, aparece
+  na revisão em ordem inversa (passo 5 primeiro).
 
 - **Foto do palácio com pontos tocáveis.** O campo `fotoURL` já existe no
   modelo, sempre `null` por enquanto.
