@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Palácio da Memória",
+  "short_name": "Palácio",
+  "description": "Crie palácios da memória com lugares reais, ancore o conteúdo com cenas absurdas e revise percorrendo o caminho.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "./#/percurso",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f3ee",
+  "theme_color": "#0f6b5c",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
