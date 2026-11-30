@@ -64,7 +64,7 @@
       "baralhoId": "baralho-nr10-desenergizacao",
       "locusId": "locus-porta",
       "itemId": "item-des-1",
-      "imagem": "No lugar da maçaneta da porta há uma chave seccionadora gigante. Para entrar, você puxa a alavanca com as duas mãos e ouve um CLAC que corta a luz do bairro inteiro.",
+      "imagem": "No lugar da maçaneta da porta há uma chave seccionadora gigante. Para entrar, você puxa a alavanca com as duas mãos e ouve um CLAC! que corta a luz do bairro inteiro.",
       "srs": { "caixa": 1, "proximaRevisao": null, "acertos": 0, "erros": 0 }
     },
     {

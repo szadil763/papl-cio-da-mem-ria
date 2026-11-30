@@ -315,6 +315,7 @@ async function passoAPasso(raiz, palacioId, baralhoId) {
       ) : null,
       h('div', { class: 'acoes' },
         vinculos.length ? h('a', { class: 'botao', href: `#/percurso/${encodeURIComponent(palacioId)}/${encodeURIComponent(baralhoId)}` }, 'Percorrer agora') : null,
+        vinculos.length ? h('a', { class: 'botao secundario', href: `#/percurso/${encodeURIComponent(palacioId)}/${encodeURIComponent(baralhoId)}/filme` }, '▶ Assistir filme') : null,
         h('a', { class: 'botao secundario', href: '#/ancorar' }, 'Ancorar outro baralho'),
       ),
     );

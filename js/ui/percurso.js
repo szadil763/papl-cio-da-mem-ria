@@ -10,6 +10,7 @@
 import * as db from '../storage.js';
 import * as srs from '../srs.js';
 import { h, titulo, anunciar, vazio, naoEncontrado, porOrdem, plural, formatarData } from './comum.js';
+import * as filme from './filme.js';
 
 const RESPOSTAS = [
   { valor: 'errei', rotulo: 'Errei', tecla: '1' },
@@ -17,7 +18,8 @@ const RESPOSTAS = [
   { valor: 'facil', rotulo: 'Fácil', tecla: '3' },
 ];
 
-export async function render(raiz, [palacioId, baralhoId]) {
+export async function render(raiz, [palacioId, baralhoId, modo]) {
+  if (palacioId && baralhoId && modo === 'filme') return filme.render(raiz, palacioId, baralhoId);
   if (palacioId && baralhoId) return caminhar(raiz, palacioId, baralhoId);
   return escolher(raiz);
 }
@@ -72,6 +74,7 @@ async function escolher(raiz) {
           : h('span', { class: 'selo' }, `em dia · próxima em ${formatarData(p.proxima)}`)),
       h('div', { class: 'acoes' },
         h('a', { class: p.vencidos ? 'botao' : 'botao secundario', href }, p.vencidos ? 'Percorrer' : 'Percorrer mesmo assim'),
+        h('a', { class: 'botao secundario', href: `${href}/filme` }, '▶ Assistir filme'),
       ),
     );
   })));

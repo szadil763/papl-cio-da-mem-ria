@@ -7,7 +7,7 @@
  * baixarem a versão nova.
  */
 
-const VERSAO = 'pm-v1';
+const VERSAO = 'pm-v2';
 const ARQUIVOS = [
   './',
   'index.html',
@@ -17,11 +17,13 @@ const ARQUIVOS = [
   'js/storage.js',
   'js/srs.js',
   'js/mnemonic.js',
+  'js/efeitos.js',
   'js/ui/comum.js',
   'js/ui/palacios.js',
   'js/ui/baralhos.js',
   'js/ui/ancorar.js',
   'js/ui/percurso.js',
+  'js/ui/filme.js',
   'data/seed.json',
   'assets/icons/icon-192.png',
   'assets/icons/icon-512.png',
