@@ -2,6 +2,7 @@
  * app.js — inicialização e roteamento por hash.
  *
  * Rotas:
+ *   #/mapas                  lista       #/mapas/:id                        mapa mental
  *   #/palacios               lista       #/palacios/novo | #/palacios/:id   editor
  *   #/baralhos               lista       #/baralhos/novo | #/baralhos/:id   editor
  *   #/ancorar                escolha     #/ancorar/:palacioId/:baralhoId    passo a passo
@@ -13,13 +14,15 @@
 
 import * as db from './storage.js';
 import * as srs from './srs.js';
+import { mesclar } from './semente.js';
 import { h } from './ui/comum.js';
+import * as mapas from './ui/mapas.js';
 import * as palacios from './ui/palacios.js';
 import * as baralhos from './ui/baralhos.js';
 import * as ancorar from './ui/ancorar.js';
 import * as percurso from './ui/percurso.js';
 
-const TELAS = { palacios, baralhos, ancorar, percurso };
+const TELAS = { mapas, palacios, baralhos, ancorar, percurso };
 const ROTA_INICIAL = '#/percurso';
 
 let limparTelaAtual = null;
@@ -107,21 +110,24 @@ function configurarTema() {
 
 // ---------- Dados semente ----------
 
+/**
+ * Aplica a semente se ela for mais nova que a deste aparelho. Instalação nova
+ * recebe tudo; quem já usa recebe só o que é novo (ver js/semente.js).
+ */
 async function semearSeNecessario() {
-  if (await db.jaSemeado()) return;
   const resposta = await fetch('data/seed.json');
   if (!resposta.ok) throw new Error(`Falha ao carregar seed.json (${resposta.status})`);
   const semente = await resposta.json();
-  const agora = new Date().toISOString();
-  const dataHoje = srs.hoje();
-  await db.semear({
-    palacios: semente.palacios.map((p) => ({ ...p, criadoEm: p.criadoEm ?? agora })),
-    baralhos: semente.baralhos.map((b) => ({ ...b, criadoEm: b.criadoEm ?? agora })),
-    vinculos: semente.vinculos.map((v) => ({
-      ...v,
-      srs: { ...v.srs, proximaRevisao: v.srs.proximaRevisao ?? dataHoje },
-    })),
+  const versao = Number(semente.versao) || 1;
+  if ((await db.versaoSemente()) >= versao) return;
+
+  const colecoes = ['palacios', 'baralhos', 'vinculos', 'mapas'];
+  const listas = await Promise.all(colecoes.map((c) => db.listar(c)));
+  const atual = Object.fromEntries(colecoes.map((c, i) => [c, listas[i]]));
+  const novos = mesclar(atual, semente, {
+    hoje: srs.hoje(), agora: new Date().toISOString(),
   });
+  await db.semear(novos, versao);
 }
 
 // ---------- PWA ----------

@@ -10,6 +10,8 @@
  *   baralhos  { id, nome, area, criadoEm, itens: [{ id, ordem, texto, palavraChave? }] }
  *   vinculos  { id, palacioId, baralhoId, locusId, itemId, imagem,
  *               srs: { caixa, proximaRevisao, acertos, erros } }
+ *   mapas     { id, nome, criadoEm, origem?, raiz: No }
+ *             No = { id, texto, filhos: [No], baralhoId?, itemId? }
  *
  * Mapa para o Firestore (V2):
  *   listar(c)            -> getDocs(collection(db, 'usuarios', uid, c))
@@ -22,8 +24,9 @@
  */
 
 const PREFIXO = 'pm:v1:';
-const COLECOES = new Set(['palacios', 'baralhos', 'vinculos']);
-const CHAVE_SEMEADO = PREFIXO + 'semeado';
+const COLECOES = new Set(['palacios', 'baralhos', 'vinculos', 'mapas']);
+const CHAVE_SEMEADO = PREFIXO + 'semeado';          // legado: semente versão 1
+const CHAVE_VERSAO_SEMENTE = PREFIXO + 'semente-versao';
 
 function verificar(colecao) {
   if (!COLECOES.has(colecao)) throw new Error(`Coleção desconhecida: ${colecao}`);
@@ -98,16 +101,19 @@ export async function removerOnde(colecao, filtro) {
   return lista.length - restantes.length;
 }
 
-/** Carga inicial (dados semente). Só grava se ainda não houve semeadura. */
-export async function jaSemeado() {
-  return localStorage.getItem(CHAVE_SEMEADO) !== null;
+/** Versão da semente já aplicada neste aparelho (0 = nunca semeado). */
+export async function versaoSemente() {
+  const versao = Number(localStorage.getItem(CHAVE_VERSAO_SEMENTE));
+  if (versao) return versao;
+  return localStorage.getItem(CHAVE_SEMEADO) !== null ? 1 : 0;
 }
 
-export async function semear({ palacios = [], baralhos = [], vinculos = [] }) {
-  gravar('palacios', [...ler('palacios'), ...palacios]);
-  gravar('baralhos', [...ler('baralhos'), ...baralhos]);
-  gravar('vinculos', [...ler('vinculos'), ...vinculos]);
-  localStorage.setItem(CHAVE_SEMEADO, new Date().toISOString());
+/** Acrescenta registros da semente (nunca substitui) e anota a versão. */
+export async function semear(novos, versao) {
+  for (const colecao of COLECOES) {
+    if (novos[colecao]?.length) gravar(colecao, [...ler(colecao), ...novos[colecao]]);
+  }
+  localStorage.setItem(CHAVE_VERSAO_SEMENTE, String(versao));
 }
 
 /** Confere se o armazenamento funciona (modo privado, cota cheia etc.). */
