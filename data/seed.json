@@ -1,116 +1,1656 @@
 {
-  "versao": 1,
+  "versao": 2,
+  "geradoEm": "2026-11-30",
+  "origem": "Mapa interativo SENAI 106-2026 — Eletroeletrônica e Automação",
   "palacios": [
     {
-      "id": "palacio-oficina",
+      "id": "pal-oficina",
       "nome": "Minha oficina",
-      "criadoEm": null,
+      "criadoEm": "2026-11-30",
       "fotoURL": null,
       "loci": [
-        { "id": "locus-porta", "ordem": 1, "nome": "porta" },
-        { "id": "locus-quadro-de-luz", "ordem": 2, "nome": "quadro de luz" },
-        { "id": "locus-bancada", "ordem": 3, "nome": "bancada" },
-        { "id": "locus-laser-cnc", "ordem": 4, "nome": "laser CNC" },
-        { "id": "locus-pc-lightburn", "ordem": 5, "nome": "PC do LightBurn" },
-        { "id": "locus-impressora-3d", "ordem": 6, "nome": "impressora 3D" }
+        {
+          "id": "loc-of-1",
+          "ordem": 1,
+          "nome": "Porta da oficina"
+        },
+        {
+          "id": "loc-of-2",
+          "ordem": 2,
+          "nome": "Quadro de luz"
+        },
+        {
+          "id": "loc-of-3",
+          "ordem": 3,
+          "nome": "Bancada"
+        },
+        {
+          "id": "loc-of-4",
+          "ordem": 4,
+          "nome": "Laser CNC"
+        },
+        {
+          "id": "loc-of-5",
+          "ordem": 5,
+          "nome": "PC do LightBurn"
+        },
+        {
+          "id": "loc-of-6",
+          "ordem": 6,
+          "nome": "Impressora 3D"
+        }
+      ]
+    },
+    {
+      "id": "pal-casa",
+      "nome": "Minha casa (AJUSTAR)",
+      "criadoEm": "2026-11-30",
+      "fotoURL": null,
+      "loci": [
+        {
+          "id": "loc-ca-1",
+          "ordem": 1,
+          "nome": "Portão"
+        },
+        {
+          "id": "loc-ca-2",
+          "ordem": 2,
+          "nome": "Porta da frente"
+        },
+        {
+          "id": "loc-ca-3",
+          "ordem": 3,
+          "nome": "Sala"
+        },
+        {
+          "id": "loc-ca-4",
+          "ordem": 4,
+          "nome": "Corredor"
+        },
+        {
+          "id": "loc-ca-5",
+          "ordem": 5,
+          "nome": "Cozinha"
+        },
+        {
+          "id": "loc-ca-6",
+          "ordem": 6,
+          "nome": "Pia"
+        },
+        {
+          "id": "loc-ca-7",
+          "ordem": 7,
+          "nome": "Quarto"
+        },
+        {
+          "id": "loc-ca-8",
+          "ordem": 8,
+          "nome": "Banheiro"
+        }
+      ]
+    },
+    {
+      "id": "pal-trajeto",
+      "nome": "Trajeto até a escola (AJUSTAR)",
+      "criadoEm": "2026-11-30",
+      "fotoURL": null,
+      "loci": [
+        {
+          "id": "loc-tr-1",
+          "ordem": 1,
+          "nome": "Portão de casa"
+        },
+        {
+          "id": "loc-tr-2",
+          "ordem": 2,
+          "nome": "Esquina"
+        },
+        {
+          "id": "loc-tr-3",
+          "ordem": 3,
+          "nome": "Padaria"
+        },
+        {
+          "id": "loc-tr-4",
+          "ordem": 4,
+          "nome": "Farmácia"
+        },
+        {
+          "id": "loc-tr-5",
+          "ordem": 5,
+          "nome": "Ponto de ônibus"
+        },
+        {
+          "id": "loc-tr-6",
+          "ordem": 6,
+          "nome": "Viaduto"
+        },
+        {
+          "id": "loc-tr-7",
+          "ordem": 7,
+          "nome": "Praça"
+        },
+        {
+          "id": "loc-tr-8",
+          "ordem": 8,
+          "nome": "Semáforo"
+        },
+        {
+          "id": "loc-tr-9",
+          "ordem": 9,
+          "nome": "Portão da escola"
+        },
+        {
+          "id": "loc-tr-10",
+          "ordem": 10,
+          "nome": "Sala dos professores"
+        }
       ]
     }
   ],
   "baralhos": [
     {
-      "id": "baralho-nr10-desenergizacao",
+      "id": "bar-nr10-des",
       "nome": "NR-10 · desenergização",
-      "area": "Segurança em eletricidade",
-      "criadoEm": null,
+      "area": "Segurança e normas",
+      "criadoEm": "2026-11-30",
       "itens": [
-        { "id": "item-des-1", "ordem": 1, "texto": "seccionamento", "palavraChave": "chave seccionadora" },
-        { "id": "item-des-2", "ordem": 2, "texto": "impedimento de reenergização", "palavraChave": "cadeado" },
-        { "id": "item-des-3", "ordem": 3, "texto": "constatação da ausência de tensão", "palavraChave": "detector de tensão" },
-        { "id": "item-des-4", "ordem": 4, "texto": "instalação de aterramento temporário com equipotencialização", "palavraChave": "cabo de aterramento" },
-        { "id": "item-des-5", "ordem": 5, "texto": "proteção dos elementos energizados na zona controlada", "palavraChave": "lona isolante" },
-        { "id": "item-des-6", "ordem": 6, "texto": "instalação da sinalização de impedimento", "palavraChave": "placa de impedimento" }
+        {
+          "id": "itm-des-1",
+          "ordem": 1,
+          "texto": "Seccionamento"
+        },
+        {
+          "id": "itm-des-2",
+          "ordem": 2,
+          "texto": "Impedimento de reenergização"
+        },
+        {
+          "id": "itm-des-3",
+          "ordem": 3,
+          "texto": "Constatação da ausência de tensão"
+        },
+        {
+          "id": "itm-des-4",
+          "ordem": 4,
+          "texto": "Instalação de aterramento temporário com equipotencialização"
+        },
+        {
+          "id": "itm-des-5",
+          "ordem": 5,
+          "texto": "Proteção dos elementos energizados na zona controlada"
+        },
+        {
+          "id": "itm-des-6",
+          "ordem": 6,
+          "texto": "Instalação da sinalização de impedimento de reenergização"
+        }
       ]
     },
     {
-      "id": "baralho-nr10-reenergizacao",
+      "id": "bar-nr10-ree",
       "nome": "NR-10 · reenergização",
-      "area": "Segurança em eletricidade",
-      "criadoEm": null,
+      "area": "Segurança e normas",
+      "criadoEm": "2026-11-30",
       "itens": [
-        { "id": "item-ree-1", "ordem": 1, "texto": "retirada das ferramentas, utensílios e equipamentos", "palavraChave": "caixa de ferramentas" },
-        { "id": "item-ree-2", "ordem": 2, "texto": "retirada dos trabalhadores não envolvidos", "palavraChave": "trabalhadores" },
-        { "id": "item-ree-3", "ordem": 3, "texto": "remoção do aterramento, equipotencialização e proteções adicionais", "palavraChave": "cabo de aterramento" },
-        { "id": "item-ree-4", "ordem": 4, "texto": "remoção da sinalização de impedimento", "palavraChave": "placa de impedimento" },
-        { "id": "item-ree-5", "ordem": 5, "texto": "destravamento e religação dos dispositivos de seccionamento", "palavraChave": "chave seccionadora" }
+        {
+          "id": "itm-ree-1",
+          "ordem": 1,
+          "texto": "Retirada das ferramentas, utensílios e equipamentos"
+        },
+        {
+          "id": "itm-ree-2",
+          "ordem": 2,
+          "texto": "Retirada dos trabalhadores não envolvidos"
+        },
+        {
+          "id": "itm-ree-3",
+          "ordem": 3,
+          "texto": "Remoção do aterramento, equipotencialização e proteções adicionais"
+        },
+        {
+          "id": "itm-ree-4",
+          "ordem": 4,
+          "texto": "Remoção da sinalização de impedimento"
+        },
+        {
+          "id": "itm-ree-5",
+          "ordem": 5,
+          "texto": "Destravamento e religação dos dispositivos de seccionamento"
+        }
       ]
     },
     {
-      "id": "baralho-velocidade-sincrona",
-      "nome": "Velocidade síncrona em 60 Hz",
-      "area": "Máquinas elétricas",
-      "criadoEm": null,
+      "id": "bar-ydelta",
+      "nome": "Partida estrela-triângulo · sequência",
+      "area": "Máquinas e acionamentos",
+      "criadoEm": "2026-11-30",
       "itens": [
-        { "id": "item-vel-1", "ordem": 1, "texto": "2 polos 3600 rpm" },
-        { "id": "item-vel-2", "ordem": 2, "texto": "4 polos 1800 rpm" },
-        { "id": "item-vel-3", "ordem": 3, "texto": "6 polos 1200 rpm" },
-        { "id": "item-vel-4", "ordem": 4, "texto": "8 polos 900 rpm" }
+        {
+          "id": "itm-yd-1",
+          "ordem": 1,
+          "texto": "K1 de rede fecha"
+        },
+        {
+          "id": "itm-yd-2",
+          "ordem": 2,
+          "texto": "K3 de estrela fecha junto, e KT1 começa a contar"
+        },
+        {
+          "id": "itm-yd-3",
+          "ordem": 3,
+          "texto": "Vencido o tempo, KT1 abre K3"
+        },
+        {
+          "id": "itm-yd-4",
+          "ordem": 4,
+          "texto": "Tempo morto de alguns centésimos"
+        },
+        {
+          "id": "itm-yd-5",
+          "ordem": 5,
+          "texto": "K2 de triângulo fecha, e K1 permanece energizado"
+        }
+      ]
+    },
+    {
+      "id": "bar-scan",
+      "nome": "Ciclo de varredura do CLP",
+      "area": "CLP e controle",
+      "criadoEm": "2026-11-30",
+      "itens": [
+        {
+          "id": "itm-sc-1",
+          "ordem": 1,
+          "texto": "Lê as entradas e grava na memória imagem"
+        },
+        {
+          "id": "itm-sc-2",
+          "ordem": 2,
+          "texto": "Executa o programa sobre a memória imagem"
+        },
+        {
+          "id": "itm-sc-3",
+          "ordem": 3,
+          "texto": "Atualiza as saídas físicas"
+        }
+      ]
+    },
+    {
+      "id": "bar-bornes",
+      "nome": "Bornes do contator e do relé térmico",
+      "area": "Máquinas e acionamentos",
+      "criadoEm": "2026-11-30",
+      "itens": [
+        {
+          "id": "itm-bo-1",
+          "ordem": 1,
+          "texto": "A1-A2 = bobina do contator"
+        },
+        {
+          "id": "itm-bo-2",
+          "ordem": 2,
+          "texto": "13-14 = auxiliar NA, usado no selo"
+        },
+        {
+          "id": "itm-bo-3",
+          "ordem": 3,
+          "texto": "23-24 = auxiliar NA, segundo bloco"
+        },
+        {
+          "id": "itm-bo-4",
+          "ordem": 4,
+          "texto": "21-22 = auxiliar NF, usado no intertravamento"
+        },
+        {
+          "id": "itm-bo-5",
+          "ordem": 5,
+          "texto": "95-96 = NF do relé térmico, derruba o comando"
+        },
+        {
+          "id": "itm-bo-6",
+          "ordem": 6,
+          "texto": "97-98 = NA do relé térmico, acende a sinalização"
+        }
+      ]
+    },
+    {
+      "id": "bar-protege",
+      "nome": "Quem protege contra o quê",
+      "area": "Segurança e normas",
+      "criadoEm": "2026-11-30",
+      "itens": [
+        {
+          "id": "itm-pr-1",
+          "ordem": 1,
+          "texto": "Sobrecarga prolongada = relé térmico bimetálico"
+        },
+        {
+          "id": "itm-pr-2",
+          "ordem": 2,
+          "texto": "Curto-circuito = fusível aM ou função magnética do disjuntor"
+        },
+        {
+          "id": "itm-pr-3",
+          "ordem": 3,
+          "texto": "Fuga e choque elétrico = DR, 30 mA para pessoas"
+        },
+        {
+          "id": "itm-pr-4",
+          "ordem": 4,
+          "texto": "Surto de tensão = DPS"
+        },
+        {
+          "id": "itm-pr-5",
+          "ordem": 5,
+          "texto": "Falta de fase = relé de falta de fase"
+        },
+        {
+          "id": "itm-pr-6",
+          "ordem": 6,
+          "texto": "Rotor bloqueado = relé térmico, porque a corrente sobe"
+        }
+      ]
+    },
+    {
+      "id": "bar-cores",
+      "nome": "Cores dos condutores NBR 5410",
+      "area": "Segurança e normas",
+      "criadoEm": "2026-11-30",
+      "itens": [
+        {
+          "id": "itm-co-1",
+          "ordem": 1,
+          "texto": "Proteção PE = verde ou verde-amarelo, uso exclusivo"
+        },
+        {
+          "id": "itm-co-2",
+          "ordem": 2,
+          "texto": "Neutro = azul-claro, uso exclusivo"
+        },
+        {
+          "id": "itm-co-3",
+          "ordem": 3,
+          "texto": "Fase = preto, vermelho, branco, cinza ou marrom"
+        }
+      ]
+    },
+    {
+      "id": "bar-aterra",
+      "nome": "Esquemas de aterramento",
+      "area": "Segurança e normas",
+      "criadoEm": "2026-11-30",
+      "itens": [
+        {
+          "id": "itm-at-1",
+          "ordem": 1,
+          "texto": "TN-S = neutro e PE separados em todo o percurso"
+        },
+        {
+          "id": "itm-at-2",
+          "ordem": 2,
+          "texto": "TN-C = neutro e PE no mesmo condutor, o PEN"
+        },
+        {
+          "id": "itm-at-3",
+          "ordem": 3,
+          "texto": "TN-C-S = PEN até um ponto, separados depois"
+        },
+        {
+          "id": "itm-at-4",
+          "ordem": 4,
+          "texto": "TT = massas em eletrodo de terra próprio, independente"
+        },
+        {
+          "id": "itm-at-5",
+          "ordem": 5,
+          "texto": "IT = alimentação isolada da terra ou aterrada por impedância"
+        }
+      ]
+    },
+    {
+      "id": "bar-instr",
+      "nome": "Instrumentos e o que medem",
+      "area": "Medição",
+      "criadoEm": "2026-11-30",
+      "itens": [
+        {
+          "id": "itm-in-1",
+          "ordem": 1,
+          "texto": "Voltímetro = tensão, ligado em paralelo, alta impedância"
+        },
+        {
+          "id": "itm-in-2",
+          "ordem": 2,
+          "texto": "Amperímetro = corrente, ligado em série, baixa impedância"
+        },
+        {
+          "id": "itm-in-3",
+          "ordem": 3,
+          "texto": "Alicate amperímetro = corrente por indução, sem abrir o circuito"
+        },
+        {
+          "id": "itm-in-4",
+          "ordem": 4,
+          "texto": "Megôhmetro = resistência de isolamento em megaohms, 500 a 1000 V CC"
+        },
+        {
+          "id": "itm-in-5",
+          "ordem": 5,
+          "texto": "Terrômetro = resistência de aterramento em ohms"
+        },
+        {
+          "id": "itm-in-6",
+          "ordem": 6,
+          "texto": "Wattímetro = potência ativa, tensão em paralelo e corrente em série"
+        }
+      ]
+    },
+    {
+      "id": "bar-sensores",
+      "nome": "Sensores e o que detectam",
+      "area": "CLP e controle",
+      "criadoEm": "2026-11-30",
+      "itens": [
+        {
+          "id": "itm-se-1",
+          "ordem": 1,
+          "texto": "Indutivo = somente metais"
+        },
+        {
+          "id": "itm-se-2",
+          "ordem": 2,
+          "texto": "Capacitivo = metais e não metais, plástico, vidro, líquido, grão"
+        },
+        {
+          "id": "itm-se-3",
+          "ordem": 3,
+          "texto": "Óptico = por feixe de luz, barreira, difuso ou retrorreflexivo"
+        },
+        {
+          "id": "itm-se-4",
+          "ordem": 4,
+          "texto": "Ultrassônico = por som, funciona com transparente"
+        },
+        {
+          "id": "itm-se-5",
+          "ordem": 5,
+          "texto": "Magnético reed = campo de ímã, fim de curso de cilindro"
+        }
+      ]
+    },
+    {
+      "id": "bar-pid",
+      "nome": "Ações do controlador PID",
+      "area": "CLP e controle",
+      "criadoEm": "2026-11-30",
+      "itens": [
+        {
+          "id": "itm-pi-1",
+          "ordem": 1,
+          "texto": "Proporcional = resposta rápida, mas deixa erro residual, o offset"
+        },
+        {
+          "id": "itm-pi-2",
+          "ordem": 2,
+          "texto": "Integral = elimina o erro em regime permanente"
+        },
+        {
+          "id": "itm-pi-3",
+          "ordem": 3,
+          "texto": "Derivativa = antecipa a tendência e amortece, mas amplifica ruído"
+        }
+      ]
+    },
+    {
+      "id": "bar-portas",
+      "nome": "Portas lógicas",
+      "area": "Eletrônica",
+      "criadoEm": "2026-11-30",
+      "itens": [
+        {
+          "id": "itm-po-1",
+          "ordem": 1,
+          "texto": "AND = saída 1 somente se todas as entradas forem 1"
+        },
+        {
+          "id": "itm-po-2",
+          "ordem": 2,
+          "texto": "OR = saída 1 se pelo menos uma entrada for 1"
+        },
+        {
+          "id": "itm-po-3",
+          "ordem": 3,
+          "texto": "NAND = saída 0 somente se todas as entradas forem 1"
+        },
+        {
+          "id": "itm-po-4",
+          "ordem": 4,
+          "texto": "NOR = saída 1 somente se todas as entradas forem 0"
+        },
+        {
+          "id": "itm-po-5",
+          "ordem": 5,
+          "texto": "XOR = saída 1 se as entradas forem diferentes"
+        }
+      ]
+    },
+    {
+      "id": "bar-spda",
+      "nome": "Métodos de SPDA, NBR 5419",
+      "area": "Segurança e normas",
+      "criadoEm": "2026-11-30",
+      "itens": [
+        {
+          "id": "itm-sp-1",
+          "ordem": 1,
+          "texto": "Franklin = pelo ângulo de proteção"
+        },
+        {
+          "id": "itm-sp-2",
+          "ordem": 2,
+          "texto": "Gaiola de Faraday = por malhas"
+        },
+        {
+          "id": "itm-sp-3",
+          "ordem": 3,
+          "texto": "Esfera rolante = eletrogeométrico"
+        }
+      ]
+    },
+    {
+      "id": "bar-numeros",
+      "nome": "Números da NR-10 e das proteções",
+      "area": "Segurança e normas",
+      "criadoEm": "2026-11-30",
+      "itens": [
+        {
+          "id": "itm-nu-1",
+          "ordem": 1,
+          "texto": "40 horas = curso básico de NR-10"
+        },
+        {
+          "id": "itm-nu-2",
+          "ordem": 2,
+          "texto": "mais 40 horas = curso complementar SEP"
+        },
+        {
+          "id": "itm-nu-3",
+          "ordem": 3,
+          "texto": "bienal = periodicidade da reciclagem"
+        },
+        {
+          "id": "itm-nu-4",
+          "ordem": 4,
+          "texto": "75 kW = carga instalada acima da qual o prontuário é obrigatório"
+        },
+        {
+          "id": "itm-nu-5",
+          "ordem": 5,
+          "texto": "30 mA = sensibilidade do DR para proteção de pessoas"
+        },
+        {
+          "id": "itm-nu-6",
+          "ordem": 6,
+          "texto": "300 mA = sensibilidade do DR contra incêndio"
+        }
+      ]
+    },
+    {
+      "id": "bar-ns",
+      "nome": "Velocidade síncrona em 60 Hz",
+      "area": "Máquinas e acionamentos",
+      "criadoEm": "2026-11-30",
+      "itens": [
+        {
+          "id": "itm-vs-1",
+          "ordem": 1,
+          "texto": "2 polos = 3600 rpm"
+        },
+        {
+          "id": "itm-vs-2",
+          "ordem": 2,
+          "texto": "4 polos = 1800 rpm"
+        },
+        {
+          "id": "itm-vs-3",
+          "ordem": 3,
+          "texto": "6 polos = 1200 rpm"
+        },
+        {
+          "id": "itm-vs-4",
+          "ordem": 4,
+          "texto": "8 polos = 900 rpm"
+        }
+      ]
+    },
+    {
+      "id": "bar-partidas",
+      "nome": "Métodos de partida e corrente",
+      "area": "Máquinas e acionamentos",
+      "criadoEm": "2026-11-30",
+      "itens": [
+        {
+          "id": "itm-pa-1",
+          "ordem": 1,
+          "texto": "Direta = 6 a 8 vezes a nominal, conjugado 100 por cento"
+        },
+        {
+          "id": "itm-pa-2",
+          "ordem": 2,
+          "texto": "Estrela-triângulo = um terço da corrente e um terço do conjugado"
+        },
+        {
+          "id": "itm-pa-3",
+          "ordem": 3,
+          "texto": "Compensadora = 45 a 80 por cento, por tap do autotransformador"
+        },
+        {
+          "id": "itm-pa-4",
+          "ordem": 4,
+          "texto": "Soft-starter = rampa de tensão, sem controle de velocidade em regime"
+        },
+        {
+          "id": "itm-pa-5",
+          "ordem": 5,
+          "texto": "Inversor = varia a frequência mantendo V sobre f constante"
+        }
+      ]
+    },
+    {
+      "id": "bar-const",
+      "nome": "Constantes de retificação",
+      "area": "Eletrônica",
+      "criadoEm": "2026-11-30",
+      "itens": [
+        {
+          "id": "itm-ct-1",
+          "ordem": 1,
+          "texto": "0,318 = tensão média da meia onda, Vp sobre pi"
+        },
+        {
+          "id": "itm-ct-2",
+          "ordem": 2,
+          "texto": "0,637 = tensão média da onda completa, 2Vp sobre pi"
+        },
+        {
+          "id": "itm-ct-3",
+          "ordem": 3,
+          "texto": "0,707 = valor eficaz da senoide, não é média de retificador"
+        },
+        {
+          "id": "itm-ct-4",
+          "ordem": 4,
+          "texto": "1,414 = fator que converte eficaz em pico"
+        },
+        {
+          "id": "itm-ct-5",
+          "ordem": 5,
+          "texto": "0,7 V = queda direta no diodo de silício, 1,4 V na ponte"
+        }
+      ]
+    },
+    {
+      "id": "bar-form-cc",
+      "nome": "Fórmulas de corrente contínua",
+      "area": "Fundamentos",
+      "criadoEm": "2026-11-30",
+      "itens": [
+        {
+          "id": "itm-fc-1",
+          "ordem": 1,
+          "texto": "V = R x I"
+        },
+        {
+          "id": "itm-fc-2",
+          "ordem": 2,
+          "texto": "P = V x I = V ao quadrado sobre R = R x I ao quadrado"
+        },
+        {
+          "id": "itm-fc-3",
+          "ordem": 3,
+          "texto": "Série: R equivalente é a soma, e a corrente é a mesma"
+        },
+        {
+          "id": "itm-fc-4",
+          "ordem": 4,
+          "texto": "Paralelo: inverso da soma dos inversos, e iguais dão R sobre n"
+        },
+        {
+          "id": "itm-fc-5",
+          "ordem": 5,
+          "texto": "Kirchhoff: soma das correntes que entram igual às que saem, e soma das tensões na malha igual a zero"
+        }
+      ]
+    },
+    {
+      "id": "bar-form-ca",
+      "nome": "Fórmulas de CA e trifásico",
+      "area": "Fundamentos",
+      "criadoEm": "2026-11-30",
+      "itens": [
+        {
+          "id": "itm-fa-1",
+          "ordem": 1,
+          "texto": "XL = 2 pi f L, cresce com a frequência"
+        },
+        {
+          "id": "itm-fa-2",
+          "ordem": 2,
+          "texto": "XC = 1 sobre 2 pi f C, cai com a frequência"
+        },
+        {
+          "id": "itm-fa-3",
+          "ordem": 3,
+          "texto": "Z = raiz de R ao quadrado mais X ao quadrado"
+        },
+        {
+          "id": "itm-fa-4",
+          "ordem": 4,
+          "texto": "P trifásico = raiz de 3 x VL x IL x cosseno de fi"
+        },
+        {
+          "id": "itm-fa-5",
+          "ordem": 5,
+          "texto": "FP = cosseno de fi = P sobre S, e o mínimo legal é 0,92"
+        },
+        {
+          "id": "itm-fa-6",
+          "ordem": 6,
+          "texto": "Qc = P x (tangente de fi 1 menos tangente de fi 2)"
+        }
       ]
     }
   ],
   "vinculos": [
     {
-      "id": "vinculo-des-1",
-      "palacioId": "palacio-oficina",
-      "baralhoId": "baralho-nr10-desenergizacao",
-      "locusId": "locus-porta",
-      "itemId": "item-des-1",
-      "imagem": "No lugar da maçaneta da porta há uma chave seccionadora gigante. Para entrar, você puxa a alavanca com as duas mãos e ouve um CLAC! que corta a luz do bairro inteiro.",
-      "srs": { "caixa": 1, "proximaRevisao": null, "acertos": 0, "erros": 0 }
+      "id": "vin-d1",
+      "palacioId": "pal-oficina",
+      "baralhoId": "bar-nr10-des",
+      "locusId": "loc-of-1",
+      "itemId": "itm-des-1",
+      "imagem": "A porta da oficina fecha de uma vez como uma guilhotina e corta o cabo de energia em dois pedaços. Seccionar é cortar.",
+      "srs": {
+        "caixa": 1,
+        "proximaRevisao": null,
+        "acertos": 0,
+        "erros": 0
+      }
     },
     {
-      "id": "vinculo-des-2",
-      "palacioId": "palacio-oficina",
-      "baralhoId": "baralho-nr10-desenergizacao",
-      "locusId": "locus-quadro-de-luz",
-      "itemId": "item-des-2",
-      "imagem": "O quadro de luz está trancado por um cadeado do tamanho de uma melancia, que morde os dedos de quem tenta abrir a portinhola.",
-      "srs": { "caixa": 1, "proximaRevisao": null, "acertos": 0, "erros": 0 }
+      "id": "vin-d2",
+      "palacioId": "pal-oficina",
+      "baralhoId": "bar-nr10-des",
+      "locusId": "loc-of-2",
+      "itemId": "itm-des-2",
+      "imagem": "Um cadeado de academia, do tamanho de um melão, tranca a alavanca do quadro de luz. A chave está no seu bolso.",
+      "srs": {
+        "caixa": 1,
+        "proximaRevisao": null,
+        "acertos": 0,
+        "erros": 0
+      }
     },
     {
-      "id": "vinculo-des-3",
-      "palacioId": "palacio-oficina",
-      "baralhoId": "baralho-nr10-desenergizacao",
-      "locusId": "locus-bancada",
-      "itemId": "item-des-3",
-      "imagem": "Um detector de tensão em chamas pula pela bancada encostando a ponta em cada ferramenta e gritando: \"ZERO VOLT! ZERO VOLT!\"",
-      "srs": { "caixa": 1, "proximaRevisao": null, "acertos": 0, "erros": 0 }
+      "id": "vin-d3",
+      "palacioId": "pal-oficina",
+      "baralhoId": "bar-nr10-des",
+      "locusId": "loc-of-3",
+      "itemId": "itm-des-3",
+      "imagem": "Sobre a bancada há uma caneta de teste do tamanho de um taco de beisebol. Você encosta nos três cabos e ela continua apagada.",
+      "srs": {
+        "caixa": 1,
+        "proximaRevisao": null,
+        "acertos": 0,
+        "erros": 0
+      }
     },
     {
-      "id": "vinculo-des-4",
-      "palacioId": "palacio-oficina",
-      "baralhoId": "baralho-nr10-desenergizacao",
-      "locusId": "locus-laser-cnc",
-      "itemId": "item-des-4",
-      "imagem": "O laser CNC está amarrado ao chão por cem cabos de aterramento verde-amarelos, todos emendados uns nos outros, e o cabeçote se debate sem conseguir sair do lugar.",
-      "srs": { "caixa": 1, "proximaRevisao": null, "acertos": 0, "erros": 0 }
+      "id": "vin-d4",
+      "palacioId": "pal-oficina",
+      "baralhoId": "bar-nr10-des",
+      "locusId": "loc-of-4",
+      "itemId": "itm-des-4",
+      "imagem": "Raízes verde-amarelas brotam da laser CNC, afundam no chão e amarram as três fases num nó só.",
+      "srs": {
+        "caixa": 1,
+        "proximaRevisao": null,
+        "acertos": 0,
+        "erros": 0
+      }
     },
     {
-      "id": "vinculo-des-5",
-      "palacioId": "palacio-oficina",
-      "baralhoId": "baralho-nr10-desenergizacao",
-      "locusId": "locus-pc-lightburn",
-      "itemId": "item-des-5",
-      "imagem": "Uma lona isolante laranja enrola o PC do LightBurn como uma múmia; só a tela fica de fora, piscando em vermelho: ZONA CONTROLADA.",
-      "srs": { "caixa": 1, "proximaRevisao": null, "acertos": 0, "erros": 0 }
+      "id": "vin-d5",
+      "palacioId": "pal-oficina",
+      "baralhoId": "bar-nr10-des",
+      "locusId": "loc-of-5",
+      "itemId": "itm-des-5",
+      "imagem": "O PC do LightBurn está embrulhado em manta de borracha preta, porque ele continua vivo e você vai trabalhar ao lado dele.",
+      "srs": {
+        "caixa": 1,
+        "proximaRevisao": null,
+        "acertos": 0,
+        "erros": 0
+      }
     },
     {
-      "id": "vinculo-des-6",
-      "palacioId": "palacio-oficina",
-      "baralhoId": "baralho-nr10-desenergizacao",
-      "locusId": "locus-impressora-3d",
-      "itemId": "item-des-6",
-      "imagem": "A impressora 3D imprime sem parar placas vermelhas de \"NÃO LIGUE\", que saem cuspidas pelo bico e se empilham até o teto.",
-      "srs": { "caixa": 1, "proximaRevisao": null, "acertos": 0, "erros": 0 }
+      "id": "vin-d6",
+      "palacioId": "pal-oficina",
+      "baralhoId": "bar-nr10-des",
+      "locusId": "loc-of-6",
+      "itemId": "itm-des-6",
+      "imagem": "A impressora 3D não para de imprimir plaquinhas vermelhas de NÃO LIGUE, que caem no chão e formam uma montanha.",
+      "srs": {
+        "caixa": 1,
+        "proximaRevisao": null,
+        "acertos": 0,
+        "erros": 0
+      }
+    },
+    {
+      "id": "vin-r1",
+      "palacioId": "pal-oficina",
+      "baralhoId": "bar-nr10-ree",
+      "locusId": "loc-of-6",
+      "itemId": "itm-ree-1",
+      "imagem": "Voltando pelo caminho inverso: na impressora 3D você recolhe todas as ferramentas espalhadas em volta e guarda na caixa.",
+      "srs": {
+        "caixa": 1,
+        "proximaRevisao": null,
+        "acertos": 0,
+        "erros": 0
+      }
+    },
+    {
+      "id": "vin-r2",
+      "palacioId": "pal-oficina",
+      "baralhoId": "bar-nr10-ree",
+      "locusId": "loc-of-5",
+      "itemId": "itm-ree-2",
+      "imagem": "No PC do LightBurn, os curiosos que assistiam à tela são enxotados para fora. Só fica quem vai religar.",
+      "srs": {
+        "caixa": 1,
+        "proximaRevisao": null,
+        "acertos": 0,
+        "erros": 0
+      }
+    },
+    {
+      "id": "vin-r3",
+      "palacioId": "pal-oficina",
+      "baralhoId": "bar-nr10-ree",
+      "locusId": "loc-of-4",
+      "itemId": "itm-ree-3",
+      "imagem": "Na laser CNC você arranca as raízes verde-amarelas, que saem do chão com um estalo seco.",
+      "srs": {
+        "caixa": 1,
+        "proximaRevisao": null,
+        "acertos": 0,
+        "erros": 0
+      }
+    },
+    {
+      "id": "vin-r4",
+      "palacioId": "pal-oficina",
+      "baralhoId": "bar-nr10-ree",
+      "locusId": "loc-of-3",
+      "itemId": "itm-ree-4",
+      "imagem": "Na bancada você varre com o braço a montanha de plaquinhas de NÃO LIGUE, que vão todas para o lixo.",
+      "srs": {
+        "caixa": 1,
+        "proximaRevisao": null,
+        "acertos": 0,
+        "erros": 0
+      }
+    },
+    {
+      "id": "vin-r5",
+      "palacioId": "pal-oficina",
+      "baralhoId": "bar-nr10-ree",
+      "locusId": "loc-of-2",
+      "itemId": "itm-ree-5",
+      "imagem": "No quadro de luz você abre o cadeado de melão e empurra a alavanca para cima. A oficina inteira acende.",
+      "srs": {
+        "caixa": 1,
+        "proximaRevisao": null,
+        "acertos": 0,
+        "erros": 0
+      }
+    }
+  ],
+  "mapas": [
+    {
+      "id": "mapa-senai-106",
+      "nome": "Eletroeletrônica e Automação · SENAI 106-2026",
+      "criadoEm": "2026-11-30",
+      "origem": "Mapa interativo SENAI 106-2026 — Eletroeletrônica e Automação",
+      "raiz": {
+        "id": "no-raiz",
+        "texto": "Eletroeletrônica e Automação",
+        "filhos": [
+          {
+            "id": "no-seg",
+            "texto": "Segurança e normas",
+            "filhos": [
+              {
+                "id": "no-bar-nr10-des",
+                "texto": "NR-10 · desenergização",
+                "baralhoId": "bar-nr10-des",
+                "filhos": [
+                  {
+                    "id": "no-itm-des-1",
+                    "texto": "Seccionamento",
+                    "itemId": "itm-des-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-des-2",
+                    "texto": "Impedimento de reenergização",
+                    "itemId": "itm-des-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-des-3",
+                    "texto": "Constatação da ausência de tensão",
+                    "itemId": "itm-des-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-des-4",
+                    "texto": "Instalação de aterramento temporário com equipotencialização",
+                    "itemId": "itm-des-4",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-des-5",
+                    "texto": "Proteção dos elementos energizados na zona controlada",
+                    "itemId": "itm-des-5",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-des-6",
+                    "texto": "Instalação da sinalização de impedimento de reenergização",
+                    "itemId": "itm-des-6",
+                    "filhos": []
+                  }
+                ]
+              },
+              {
+                "id": "no-bar-nr10-ree",
+                "texto": "NR-10 · reenergização",
+                "baralhoId": "bar-nr10-ree",
+                "filhos": [
+                  {
+                    "id": "no-itm-ree-1",
+                    "texto": "Retirada das ferramentas, utensílios e equipamentos",
+                    "itemId": "itm-ree-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-ree-2",
+                    "texto": "Retirada dos trabalhadores não envolvidos",
+                    "itemId": "itm-ree-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-ree-3",
+                    "texto": "Remoção do aterramento, equipotencialização e proteções adicionais",
+                    "itemId": "itm-ree-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-ree-4",
+                    "texto": "Remoção da sinalização de impedimento",
+                    "itemId": "itm-ree-4",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-ree-5",
+                    "texto": "Destravamento e religação dos dispositivos de seccionamento",
+                    "itemId": "itm-ree-5",
+                    "filhos": []
+                  }
+                ]
+              },
+              {
+                "id": "no-bar-protege",
+                "texto": "Quem protege contra o quê",
+                "baralhoId": "bar-protege",
+                "filhos": [
+                  {
+                    "id": "no-itm-pr-1",
+                    "texto": "Sobrecarga prolongada = relé térmico bimetálico",
+                    "itemId": "itm-pr-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-pr-2",
+                    "texto": "Curto-circuito = fusível aM ou função magnética do disjuntor",
+                    "itemId": "itm-pr-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-pr-3",
+                    "texto": "Fuga e choque elétrico = DR, 30 mA para pessoas",
+                    "itemId": "itm-pr-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-pr-4",
+                    "texto": "Surto de tensão = DPS",
+                    "itemId": "itm-pr-4",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-pr-5",
+                    "texto": "Falta de fase = relé de falta de fase",
+                    "itemId": "itm-pr-5",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-pr-6",
+                    "texto": "Rotor bloqueado = relé térmico, porque a corrente sobe",
+                    "itemId": "itm-pr-6",
+                    "filhos": []
+                  }
+                ]
+              },
+              {
+                "id": "no-bar-cores",
+                "texto": "Cores dos condutores NBR 5410",
+                "baralhoId": "bar-cores",
+                "filhos": [
+                  {
+                    "id": "no-itm-co-1",
+                    "texto": "Proteção PE = verde ou verde-amarelo, uso exclusivo",
+                    "itemId": "itm-co-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-co-2",
+                    "texto": "Neutro = azul-claro, uso exclusivo",
+                    "itemId": "itm-co-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-co-3",
+                    "texto": "Fase = preto, vermelho, branco, cinza ou marrom",
+                    "itemId": "itm-co-3",
+                    "filhos": []
+                  }
+                ]
+              },
+              {
+                "id": "no-bar-aterra",
+                "texto": "Esquemas de aterramento",
+                "baralhoId": "bar-aterra",
+                "filhos": [
+                  {
+                    "id": "no-itm-at-1",
+                    "texto": "TN-S = neutro e PE separados em todo o percurso",
+                    "itemId": "itm-at-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-at-2",
+                    "texto": "TN-C = neutro e PE no mesmo condutor, o PEN",
+                    "itemId": "itm-at-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-at-3",
+                    "texto": "TN-C-S = PEN até um ponto, separados depois",
+                    "itemId": "itm-at-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-at-4",
+                    "texto": "TT = massas em eletrodo de terra próprio, independente",
+                    "itemId": "itm-at-4",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-at-5",
+                    "texto": "IT = alimentação isolada da terra ou aterrada por impedância",
+                    "itemId": "itm-at-5",
+                    "filhos": []
+                  }
+                ]
+              },
+              {
+                "id": "no-bar-spda",
+                "texto": "Métodos de SPDA, NBR 5419",
+                "baralhoId": "bar-spda",
+                "filhos": [
+                  {
+                    "id": "no-itm-sp-1",
+                    "texto": "Franklin = pelo ângulo de proteção",
+                    "itemId": "itm-sp-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-sp-2",
+                    "texto": "Gaiola de Faraday = por malhas",
+                    "itemId": "itm-sp-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-sp-3",
+                    "texto": "Esfera rolante = eletrogeométrico",
+                    "itemId": "itm-sp-3",
+                    "filhos": []
+                  }
+                ]
+              },
+              {
+                "id": "no-bar-numeros",
+                "texto": "Números da NR-10 e das proteções",
+                "baralhoId": "bar-numeros",
+                "filhos": [
+                  {
+                    "id": "no-itm-nu-1",
+                    "texto": "40 horas = curso básico de NR-10",
+                    "itemId": "itm-nu-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-nu-2",
+                    "texto": "mais 40 horas = curso complementar SEP",
+                    "itemId": "itm-nu-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-nu-3",
+                    "texto": "bienal = periodicidade da reciclagem",
+                    "itemId": "itm-nu-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-nu-4",
+                    "texto": "75 kW = carga instalada acima da qual o prontuário é obrigatório",
+                    "itemId": "itm-nu-4",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-nu-5",
+                    "texto": "30 mA = sensibilidade do DR para proteção de pessoas",
+                    "itemId": "itm-nu-5",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-nu-6",
+                    "texto": "300 mA = sensibilidade do DR contra incêndio",
+                    "itemId": "itm-nu-6",
+                    "filhos": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "no-maq",
+            "texto": "Máquinas e acionamentos",
+            "filhos": [
+              {
+                "id": "no-bar-ydelta",
+                "texto": "Partida estrela-triângulo · sequência",
+                "baralhoId": "bar-ydelta",
+                "filhos": [
+                  {
+                    "id": "no-itm-yd-1",
+                    "texto": "K1 de rede fecha",
+                    "itemId": "itm-yd-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-yd-2",
+                    "texto": "K3 de estrela fecha junto, e KT1 começa a contar",
+                    "itemId": "itm-yd-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-yd-3",
+                    "texto": "Vencido o tempo, KT1 abre K3",
+                    "itemId": "itm-yd-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-yd-4",
+                    "texto": "Tempo morto de alguns centésimos",
+                    "itemId": "itm-yd-4",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-yd-5",
+                    "texto": "K2 de triângulo fecha, e K1 permanece energizado",
+                    "itemId": "itm-yd-5",
+                    "filhos": []
+                  }
+                ]
+              },
+              {
+                "id": "no-bar-bornes",
+                "texto": "Bornes do contator e do relé térmico",
+                "baralhoId": "bar-bornes",
+                "filhos": [
+                  {
+                    "id": "no-itm-bo-1",
+                    "texto": "A1-A2 = bobina do contator",
+                    "itemId": "itm-bo-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-bo-2",
+                    "texto": "13-14 = auxiliar NA, usado no selo",
+                    "itemId": "itm-bo-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-bo-3",
+                    "texto": "23-24 = auxiliar NA, segundo bloco",
+                    "itemId": "itm-bo-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-bo-4",
+                    "texto": "21-22 = auxiliar NF, usado no intertravamento",
+                    "itemId": "itm-bo-4",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-bo-5",
+                    "texto": "95-96 = NF do relé térmico, derruba o comando",
+                    "itemId": "itm-bo-5",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-bo-6",
+                    "texto": "97-98 = NA do relé térmico, acende a sinalização",
+                    "itemId": "itm-bo-6",
+                    "filhos": []
+                  }
+                ]
+              },
+              {
+                "id": "no-bar-ns",
+                "texto": "Velocidade síncrona em 60 Hz",
+                "baralhoId": "bar-ns",
+                "filhos": [
+                  {
+                    "id": "no-itm-vs-1",
+                    "texto": "2 polos = 3600 rpm",
+                    "itemId": "itm-vs-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-vs-2",
+                    "texto": "4 polos = 1800 rpm",
+                    "itemId": "itm-vs-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-vs-3",
+                    "texto": "6 polos = 1200 rpm",
+                    "itemId": "itm-vs-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-vs-4",
+                    "texto": "8 polos = 900 rpm",
+                    "itemId": "itm-vs-4",
+                    "filhos": []
+                  }
+                ]
+              },
+              {
+                "id": "no-bar-partidas",
+                "texto": "Métodos de partida e corrente",
+                "baralhoId": "bar-partidas",
+                "filhos": [
+                  {
+                    "id": "no-itm-pa-1",
+                    "texto": "Direta = 6 a 8 vezes a nominal, conjugado 100 por cento",
+                    "itemId": "itm-pa-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-pa-2",
+                    "texto": "Estrela-triângulo = um terço da corrente e um terço do conjugado",
+                    "itemId": "itm-pa-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-pa-3",
+                    "texto": "Compensadora = 45 a 80 por cento, por tap do autotransformador",
+                    "itemId": "itm-pa-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-pa-4",
+                    "texto": "Soft-starter = rampa de tensão, sem controle de velocidade em regime",
+                    "itemId": "itm-pa-4",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-pa-5",
+                    "texto": "Inversor = varia a frequência mantendo V sobre f constante",
+                    "itemId": "itm-pa-5",
+                    "filhos": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "no-clp",
+            "texto": "CLP e controle",
+            "filhos": [
+              {
+                "id": "no-bar-scan",
+                "texto": "Ciclo de varredura do CLP",
+                "baralhoId": "bar-scan",
+                "filhos": [
+                  {
+                    "id": "no-itm-sc-1",
+                    "texto": "Lê as entradas e grava na memória imagem",
+                    "itemId": "itm-sc-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-sc-2",
+                    "texto": "Executa o programa sobre a memória imagem",
+                    "itemId": "itm-sc-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-sc-3",
+                    "texto": "Atualiza as saídas físicas",
+                    "itemId": "itm-sc-3",
+                    "filhos": []
+                  }
+                ]
+              },
+              {
+                "id": "no-bar-sensores",
+                "texto": "Sensores e o que detectam",
+                "baralhoId": "bar-sensores",
+                "filhos": [
+                  {
+                    "id": "no-itm-se-1",
+                    "texto": "Indutivo = somente metais",
+                    "itemId": "itm-se-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-se-2",
+                    "texto": "Capacitivo = metais e não metais, plástico, vidro, líquido, grão",
+                    "itemId": "itm-se-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-se-3",
+                    "texto": "Óptico = por feixe de luz, barreira, difuso ou retrorreflexivo",
+                    "itemId": "itm-se-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-se-4",
+                    "texto": "Ultrassônico = por som, funciona com transparente",
+                    "itemId": "itm-se-4",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-se-5",
+                    "texto": "Magnético reed = campo de ímã, fim de curso de cilindro",
+                    "itemId": "itm-se-5",
+                    "filhos": []
+                  }
+                ]
+              },
+              {
+                "id": "no-bar-pid",
+                "texto": "Ações do controlador PID",
+                "baralhoId": "bar-pid",
+                "filhos": [
+                  {
+                    "id": "no-itm-pi-1",
+                    "texto": "Proporcional = resposta rápida, mas deixa erro residual, o offset",
+                    "itemId": "itm-pi-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-pi-2",
+                    "texto": "Integral = elimina o erro em regime permanente",
+                    "itemId": "itm-pi-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-pi-3",
+                    "texto": "Derivativa = antecipa a tendência e amortece, mas amplifica ruído",
+                    "itemId": "itm-pi-3",
+                    "filhos": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "no-med",
+            "texto": "Medição",
+            "filhos": [
+              {
+                "id": "no-bar-instr",
+                "texto": "Instrumentos e o que medem",
+                "baralhoId": "bar-instr",
+                "filhos": [
+                  {
+                    "id": "no-itm-in-1",
+                    "texto": "Voltímetro = tensão, ligado em paralelo, alta impedância",
+                    "itemId": "itm-in-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-in-2",
+                    "texto": "Amperímetro = corrente, ligado em série, baixa impedância",
+                    "itemId": "itm-in-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-in-3",
+                    "texto": "Alicate amperímetro = corrente por indução, sem abrir o circuito",
+                    "itemId": "itm-in-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-in-4",
+                    "texto": "Megôhmetro = resistência de isolamento em megaohms, 500 a 1000 V CC",
+                    "itemId": "itm-in-4",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-in-5",
+                    "texto": "Terrômetro = resistência de aterramento em ohms",
+                    "itemId": "itm-in-5",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-in-6",
+                    "texto": "Wattímetro = potência ativa, tensão em paralelo e corrente em série",
+                    "itemId": "itm-in-6",
+                    "filhos": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "no-ele",
+            "texto": "Eletrônica",
+            "filhos": [
+              {
+                "id": "no-bar-portas",
+                "texto": "Portas lógicas",
+                "baralhoId": "bar-portas",
+                "filhos": [
+                  {
+                    "id": "no-itm-po-1",
+                    "texto": "AND = saída 1 somente se todas as entradas forem 1",
+                    "itemId": "itm-po-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-po-2",
+                    "texto": "OR = saída 1 se pelo menos uma entrada for 1",
+                    "itemId": "itm-po-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-po-3",
+                    "texto": "NAND = saída 0 somente se todas as entradas forem 1",
+                    "itemId": "itm-po-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-po-4",
+                    "texto": "NOR = saída 1 somente se todas as entradas forem 0",
+                    "itemId": "itm-po-4",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-po-5",
+                    "texto": "XOR = saída 1 se as entradas forem diferentes",
+                    "itemId": "itm-po-5",
+                    "filhos": []
+                  }
+                ]
+              },
+              {
+                "id": "no-bar-const",
+                "texto": "Constantes de retificação",
+                "baralhoId": "bar-const",
+                "filhos": [
+                  {
+                    "id": "no-itm-ct-1",
+                    "texto": "0,318 = tensão média da meia onda, Vp sobre pi",
+                    "itemId": "itm-ct-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-ct-2",
+                    "texto": "0,637 = tensão média da onda completa, 2Vp sobre pi",
+                    "itemId": "itm-ct-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-ct-3",
+                    "texto": "0,707 = valor eficaz da senoide, não é média de retificador",
+                    "itemId": "itm-ct-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-ct-4",
+                    "texto": "1,414 = fator que converte eficaz em pico",
+                    "itemId": "itm-ct-4",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-ct-5",
+                    "texto": "0,7 V = queda direta no diodo de silício, 1,4 V na ponte",
+                    "itemId": "itm-ct-5",
+                    "filhos": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "no-fun",
+            "texto": "Fundamentos",
+            "filhos": [
+              {
+                "id": "no-bar-form-cc",
+                "texto": "Fórmulas de corrente contínua",
+                "baralhoId": "bar-form-cc",
+                "filhos": [
+                  {
+                    "id": "no-itm-fc-1",
+                    "texto": "V = R x I",
+                    "itemId": "itm-fc-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-fc-2",
+                    "texto": "P = V x I = V ao quadrado sobre R = R x I ao quadrado",
+                    "itemId": "itm-fc-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-fc-3",
+                    "texto": "Série: R equivalente é a soma, e a corrente é a mesma",
+                    "itemId": "itm-fc-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-fc-4",
+                    "texto": "Paralelo: inverso da soma dos inversos, e iguais dão R sobre n",
+                    "itemId": "itm-fc-4",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-fc-5",
+                    "texto": "Kirchhoff: soma das correntes que entram igual às que saem, e soma das tensões na malha igual a zero",
+                    "itemId": "itm-fc-5",
+                    "filhos": []
+                  }
+                ]
+              },
+              {
+                "id": "no-bar-form-ca",
+                "texto": "Fórmulas de CA e trifásico",
+                "baralhoId": "bar-form-ca",
+                "filhos": [
+                  {
+                    "id": "no-itm-fa-1",
+                    "texto": "XL = 2 pi f L, cresce com a frequência",
+                    "itemId": "itm-fa-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-fa-2",
+                    "texto": "XC = 1 sobre 2 pi f C, cai com a frequência",
+                    "itemId": "itm-fa-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-fa-3",
+                    "texto": "Z = raiz de R ao quadrado mais X ao quadrado",
+                    "itemId": "itm-fa-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-fa-4",
+                    "texto": "P trifásico = raiz de 3 x VL x IL x cosseno de fi",
+                    "itemId": "itm-fa-4",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-fa-5",
+                    "texto": "FP = cosseno de fi = P sobre S, e o mínimo legal é 0,92",
+                    "itemId": "itm-fa-5",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-fa-6",
+                    "texto": "Qc = P x (tangente de fi 1 menos tangente de fi 2)",
+                    "itemId": "itm-fa-6",
+                    "filhos": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }
