@@ -104,6 +104,20 @@ Interface estável: `async sugerir(item, locus) → [3 strings distintas]`.
 - `gerarCenas(item, locus, aleatorio)` é a versão síncrona, que aceita um
   sorteio determinístico para testes.
 
+## Modo filme (`js/ui/filme.js` + `js/efeitos.js`)
+
+- Rota `#/percurso/:palacioId/:baralhoId/filme`: é um modo do Percurso, não uma
+  quinta tela. Segue a ordem dos lugares, como o percurso.
+- **Só texto animado em CSS.** Não gera imagem e não deve passar a gerar.
+- **Não altera o SRS.** É pré-visualização; a revisão continua sendo o percurso.
+- `segmentar(cena, { palavraChave, lugar })` é puro: devolve as palavras com o
+  efeito de cada uma. A palavra-chave e o lugar têm prioridade, depois as
+  expressões (`FRASES`), depois as palavras soltas (`PALAVRAS`). Para criar um
+  efeito novo: some a regra em `efeitos.js` e a classe `.fx-<nome>` no CSS.
+- Efeitos de tamanho usam `font-size` (não `scale`), para o texto refluir em
+  360 px sem sobrepor. Tudo pausa com `.filme.pausado` e respeita
+  `prefers-reduced-motion`.
+
 ## Onde entra o Firebase (V2 — preparado, NÃO implementado)
 
 - **Firestore**: reimplementar `js/storage.js` com a mesma interface. O mapa

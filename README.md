@@ -59,6 +59,13 @@ funciona sem internet.
 4. **Percurso**: o app mostra o lugar; você tenta lembrar, revela e se
    autoavalia (**errei / difícil / fácil**, ou as teclas 1, 2 e 3). No fim,
    aparecem o placar, o que revisar e a opção de **repercorrer os que errei**.
+5. **Modo filme** (botão **▶ Assistir filme** no Percurso e no fim do Ancorar):
+   o app passeia sozinho pelo palácio, na ordem dos lugares. O nome do lugar
+   chega na tela, a cena surge palavra por palavra com efeitos de texto
+   ("em chamas" tremula, "gigante" cresce, "derretendo" escorre, "TRAC!" vira
+   onomatopeia, verbos de impacto sacodem a tela) e, no fim, o item é revelado.
+   É só texto animado, sem imagem gerada, e **não conta como revisão**: serve
+   para reforçar a cena antes de percorrer sem ajuda.
 
 O app já vem com o palácio *Minha oficina*, os baralhos de NR-10
 (desenergização e reenergização) e a tabela de velocidade síncrona em 60 Hz.
@@ -95,7 +102,8 @@ js/app.js              roteamento por hash e inicialização
 js/storage.js          camada de persistência (localStorage hoje, Firestore depois)
 js/srs.js              caixas de Leitner
 js/mnemonic.js         gerador de cenas por template
-js/ui/                 uma tela por módulo (palacios, baralhos, ancorar, percurso)
+js/efeitos.js          efeitos de texto do modo filme (por sentido da palavra)
+js/ui/                 uma tela por módulo (palacios, baralhos, ancorar, percurso, filme)
 data/seed.json         dados semente da primeira execução
 assets/icons/          ícones do PWA
 ```
@@ -109,6 +117,8 @@ Um roteiro automatizado no Chromium, numa tela de 360 px, verificou:
 
 - o fluxo completo: criar palácio (reordenando por botão, teclado e arraste),
   criar baralho, ancorar com sugestões, percorrer, autoavaliar e repercorrer os erros;
+- o modo filme: efeitos aplicados, pausa segurando a parada, navegação por
+  botões e setas, tela final, e as caixas de revisão intactas depois do filme;
 - as caixas de Leitner gravadas corretamente;
 - os dados persistindo após recarregar a página;
 - exportação e importação de baralho;
