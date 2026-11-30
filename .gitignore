@@ -1,0 +1,18 @@
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Dependências e saídas (o projeto não usa, mas evita acidentes)
+node_modules/
+dist/
+
+# Firebase (V2)
+.firebase/
+firebase-debug.log
+.env
+.env.*
