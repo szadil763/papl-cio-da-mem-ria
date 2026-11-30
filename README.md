@@ -1,0 +1,152 @@
+# Palácio da Memória
+
+Web app (PWA), mobile-first e em português, para estudar com o **método dos loci**:
+você escolhe um espaço real que conhece bem, guarda cada item do conteúdo num
+lugar desse espaço com uma cena absurda e depois revisa **percorrendo o caminho**.
+
+Feito para estudo técnico próprio e para entregar baralhos prontos aos alunos.
+
+## Os dois diferenciais
+
+1. **O palácio é um espaço real seu.** Uma lista ordenada de lugares que você
+   digita (porta, quadro de luz, bancada…). A ordem é o próprio caminho e nunca
+   é embaralhada.
+2. **Geração assistida da imagem mnemônica.** Para cada item e lugar, o app
+   sugere três cenas curtas, concretas e absurdas, em texto, em que o item
+   *interage* com o objeto do lugar. Você escolhe uma ou escreve a sua.
+
+Não é um Anki: todo item pertence a um lugar, e não existe revisão fora do palácio.
+
+## Como rodar
+
+Não há build nem dependências. Basta um servidor estático na pasta do projeto:
+
+```bash
+python3 -m http.server 8000
+```
+
+Depois abra `http://localhost:8000` no navegador.
+
+> Abrir o `index.html` direto pelo explorador de arquivos (`file://`) não
+> funciona: módulos JavaScript e service worker exigem um servidor.
+
+### Instalar no Android
+
+O navegador só oferece "Instalar app" em **HTTPS** (ou em `localhost`). O jeito
+mais simples é publicar no **GitHub Pages**:
+
+1. No GitHub, abra *Settings → Pages*.
+2. Em *Source*, escolha *Deploy from a branch*, a branch `main` e a pasta `/ (root)`.
+3. Abra o endereço gerado no Chrome do celular. No menu ⋮, toque em
+   **Instalar app** (ou *Adicionar à tela inicial*).
+
+Depois do primeiro acesso, o app inteiro fica guardado no aparelho e a revisão
+funciona sem internet.
+
+> Num repositório privado, o GitHub Pages exige plano pago. Para os alunos
+> acessarem de graça, o repositório precisa ser público. Os dados de cada
+> pessoa ficam só no aparelho dela, nunca no repositório.
+
+## Como usar
+
+1. **Palácios**: crie um palácio e liste os lugares na ordem em que você anda
+   por ele. Para reordenar, arraste pela alça ⠿, use os botões ↑ ↓ ou Alt+↑/↓.
+2. **Baralhos**: crie o conteúdo, item por item, em ordem. A palavra-chave
+   (opcional) é a parte concreta que vira imagem, por exemplo "cadeado" para
+   "impedimento de reenergização".
+3. **Ancorar**: escolha um palácio e um baralho. Para cada item, escolha o
+   lugar e toque em **Sugerir imagem**.
+4. **Percurso**: o app mostra o lugar; você tenta lembrar, revela e se
+   autoavalia (**errei / difícil / fácil**, ou as teclas 1, 2 e 3). No fim,
+   aparecem o placar, o que revisar e a opção de **repercorrer os que errei**.
+
+O app já vem com o palácio *Minha oficina*, os baralhos de NR-10
+(desenergização e reenergização) e a tabela de velocidade síncrona em 60 Hz.
+O de desenergização vem ancorado, para você percorrer logo de cara.
+
+### Repetição espaçada
+
+Caixas de Leitner com intervalos de 1, 3, 7, 16 e 35 dias.
+
+- **Errei**: volta para a caixa 1 e revisa no mesmo dia.
+- **Difícil**: mantém a caixa.
+- **Fácil**: avança uma caixa.
+
+O percurso sempre passa por todos os lugares, em ordem. Só os itens vencidos
+("Revisão de hoje") mudam de caixa; os outros contam como treino.
+
+### Entregar baralhos aos alunos
+
+1. Na tela **Baralhos**, toque em **Exportar** e mande o arquivo
+   `.baralho.json` pelo WhatsApp, pelo Classroom etc.
+2. O aluno abre o app, toca em **Importar baralho (.json)** e escolhe o arquivo.
+3. Ele ancora o baralho no **palácio dele** (quarto, casa, caminho da escola).
+
+O arquivo leva só o baralho e as palavras-chave, nunca o seu palácio nem as suas cenas.
+
+## Estrutura
+
+```
+index.html             casca do app e navegação
+manifest.webmanifest   manifesto do PWA
+sw.js                  service worker (pré-cache, funciona offline)
+css/estilo.css         estilos, tema claro e escuro
+js/app.js              roteamento por hash e inicialização
+js/storage.js          camada de persistência (localStorage hoje, Firestore depois)
+js/srs.js              caixas de Leitner
+js/mnemonic.js         gerador de cenas por template
+js/ui/                 uma tela por módulo (palacios, baralhos, ancorar, percurso)
+data/seed.json         dados semente da primeira execução
+assets/icons/          ícones do PWA
+```
+
+Ao mudar qualquer arquivo do app, aumente a constante `VERSAO` em `sw.js`.
+Sem isso, os aparelhos que já instalaram continuam usando a versão em cache.
+
+## O que foi verificado
+
+Um roteiro automatizado no Chromium, numa tela de 360 px, verificou:
+
+- o fluxo completo: criar palácio (reordenando por botão, teclado e arraste),
+  criar baralho, ancorar com sugestões, percorrer, autoavaliar e repercorrer os erros;
+- as caixas de Leitner gravadas corretamente;
+- os dados persistindo após recarregar a página;
+- exportação e importação de baralho;
+- a revisão funcionando com a rede desligada;
+- o tema escuro;
+- nenhuma rolagem horizontal e nenhum erro ou aviso no console.
+
+**Não foi testada** a instalação num Android real. Os requisitos de
+instalabilidade estão atendidos (manifesto, ícones 192/512, service worker),
+mas o teste final no aparelho fica a cargo de quem publicar.
+
+## O que ficou de fora do MVP
+
+- **Foto do palácio com pontos tocáveis.** O campo `fotoURL` já existe no
+  modelo, sempre `null` por enquanto.
+- **Login e sincronização entre aparelhos.** Os dados ficam só neste navegador:
+  limpar os dados do site apaga os palácios.
+- **Backup completo.** Hoje só exporta baralhos, não palácios, cenas nem histórico.
+- **Compartilhar por link** e uma biblioteca de baralhos do professor.
+- **Sugestões de cena por modelo de linguagem.** O gerador atual é por template
+  e às vezes produz frases estranhas; edite à vontade.
+- Estatísticas de longo prazo. Gamificação, ranking e streak estão fora de
+  propósito e não entram em nenhuma versão.
+
+## Roadmap
+
+### V2 — espaço real e nuvem
+
+- Foto do ambiente com pontos tocáveis (lugares posicionados na imagem), com
+  upload para o Firebase Storage.
+- Login com Firebase Auth e dados no Firestore, trocando só `js/storage.js`.
+- Baralhos publicados pelo professor, que os alunos importam por link ou código.
+- Backup e restauração de todos os dados em arquivo.
+
+### V3 — assistência inteligente
+
+- `sugerir(item, locus)` passa a chamar um modelo de linguagem, com a mesma
+  interface e o gerador por template como alternativa offline.
+- Sugestão de palavra-chave melhor para itens abstratos.
+- Painel do professor para ver quais baralhos e itens a turma mais erra
+  (agregado, sem ranking).

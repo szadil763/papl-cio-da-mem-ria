@@ -1,0 +1,132 @@
+# CLAUDE.md — Palácio da Memória
+
+Guia para quem (pessoa ou agente) for mexer neste código.
+
+## Contexto
+
+PWA mobile-first em pt-BR para estudar com o método dos loci. O autor é
+professor de Matemática (rede estadual de SP) e de Programação e Robótica
+(SESI-SP), com formação técnica em Eletrônica e Automação. Usa o app no
+próprio estudo e entrega baralhos prontos aos alunos.
+
+## Princípios inegociáveis
+
+1. **O palácio é um espaço real do usuário.** `loci` é uma lista ordenada e a
+   ordem é dado, não apresentação. Nunca embaralhe lugares nem o percurso.
+2. **A cena faz o item interagir com o objeto do lugar.** Todo padrão em
+   `js/mnemonic.js` tem um verbo de contato entre os dois. Só texto: nada de
+   geração de imagem.
+3. **Não é um Anki.** Todo item pertence a um lugar. Não existe revisão fora de
+   um palácio, nem modo "cartões soltos".
+4. **Palácio e baralho são separados.** Um palácio serve a vários baralhos e um
+   baralho pode ser ancorado em vários palácios. O `Vinculo` liga os dois. É
+   isso que permite compartilhar baralhos sem compartilhar palácios.
+
+## Fora de escopo (não implementar)
+
+- Gamificação, ranking, streak, pontos, conquistas ou qualquer recurso social.
+- Geração de imagem por IA.
+- Framework de front-end, bundler, transpilador ou dependências npm.
+- Login, backend ou nuvem no MVP (ver "Onde entra o Firebase").
+
+## Stack e convenções
+
+- HTML, CSS e JavaScript vanilla com **ES modules**, sem build. Roda com
+  qualquer servidor estático (`python3 -m http.server`).
+- Nomes de variáveis, funções, arquivos e mensagens de commit **em português**.
+  Termos técnicos consagrados (`render`, `id`, `fetch`) ficam como estão.
+- Interface montada com `h(tag, props, ...filhos)` de `js/ui/comum.js`. Não use
+  `innerHTML` com dados do usuário.
+- Cada tela é um módulo em `js/ui/` que exporta
+  `async render(raiz, parametros)`. Se a tela registra ouvintes globais, ela
+  devolve uma função de limpeza.
+- Rotas por hash: `#/secao/param1/param2` (ver o cabeçalho de `js/app.js`).
+- **Toda persistência passa por `js/storage.js`**, sempre com `await`. Nenhum
+  outro módulo toca `localStorage`. A única exceção é a preferência de tema
+  (`pm:tema`), que é do aparelho e não do usuário.
+- Datas de revisão são strings locais `AAAA-MM-DD` (`srs.hoje()`), comparadas
+  como texto. Datas de criação são ISO completas.
+- Acessibilidade é requisito:
+  - todo controle tem rótulo (`<label>` ou `aria-label`);
+  - erros ligados ao campo por `aria-describedby` e marcados com `aria-invalid`;
+  - mudanças anunciadas por `anunciar()` (região `aria-live`);
+  - foco levado ao título ao trocar de tela;
+  - alvos de toque de pelo menos 44 px;
+  - tudo operável por teclado.
+- Cores só por tokens em `:root`. O tema escuro redefine os mesmos tokens, tanto
+  em `prefers-color-scheme` quanto em `[data-theme="escuro"]`.
+- Precisa funcionar em 360 px de largura sem rolagem horizontal.
+- **Ao alterar qualquer arquivo servido, aumente `VERSAO` em `sw.js`**. Se o
+  arquivo for novo, inclua-o também em `ARQUIVOS`.
+
+## Modelo de dados
+
+```js
+Palacio  { id, nome, criadoEm, fotoURL: null, loci: [{ id, ordem, nome }] }
+Baralho  { id, nome, area, criadoEm, itens: [{ id, ordem, texto, palavraChave? }] }
+Vinculo  { id, palacioId, baralhoId, locusId, itemId, imagem,
+           srs: { caixa, proximaRevisao, acertos, erros } }
+```
+
+Regras e decisões:
+
+- `palavraChave` é opcional e mora no **item do baralho**, porque vale para
+  qualquer palácio e viaja junto quando o baralho é exportado. Vazia: o app
+  sugere uma com `extrairPalavraChave`.
+- `imagem` (a cena) mora no **vínculo**: é pessoal e depende do lugar.
+- **Um item por lugar** em cada par palácio + baralho, e cada item tem no
+  máximo um vínculo por par.
+- Remover um lugar ou item apaga, ao salvar e com confirmação, os vínculos que
+  dependiam dele. Reordenar nunca apaga vínculos.
+- Apagar um palácio ou baralho apaga os vínculos dele, mas não o outro lado.
+- Formato de exportação de baralho: `{ formato: "palacio-da-memoria/baralho",
+  versao: 1, baralho: { nome, area, itens: [{ ordem, texto, palavraChave? }] } }`.
+  Nunca inclui palácio, vínculos nem cenas.
+
+## Repetição espaçada (`js/srs.js`)
+
+Caixas de Leitner 1–5, com intervalos de 1, 3, 7, 16 e 35 dias.
+
+- **errei**: caixa 1, revisão hoje, `erros + 1`.
+- **difícil**: mantém a caixa, `acertos + 1`.
+- **fácil**: caixa + 1 (máximo 5), `acertos + 1`.
+
+No percurso, só vínculos vencidos alteram o SRS; os outros são treino.
+
+## Gerador de cenas (`js/mnemonic.js`)
+
+Interface estável: `async sugerir(item, locus) → [3 strings distintas]`.
+
+- Faz concordância de gênero e número e as contrações (ao/à, do/da, no/na) a
+  partir da primeira palavra.
+- As listas `FEMININOS` e `MASCULINOS` corrigem as exceções.
+- Itens com números viram um "letreiro luminoso".
+- `gerarCenas(item, locus, aleatorio)` é a versão síncrona, que aceita um
+  sorteio determinístico para testes.
+
+## Onde entra o Firebase (V2 — preparado, NÃO implementado)
+
+- **Firestore**: reimplementar `js/storage.js` com a mesma interface. O mapa
+  de cada função está no comentário do topo do arquivo. Caminho sugerido:
+  `usuarios/{uid}/{palacios|baralhos|vinculos}/{id}`. Os filtros de
+  `consultar` e `removerOnde` são de igualdade simples, de propósito, para
+  caberem em `where()`. Habilitar a persistência offline do Firestore para
+  manter a revisão sem rede.
+- **Auth**: em `js/app.js`, dentro de `iniciar()`, antes de
+  `semearSeNecessario()`. Esperar `onAuthStateChanged` e passar o `uid` para a
+  camada de storage. Sem usuário, o app continua local (modo convidado).
+- **Storage**: guardar a foto do palácio (V2) e salvar a URL em
+  `Palacio.fotoURL`.
+- **Baralhos compartilhados**: coleção pública `baralhos-publicos/{id}`, no
+  mesmo formato da exportação, só para leitura dos alunos.
+- O SDK do Firebase entra por import de módulo ES via CDN oficial, ainda sem build.
+
+## Como testar
+
+Não há suíte no repositório (zero dependências). Para validar uma mudança:
+
+1. Rode `python3 -m http.server` e abra o app com o DevTools em 360 px.
+2. Faça o fluxo completo: criar palácio, criar baralho, ancorar, percorrer.
+3. Confira o console limpo e recarregue para ver os dados persistirem.
+4. Em *Application → Service Workers*, marque *Offline* e percorra um palácio.
+5. Para zerar e recarregar a semente, apague as chaves `pm:v1:*` do localStorage.
