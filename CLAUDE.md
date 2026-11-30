@@ -132,11 +132,22 @@ Interface estável: `async sugerir(item, locus) → [3 strings distintas]`.
 - `gerarCenas(item, locus, aleatorio)` é a versão síncrona, que aceita um
   sorteio determinístico para testes.
 
-## Modo filme (`js/ui/filme.js` + `js/efeitos.js`)
+## Modo filme (`js/ui/filme.js` + `js/efeitos.js` + `js/cenario.js`)
 
 - Rota `#/percurso/:palacioId/:baralhoId/filme`: é um modo do Percurso, não uma
   quinta tela. Segue a ordem dos lugares, como o percurso.
-- **Só texto animado em CSS.** Não gera imagem e não deve passar a gerar.
+- **Palco ilustrado + texto animado.** A pedido do autor (2026-11-30), o filme
+  tem desenhos, não só texto. Continua **sem geração de imagem por IA**: são
+  adereços vetoriais desenhados à mão em `cenario.js`, combinados pelo app.
+  - O lugar vira um adereço escolhido pelo nome (`escolherAdereco`, regras em
+    `REGRAS_ADERECO`; sem correspondência, um pedestal com o nome).
+  - O item vira um personagem com a palavra-chave, que entra e bate no adereço.
+  - `planejarCena(segmentos)` decide a ação: um efeito de forma (gigante,
+    minúsculo, invertido, gira, gelatina, derrete), camadas que se somam
+    (fogo, gelo, multiplica, neon) e o texto do balão (o que a cena grita, o
+    som do verbo de impacto em `SONS`, ou o som do efeito).
+  - Para um lugar novo: some um desenho em `ADERECOS` (caixa 160 × 170, chão em
+    y = 170, cores só por tokens `--cn-*`) e uma regra em `REGRAS_ADERECO`.
 - **Não altera o SRS.** É pré-visualização; a revisão continua sendo o percurso.
 - `segmentar(cena, { palavraChave, lugar })` é puro: devolve as palavras com o
   efeito de cada uma. A palavra-chave e o lugar têm prioridade, depois as

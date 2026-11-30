@@ -62,11 +62,16 @@ funciona sem internet.
    autoavalia (**errei / difícil / fácil**, ou as teclas 1, 2 e 3). No fim,
    aparecem o placar, o que revisar e a opção de **repercorrer os que errei**.
 5. **Modo filme** (botão **▶ Assistir filme** no Percurso e no fim do Ancorar):
-   o app passeia sozinho pelo palácio, na ordem dos lugares. O nome do lugar
-   chega na tela, a cena surge palavra por palavra com efeitos de texto
+   o app passeia sozinho pelo palácio, na ordem dos lugares. Cada parada tem
+   um palco desenhado: o lugar aparece como objeto (porta, quadro de luz,
+   bancada, PC, sofá, semáforo e mais 17), e o item vira um personagem com a
+   palavra-chave, que entra correndo e bate nele. O que a cena diz vira ação
+   ("em chamas" põe fogo, "gigante" faz crescer, "congelado" prende no gelo,
+   "corta" estoura um CHAC!). Embaixo, a cena surge palavra por palavra com efeitos de texto
    ("em chamas" tremula, "gigante" cresce, "derretendo" escorre, "TRAC!" vira
    onomatopeia, verbos de impacto sacodem a tela) e, no fim, o item é revelado.
-   É só texto animado, sem imagem gerada, e **não conta como revisão**: serve
+   Os desenhos são vetoriais, feitos à mão e combinados pelo app, sem imagem
+   gerada por IA. O filme **não conta como revisão**: serve
    para reforçar a cena antes de percorrer sem ajuda.
 
 O app já vem com o conteúdo do **mapa SENAI 106-2026 (Eletroeletrônica e
@@ -115,6 +120,7 @@ js/srs.js              caixas de Leitner
 js/semente.js          aplica a semente nova sem duplicar o que já existe
 js/mnemonic.js         gerador de cenas por template
 js/efeitos.js          efeitos de texto do modo filme (por sentido da palavra)
+js/cenario.js          palco ilustrado do modo filme (objetos desenhados + ações)
 js/ui/                 uma tela por módulo (mapas, palacios, baralhos, ancorar, percurso, filme)
 data/seed.json         dados semente da primeira execução
 assets/icons/          ícones do PWA
