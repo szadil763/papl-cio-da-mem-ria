@@ -38,12 +38,12 @@ const PALAVRAS = [
   [/^(minúscul[oa]s?|formigas?|miniatura)$/u, 'minusculo'],
   [/^(chamas?|fogo|queimad[oa]s?|queimando|incendi\p{L}*|faíscas?)$/u, 'fogo'],
   [/^(derret\p{L}*|escorr\p{L}*|pingando)$/u, 'derrete'],
-  [/^(multiplicad[oa]s?|cópias?)$/u, 'multiplica'],
+  [/^(multiplicad[oa]s?|cópias?|montanhas?|pilhas?|empilh\p{L}*|espalhad[oa]s?|dezenas|centenas|milhares)$/u, 'multiplica'],
   [/^(congelad[oa]s?|congela|gelo|gelad[oa]s?)$/u, 'gelo'],
-  [/^(neon|brilh\p{L}*|luminos[oa]s?|piscando)$/u, 'neon'],
+  [/^(neon|brilh\p{L}*|luminos[oa]s?|piscando|acende|acendem|acesa|aceso|ilumin\p{L}*)$/u, 'neon'],
   [/^(gir\p{L}*|pião|hélice|rodopi\p{L}*)$/u, 'gira'],
   [/^(gelatina|tremendo|treme)$/u, 'gelatina'],
-  [/^(esmag\p{L}*|martel\p{L}*|mord\p{L}*|chut\p{L}*|golpe\p{L}*|pisote\p{L}*|explod\p{L}*|perfur\p{L}*|serr[ao]\p{L}*|sacod\p{L}*|sacud\p{L}*|estalo|tapa|engol\p{L}*|arranc\p{L}*|amarr\p{L}*|espreme\p{L}*|empurr\p{L}*)$/u, 'impacto'],
+  [/^(esmag\p{L}*|martel\p{L}*|mord\p{L}*|chut\p{L}*|golpe\p{L}*|pisote\p{L}*|explod\p{L}*|perfur\p{L}*|serr[ao]\p{L}*|sacod\p{L}*|sacud\p{L}*|estalo|tapa|engol\p{L}*|arranc\p{L}*|amarr\p{L}*|espreme\p{L}*|empurr\p{L}*|cort[aeo]\p{L}*|guilhotina|tranc[ao]\p{L}*|varre\p{L}*|enxot\p{L}*|afund\p{L}*|esmurr\p{L}*|bat[ei]\p{L}*|chicote\p{L}*)$/u, 'impacto'],
   [/^(gritando|grita|gritam|berr\p{L}*|sirene)$/u, 'grito'],
 ];
 

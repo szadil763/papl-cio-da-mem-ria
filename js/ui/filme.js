@@ -7,11 +7,13 @@
  *
  * É uma pré-visualização para reforçar a cena. NÃO conta como revisão e não
  * mexe nas caixas de Leitner: depois do filme, o usuário percorre sem ajuda.
- * Só texto animado em CSS: nenhuma imagem é gerada.
+ * O palco ilustrado vem de cenario.js: desenhos vetoriais feitos à mão,
+ * combinados pelo app. Nenhuma imagem é gerada por IA.
  */
 
 import * as db from '../storage.js';
 import { segmentar } from '../efeitos.js';
+import { desenharCenario } from '../cenario.js';
 import { extrairPalavraChave } from '../mnemonic.js';
 import { h, titulo, anunciar, vazio, naoEncontrado, porOrdem, plural } from './comum.js';
 
@@ -125,6 +127,7 @@ export async function render(raiz, palacioId, baralhoId) {
       style: primeiroImpacto >= 0 ? `--tremor:${ATRASO_CENA + primeiroImpacto * PASSO_PALAVRA + 150}ms` : null,
     },
     h('p', { class: 'filme-passo' }, `Lugar ${locus.ordem} · parada ${passo + 1} de ${total}`),
+    h('div', { class: 'palco-moldura' }, desenharCenario({ lugar: locus.nome, palavraChave, segmentos })),
     h('h2', { class: 'filme-locus', tabindex: '-1' }, locus.nome),
     cena,
     h('p', { class: 'filme-item', style: `--d-item:${atrasoItem}ms` },

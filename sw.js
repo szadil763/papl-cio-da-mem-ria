@@ -7,7 +7,7 @@
  * baixarem a versão nova.
  */
 
-const VERSAO = 'pm-v3';
+const VERSAO = 'pm-v4';
 const ARQUIVOS = [
   './',
   'index.html',
@@ -18,6 +18,7 @@ const ARQUIVOS = [
   'js/srs.js',
   'js/mnemonic.js',
   'js/efeitos.js',
+  'js/cenario.js',
   'js/semente.js',
   'js/ui/comum.js',
   'js/ui/mapas.js',

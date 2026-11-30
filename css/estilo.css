@@ -26,6 +26,30 @@
   --sombra: 0 1px 2px rgb(0 0 0 / .06), 0 6px 18px rgb(0 0 0 / .05);
   --fx-fogo: #c2410c;
   --ramo-1: #b42318;
+  --cn-parede: #dde3e9;
+  --cn-parede-esc: #c4ccd5;
+  --cn-chao: #c2cad2;
+  --cn-chao-esc: #a9b2bc;
+  --cn-madeira: #c98f55;
+  --cn-madeira-esc: #8e5a2f;
+  --cn-metal: #9aa5b1;
+  --cn-metal-esc: #4a535e;
+  --cn-claro: #f4f5f6;
+  --cn-tela: #16384a;
+  --cn-verde: #1f9d4c;
+  --cn-vermelho: #d62f2f;
+  --cn-amarelo: #ffcc00;
+  --cn-azul: #3f7fd8;
+  --cn-azul-esc: #2c5fa8;
+  --cn-folha: #3c9a4a;
+  --cn-folha-clara: #7cc576;
+  --cn-contorno: #161a1f;
+  --cn-token: #ff8fb1;
+  --cn-olho: #ffffff;
+  --cn-gelo: rgb(143 211 255 / .55);
+  --cn-fogo: #ff6a13;
+  --cn-fogo-2: #ffc23c;
+  --cn-brilho: rgb(255 143 177 / .9);
   --ramo-2: #9a5b00;
   --ramo-3: #0f6b5c;
   --ramo-4: #175cd3;
@@ -69,6 +93,30 @@
     --sombra: 0 1px 2px rgb(0 0 0 / .4);
     --fx-fogo: #ff8a3d;
     --ramo-1: #ff8f86;
+    --cn-parede: #262d36;
+    --cn-parede-esc: #1d232a;
+    --cn-chao: #1a2027;
+    --cn-chao-esc: #13181d;
+    --cn-madeira: #a8723f;
+    --cn-madeira-esc: #6d4422;
+    --cn-metal: #7d8894;
+    --cn-metal-esc: #5d6874;
+    --cn-claro: #d9dde2;
+    --cn-tela: #0a1f2b;
+    --cn-verde: #1f9d4c;
+    --cn-vermelho: #d62f2f;
+    --cn-amarelo: #ffcc00;
+    --cn-azul: #3f7fd8;
+    --cn-azul-esc: #2c5fa8;
+    --cn-folha: #3c9a4a;
+    --cn-folha-clara: #7cc576;
+    --cn-contorno: #0b0e11;
+    --cn-token: #ff8fb1;
+    --cn-olho: #ffffff;
+    --cn-gelo: rgb(143 211 255 / .55);
+    --cn-fogo: #ff6a13;
+    --cn-fogo-2: #ffc23c;
+    --cn-brilho: rgb(255 143 177 / .9);
     --ramo-2: #f1c46e;
     --ramo-3: #5cc9b0;
     --ramo-4: #84b4ff;
@@ -106,6 +154,30 @@
   --sombra: 0 1px 2px rgb(0 0 0 / .4);
   --fx-fogo: #ff8a3d;
   --ramo-1: #ff8f86;
+  --cn-parede: #262d36;
+  --cn-parede-esc: #1d232a;
+  --cn-chao: #1a2027;
+  --cn-chao-esc: #13181d;
+  --cn-madeira: #a8723f;
+  --cn-madeira-esc: #6d4422;
+  --cn-metal: #7d8894;
+  --cn-metal-esc: #5d6874;
+  --cn-claro: #d9dde2;
+  --cn-tela: #0a1f2b;
+  --cn-verde: #1f9d4c;
+  --cn-vermelho: #d62f2f;
+  --cn-amarelo: #ffcc00;
+  --cn-azul: #3f7fd8;
+  --cn-azul-esc: #2c5fa8;
+  --cn-folha: #3c9a4a;
+  --cn-folha-clara: #7cc576;
+  --cn-contorno: #0b0e11;
+  --cn-token: #ff8fb1;
+  --cn-olho: #ffffff;
+  --cn-gelo: rgb(143 211 255 / .55);
+  --cn-fogo: #ff6a13;
+  --cn-fogo-2: #ffc23c;
+  --cn-brilho: rgb(255 143 177 / .9);
   --ramo-2: #f1c46e;
   --ramo-3: #5cc9b0;
   --ramo-4: #84b4ff;
@@ -546,6 +618,79 @@ progress::-moz-progress-bar { background: var(--destaque); border-radius: 999px;
   .filme { padding: 2rem 2rem 2.25rem; min-height: 24rem; }
   .filme-locus { font-size: 3rem; }
   .filme-cena { font-size: 1.5rem; }
+}
+
+/* ---------- Palco ilustrado do filme (js/cenario.js) ----------
+   Ciclo de 4,5 s: o personagem (item) entra, bate no adereço (lugar), o
+   balão estoura e o efeito da cena toma conta. */
+
+.palco-moldura {
+  border: 2px solid var(--cn-contorno); border-radius: var(--raio); overflow: hidden;
+  background: var(--cn-parede); margin: .25rem 0 .5rem;
+}
+.palco-filme { display: block; width: 100%; height: auto; }
+.palco-filme * { transform-box: fill-box; transform-origin: center; }
+.palco-filme .r { stroke: var(--cn-contorno); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+.palco-filme .tk-texto { font-family: var(--sans); font-weight: 800; fill: var(--cn-contorno); }
+.palco-filme .ad-placa { font: 700 13px var(--sans); fill: var(--cn-contorno); }
+.palco-filme .balao-texto { font-family: var(--sans); font-weight: 900; fill: var(--cn-contorno); }
+.palco-filme .tk-gelo { fill: var(--cn-gelo); }
+.palco-filme .tk-chama { fill: var(--cn-fogo); }
+.palco-filme .tk-chama.b { fill: var(--cn-fogo-2); }
+.palco-filme .tk-pingos circle { fill: var(--cn-token); }
+.palco-filme .tk-copia { opacity: .35; }
+
+.palco-filme .tk-mov { animation: tk-entra 4.5s cubic-bezier(.5, 0, .3, 1) infinite; }
+.palco-filme .ad { animation: ad-tranco 4.5s ease-out infinite; }
+.palco-filme .balao { animation: balao 4.5s ease-out infinite; }
+.palco-filme .tk-fogo, .palco-filme .tk-gelo, .palco-filme .tk-copia, .palco-filme .tk-pingos { animation: camada 4.5s steps(1) infinite; }
+.palco-filme .tk-chama { animation: chama-p .32s ease-in-out infinite alternate; transform-origin: bottom center; }
+.palco-filme .tk-pingos { animation: pingos 4.5s ease-in infinite; }
+
+.st-gigante .tk-fx { animation: st-gigante 4.5s cubic-bezier(.3, 1.5, .5, 1) infinite; transform-origin: bottom center; }
+.st-minusculo .tk-fx { animation: st-minusculo 4.5s ease-out infinite; transform-origin: bottom center; }
+.st-invertido .tk-fx { animation: st-invertido 4.5s cubic-bezier(.5, -.4, .5, 1.4) infinite; }
+.st-gira .tk-fx { animation: st-gira 4.5s ease-in-out infinite; }
+.st-gelatina .tk-fx { animation: st-gelatina 4.5s ease-in-out infinite; transform-origin: bottom center; }
+.st-derrete .tk-fx { animation: st-derrete 4.5s ease-in infinite; transform-origin: top center; }
+.st-neon .tk-brilho { animation: st-neon 4.5s ease-in-out infinite; }
+
+@keyframes tk-entra {
+  0% { transform: translateX(-190px); } 22% { transform: translateX(-10px); }
+  36% { transform: translateX(58px); } 44%, 100% { transform: translateX(30px); }
+}
+@keyframes ad-tranco {
+  0%, 35% { transform: none; } 38% { transform: translateX(7px) rotate(1.5deg); }
+  42% { transform: translateX(-4px) rotate(-1deg); } 48%, 100% { transform: none; }
+}
+@keyframes balao {
+  0%, 35% { transform: scale(0); opacity: 0; } 40% { transform: scale(1.3) rotate(-8deg); opacity: 1; }
+  48%, 86% { transform: scale(1) rotate(-4deg); opacity: 1; } 94%, 100% { transform: scale(1); opacity: 0; }
+}
+@keyframes camada { 0%, 43% { opacity: 0; } 44%, 100% { opacity: 1; } }
+@keyframes chama-p { from { transform: scale(.9, .82) skewX(-5deg); } to { transform: scale(1.08, 1.12) skewX(5deg); } }
+@keyframes pingos { 0%, 44% { transform: translateY(0); opacity: 0; } 50% { opacity: 1; } 100% { transform: translateY(26px); opacity: 0; } }
+@keyframes st-gigante { 0%, 44% { transform: none; } 56%, 100% { transform: scale(1.55); } }
+@keyframes st-minusculo { 0%, 44% { transform: none; } 56%, 100% { transform: scale(.5); } }
+@keyframes st-invertido { 0%, 44% { transform: none; } 58%, 100% { transform: rotate(180deg); } }
+@keyframes st-gira { 0%, 44% { transform: none; } 100% { transform: rotate(1080deg); } }
+@keyframes st-gelatina {
+  0%, 44% { transform: none; } 52% { transform: scale(1.25, .72); } 60% { transform: scale(.86, 1.16); }
+  68% { transform: scale(1.12, .9); } 76% { transform: scale(.95, 1.05); } 84%, 100% { transform: none; }
+}
+@keyframes st-derrete { 0%, 44% { transform: none; } 100% { transform: scale(1.15, .55) skewX(-8deg); } }
+@keyframes st-neon {
+  0%, 44% { filter: none; } 55%, 75% { filter: drop-shadow(0 0 6px var(--cn-brilho)) drop-shadow(0 0 14px var(--cn-brilho)); }
+  65%, 100% { filter: drop-shadow(0 0 3px var(--cn-brilho)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .palco-filme .tk-mov { transform: translateX(30px); }
+  .palco-filme .tk-fogo, .palco-filme .tk-gelo, .palco-filme .tk-copia, .palco-filme .balao { opacity: 1; }
+  .palco-filme .balao { transform: rotate(-4deg); }
+  .st-gigante .tk-fx { transform: scale(1.4); }
+  .st-minusculo .tk-fx { transform: scale(.6); }
+  .st-invertido .tk-fx { transform: rotate(180deg); }
 }
 
 /* ---------- Mapas mentais ----------
