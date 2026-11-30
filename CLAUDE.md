@@ -41,6 +41,8 @@ próprio estudo e entrega baralhos prontos aos alunos.
   `async render(raiz, parametros)`. Se a tela registra ouvintes globais, ela
   devolve uma função de limpeza.
 - Rotas por hash: `#/secao/param1/param2` (ver o cabeçalho de `js/app.js`).
+- Seções: Mapas, Palácios, Baralhos, Ancorar e Percurso (o modo filme é parte
+  do Percurso).
 - **Toda persistência passa por `js/storage.js`**, sempre com `await`. Nenhum
   outro módulo toca `localStorage`. A única exceção é a preferência de tema
   (`pm:tema`), que é do aparelho e não do usuário.
@@ -66,6 +68,8 @@ Palacio  { id, nome, criadoEm, fotoURL: null, loci: [{ id, ordem, nome }] }
 Baralho  { id, nome, area, criadoEm, itens: [{ id, ordem, texto, palavraChave? }] }
 Vinculo  { id, palacioId, baralhoId, locusId, itemId, imagem,
            srs: { caixa, proximaRevisao, acertos, erros } }
+Mapa     { id, nome, criadoEm, origem?, raiz: No }
+No       { id, texto, filhos: [No], baralhoId?, itemId? }
 ```
 
 Regras e decisões:
@@ -82,6 +86,30 @@ Regras e decisões:
 - Formato de exportação de baralho: `{ formato: "palacio-da-memoria/baralho",
   versao: 1, baralho: { nome, area, itens: [{ ordem, texto, palavraChave? }] } }`.
   Nunca inclui palácio, vínculos nem cenas.
+
+## Mapas mentais (`js/ui/mapas.js`)
+
+- Seção **Mapas** (`#/mapas`, `#/mapas/:id`). É a quinta seção da navegação,
+  pedida depois do MVP de quatro telas.
+- O mapa é uma árvore: tema central → ramos → sub-ramos → folhas. A **ordem dos
+  filhos é dado**, como a ordem dos lugares, porque vai guiar a conversão.
+- Um nó pode apontar para um baralho (`baralhoId`) ou para um item (`itemId`).
+  O mapa semente SENAI 106-2026 é: área → baralho → item.
+- No celular o mapa é uma árvore recolhível (`<details>`), com uma cor por ramo
+  principal (`--ramo-1..6`). Um mapa radial não cabe em 360 px.
+- Hoje só visualiza. **Próximo passo: transformar o mapa em palácio.** A
+  regra de conversão ainda não foi decidida com o autor; não invente uma.
+
+## Semente versionada (`data/seed.json` + `js/semente.js`)
+
+- `seed.json` tem `versao`. O app guarda a versão aplicada
+  (`pm:v1:semente-versao`; a chave legada `pm:v1:semeado` vale como versão 1).
+- Instalação nova recebe tudo. Quem já usa recebe só o que é novo, via
+  `mesclar()`: o que já existe pelo id ou pelo **mesmo nome** não é duplicado;
+  vínculos são religados ao palácio e ao baralho que já existem (lugares pela
+  ordem, itens pela ordem quando o texto é igual) e só entram se o lugar e o
+  item estiverem livres. Nada que o usuário editou é sobrescrito.
+- Ao mudar a semente, **aumente `versao`**.
 
 ## Repetição espaçada (`js/srs.js`)
 
@@ -144,3 +172,5 @@ Não há suíte no repositório (zero dependências). Para validar uma mudança:
 3. Confira o console limpo e recarregue para ver os dados persistirem.
 4. Em *Application → Service Workers*, marque *Offline* e percorra um palácio.
 5. Para zerar e recarregar a semente, apague as chaves `pm:v1:*` do localStorage.
+6. Ao mexer na semente, teste também a atualização de um aparelho que já tinha a
+   versão anterior: nada pode duplicar e o histórico de revisão deve continuar.
