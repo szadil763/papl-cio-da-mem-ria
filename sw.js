@@ -7,7 +7,7 @@
  * baixarem a versão nova.
  */
 
-const VERSAO = 'pm-v4';
+const VERSAO = 'pm-v5';
 const ARQUIVOS = [
   './',
   'index.html',
@@ -20,8 +20,10 @@ const ARQUIVOS = [
   'js/efeitos.js',
   'js/cenario.js',
   'js/semente.js',
+  'js/mapaviz.js',
   'js/ui/comum.js',
   'js/ui/mapas.js',
+  'js/ui/mapas-visoes.js',
   'js/ui/palacios.js',
   'js/ui/baralhos.js',
   'js/ui/ancorar.js',
