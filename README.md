@@ -106,6 +106,26 @@ Em **Mapas → + Novo mapa**, envie arquivos com o conteúdo e o app monta o map
   Mapas com baralhos ligados (como o do SENAI) não são editados por texto, para
   não perder as ligações.
 
+### Levar o mapa para um palácio
+
+Na tela do mapa, **Levar o mapa para um palácio** (ou **Levar este ramo...**, se
+você entrou num ramo; também há o atalho no painel do tópico, nos cartões do
+Kanban e na Lista). O app mostra o que vai acontecer **antes** de criar:
+
+- **Cada grupo de tópicos vira um baralho**, na ordem do mapa. Se o tópico já é
+  um baralho (como no mapa do SENAI), o app usa o que já existe.
+- **Cada baralho é ancorado no seu palácio**: o 1º tópico no 1º lugar, o 2º no
+  2º, e assim por diante. Você escolhe um palácio que já tem ou cria um novo
+  digitando os lugares.
+- **Os lugares são seus.** O app nunca transforma um tópico em lugar, porque o
+  método funciona com espaços reais que você conhece. Os "lugares provisórios"
+  (Lugar 1, 2, 3...) servem só para começar; troque depois em Palácios.
+- **Cada item ganha uma cena sugerida**, que você revisa em Ancorar: a cena que
+  você mesmo inventa gruda mais. Dá para desligar as sugestões.
+- Se faltarem lugares, o app avisa e oferece **completar com lugares novos**.
+- Os tópicos do mapa passam a apontar para os baralhos criados, então repetir a
+  conversão não duplica nada. Mapas com baralhos ligados não são editados por texto.
+
 O app já vem com o conteúdo do **mapa SENAI 106-2026 (Eletroeletrônica e
 Automação)**:
 
@@ -151,6 +171,7 @@ js/storage.js          camada de persistência (localStorage hoje, Firestore dep
 js/srs.js              caixas de Leitner
 js/mapaviz.js          geometria dos mapas (mental, árvore, blocos), sem DOM
 js/importar.js         lê arquivos (Word, PowerPoint, texto...) e monta a estrutura do mapa
+js/conversao.js        leva um ramo do mapa para um palácio (baralhos + ancoragem)
 js/semente.js          aplica a semente nova sem duplicar o que já existe
 js/mnemonic.js         gerador de cenas por template
 js/efeitos.js          efeitos de texto do modo filme (por sentido da palavra)
@@ -186,8 +207,6 @@ mas o teste final no aparelho fica a cargo de quem publicar.
 
 - **PDF e formatos antigos do Office** (.doc, .ppt, .odt): não são lidos. Salve
   como Word (.docx), PowerPoint (.pptx) ou texto (.txt).
-- **Transformar mapa mental em palácio.** O mapa hoje só é visualizado;
-  criar e editar mapas também ficou para depois.
 - **Outros tipos de mapa**, candidatos para a próxima rodada: fluxograma ou
   sequência (bom para etapas em ordem, como o NR-10), espinha de peixe, anéis
   (sunburst), linha do tempo e mapa conceitual com ligações nomeadas.

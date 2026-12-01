@@ -137,9 +137,30 @@ Regras e decisões:
   - limite de 5000 tópicos por mapa e 600 caracteres por tópico;
   - só mapas **sem `baralhoId`/`itemId`** (`temVinculos`) são editáveis como
     texto, porque o texto não guarda as ligações.
-- Hoje, os mapas só são visualizados e editados por texto. **Próximo passo:
-  transformar o mapa em palácio.** A regra de conversão ainda não foi decidida
-  com o autor; não invente uma.
+- **Levar o mapa para um palácio** (`#/mapas/palacio/:mapaId[/:noId]`, em
+  `js/ui/mapas-palacio.js`; regra em `js/conversao.js`). Pedido do autor
+  ("transforme o mapa mental em palácio") sem regra detalhada; a regra abaixo foi
+  escolhida para **respeitar o princípio 1** (os lugares são reais e do usuário,
+  então um tópico NUNCA vira lugar). Se o autor quiser outra, mude aqui:
+  - cada **grupo** (nó cujos filhos diretos são folhas) vira um **baralho**, com o
+    nome do nó, `area` = nome do nó pai e itens na ordem do mapa
+    (`gruposDoRamo`). Nó com `baralhoId` válido reaproveita o baralho existente;
+  - cada baralho é **ancorado** no palácio escolhido (um que o usuário já tem ou
+    um novo, com lugares que ele digita): o item N no lugar livre N, na ordem
+    (`planejarConversao`). Item já ancorado é pulado; item sem lugar livre
+    fica sem lugar (termina em Ancorar). "Completar com lugares novos"
+    acrescenta "Lugar N" ao palácio, só quando o usuário marca;
+  - cada vínculo ganha uma **cena sugerida** (a primeira de `sugerir`; o usuário
+    revisa em Ancorar) e SRS novo (caixa 1, vence hoje);
+  - os nós do mapa passam a apontar para os baralhos e itens criados, então
+    repetir a conversão **não duplica** nada (e o mapa deixa de ser editável por
+    texto, por ter ligações);
+  - a tela mostra uma **prévia** (baralhos, lugar a lugar, avisos) e só grava ao
+    confirmar. `aplicarConversao` não é atômica (localStorage): em caso de falha
+    parte pode ter sido criada, e a mensagem orienta a conferir.
+  - Entradas: botão "Levar o mapa/ramo para um palácio" na tela do mapa (usa o ramo
+    em foco), "Levar para um palácio" no painel do tópico, nos cartões do Kanban e
+    na Lista.
 
 ## Semente versionada (`data/seed.json` + `js/semente.js`)
 
@@ -229,5 +250,8 @@ Não há suíte no repositório (zero dependências). Para validar uma mudança:
 7. Ao mexer na importação, teste com arquivos de verdade de cada formato (um .docx
    com títulos, lista e tabela; um .pptx com slides fora de ordem; um .txt em
    Windows-1252) e confira os acentos e os níveis no texto gerado.
-8. Ao mexer na semente, teste também a atualização de um aparelho que já tinha a
+8. Ao mexer na conversão, teste com o mapa do SENAI (baralhos já existentes, nada
+   duplica) e com um mapa criado do zero (baralhos novos, palácio novo, lugares
+   completados), e repita a conversão para ver que não faz nada na segunda vez.
+9. Ao mexer na semente, teste também a atualização de um aparelho que já tinha a
    versão anterior: nada pode duplicar e o histórico de revisão deve continuar.
