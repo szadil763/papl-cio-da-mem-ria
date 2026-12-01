@@ -18,6 +18,7 @@ import * as db from '../storage.js';
 import { h, titulo, vazio, naoEncontrado, plural, anunciar, confirmar } from './comum.js';
 import { caminhoAte, idsComFilhos, corDoCaminho, temVinculos, NUM_CORES } from '../mapaviz.js';
 import * as novoMapa from './mapas-novo.js';
+import * as paraPalacio from './mapas-palacio.js';
 import {
   criarMedidor, icone, desenharSvg, desenharKanban, desenharBlocos, desenharLista, desenharDetalhe,
 } from './mapas-visoes.js';
@@ -36,6 +37,7 @@ const limitar = (v, min, max) => Math.min(max, Math.max(min, v));
 
 export async function render(raiz, [id, visao, foco]) {
   if (id === 'novo') return novoMapa.render(raiz, null);
+  if (id === 'palacio' && visao) return paraPalacio.render(raiz, visao, foco);
   if (id === 'editar' && visao) return novoMapa.render(raiz, visao);
   if (id) return verMapa(raiz, id, visao, foco);
   return lista(raiz);
@@ -138,6 +140,7 @@ async function verMapa(raiz, id, visaoParam, focoParam) {
     h('button', { type: 'button', class: 'botao secundario', 'aria-label': 'Diminuir', onclick: () => zoomPor(1 / 1.25) }, '−'),
     h('button', { type: 'button', class: 'botao secundario', 'aria-label': 'Ajustar à tela', title: 'Ajustar à tela', onclick: ajustar }, icone('ajustar')),
     h('button', { type: 'button', class: 'botao secundario', 'aria-label': 'Aumentar', onclick: () => zoomPor(1.25) }, '+'));
+  const botaoPalacio = h('a', { class: 'botao', href: '#/mapas' }, 'Levar para um palácio');
   const area = h('div', { class: 'mv-area', tabindex: '-1' });
   const painel = h('div', { class: 'mv-painel' });
 
@@ -145,7 +148,7 @@ async function verMapa(raiz, id, visaoParam, focoParam) {
   function criarCtx() {
     const caminho = caminhoDoFoco();
     return {
-      foco: caminho.at(-1), corFoco: corDoCaminho(caminho),
+      mapaId: mapa.id, foco: caminho.at(-1), corFoco: corDoCaminho(caminho),
       expandidos: estado.expandidos, selecionado: estado.selecionado,
       baralhos, medir, aoClicar, focar, selecionar, anunciar,
     };
@@ -340,6 +343,8 @@ async function verMapa(raiz, id, visaoParam, focoParam) {
     botoesVisao.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.visao === estado.visao)));
     dica.textContent = VISOES.find((v) => v.id === estado.visao).dica;
     zoom.hidden = !ehSvg();
+    botaoPalacio.href = `#/mapas/palacio/${encodeURIComponent(mapa.id)}/${encodeURIComponent(estado.focoId)}`;
+    botaoPalacio.textContent = estado.focoId === mapa.raiz.id ? 'Levar o mapa para um palácio' : 'Levar este ramo para um palácio';
     botaoAbrir.hidden = botaoRecolher.hidden = estado.visao === 'blocos';
 
     const caminho = caminhoDoFoco();
@@ -384,8 +389,8 @@ async function verMapa(raiz, id, visaoParam, focoParam) {
     area,
     painel,
     mapa.origem ? h('p', { class: 'meta', style: 'margin-top:1rem' }, `Origem: ${mapa.origem}`) : null,
-    h('p', { class: 'dica' }, 'Em breve: transformar o mapa mental em palácio.'),
     h('div', { class: 'acoes' },
+      botaoPalacio,
       h('a', { class: 'botao secundario', href: '#/mapas' }, 'Voltar aos mapas'),
       temVinculos(mapa.raiz) ? null : h('a', { class: 'botao secundario', href: `#/mapas/editar/${encodeURIComponent(mapa.id)}` }, 'Editar texto')),
   );

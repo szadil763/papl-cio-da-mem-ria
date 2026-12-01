@@ -65,6 +65,8 @@ export function icone(nome) {
     ...ICONES[nome].map(([tag, atributos]) => elSvg(tag, atributos)));
 }
 
+const hrefPalacio = (ctx, no) => `#/mapas/palacio/${encodeURIComponent(ctx.mapaId)}/${encodeURIComponent(no.id)}`;
+
 const resumoDe = (no) => {
   const qtd = no.filhos?.length ?? 0;
   return no.baralhoId ? plural(qtd, 'item', 'itens') : plural(qtd, 'ramo', 'ramos');
@@ -170,9 +172,9 @@ export function desenharKanban(ctx) {
     const aberto = ctx.expandidos.has(no.id);
     const conteudo = h('div', { class: 'kb-conteudo', id: `kb-${no.id}`, hidden: !aberto },
       itens(sub, Boolean(no.baralhoId)),
-      baralho ? h('div', { class: 'mapa-acoes' },
-        h('a', { class: 'link-botao', href: `#/baralhos/${encodeURIComponent(baralho.id)}` }, 'Abrir baralho'),
-        h('a', { class: 'link-botao', href: '#/ancorar' }, 'Ancorar num palácio')) : null);
+      h('div', { class: 'mapa-acoes' },
+        baralho ? h('a', { class: 'link-botao', href: `#/baralhos/${encodeURIComponent(baralho.id)}` }, 'Abrir baralho') : null,
+        h('a', { class: 'link-botao', href: hrefPalacio(ctx, no) }, 'Levar para um palácio')));
     const li = h('li', { class: `kb-cartao${aberto ? ' aberto' : ''}` });
     const topo = h('button', {
       type: 'button', class: 'kb-topo', 'aria-expanded': String(aberto), 'aria-controls': `kb-${no.id}`,
@@ -293,9 +295,9 @@ export function desenharLista(ctx) {
       h('summary', {},
         h('span', { class: 'mapa-texto' }, n.texto),
         h('span', { class: 'mapa-conta' }, resumoDe(n))),
-      baralho ? h('div', { class: 'mapa-acoes' },
-        h('a', { class: 'link-botao', href: `#/baralhos/${encodeURIComponent(baralho.id)}` }, 'Abrir baralho'),
-        h('a', { class: 'link-botao', href: '#/ancorar' }, 'Ancorar num palácio')) : null,
+      h('div', { class: 'mapa-acoes' },
+        baralho ? h('a', { class: 'link-botao', href: `#/baralhos/${encodeURIComponent(baralho.id)}` }, 'Abrir baralho') : null,
+        h('a', { class: 'link-botao', href: hrefPalacio(ctx, n) }, 'Levar para um palácio')),
       h('ul', { class: 'mapa-filhos' }, filhos.map((f, i) => no(f, nivel + 1, cor, baralho ? i + 1 : 0))));
     detalhes.addEventListener('toggle', () => {
       if (detalhes.open) ctx.expandidos.add(n.id); else ctx.expandidos.delete(n.id);
@@ -324,5 +326,5 @@ export function desenharDetalhe(ctx, no, caminho) {
       filhos.length && no.id !== ctx.foco.id
         ? h('button', { type: 'button', class: 'link-botao', onclick: () => ctx.focar(no.id) }, 'Ver só este ramo') : null,
       baralho ? h('a', { class: 'link-botao', href: `#/baralhos/${encodeURIComponent(baralho.id)}` }, 'Abrir baralho') : null,
-      baralho ? h('a', { class: 'link-botao', href: '#/ancorar' }, 'Ancorar num palácio') : null));
+      filhos.length ? h('a', { class: 'link-botao', href: hrefPalacio(ctx, no) }, 'Levar para um palácio') : null));
 }
