@@ -89,14 +89,33 @@ Regras e decisões:
 
 ## Mapas mentais (`js/ui/mapas.js`)
 
-- Seção **Mapas** (`#/mapas`, `#/mapas/:id`). É a quinta seção da navegação,
-  pedida depois do MVP de quatro telas.
+- Seção **Mapas** (`#/mapas`, `#/mapas/:id[/:visao[/:focoId]]`). É a quinta
+  seção da navegação, pedida depois do MVP de quatro telas.
 - O mapa é uma árvore: tema central → ramos → sub-ramos → folhas. A **ordem dos
   filhos é dado**, como a ordem dos lugares, porque vai guiar a conversão.
 - Um nó pode apontar para um baralho (`baralhoId`) ou para um item (`itemId`).
   O mapa semente SENAI 106-2026 é: área → baralho → item.
-- No celular o mapa é uma árvore recolhível (`<details>`), com uma cor por ramo
-  principal (`--ramo-1..6`). Um mapa radial não cabe em 360 px.
+- **Cinco visualizações** do mesmo mapa (a pedido do autor, com referências de
+  mapa mental radial, árvore e Kanban): `mental`, `arvore`, `kanban`, `blocos`
+  (treemap) e `lista`. Em todas, tocar abre/fecha os ramos; os tópicos abertos
+  ficam num `Set` compartilhado entre as visões. "Ver só este ramo" (`focar`)
+  re-raiza o mapa naquele nó, com caminho para voltar. Visão e foco vão para a
+  URL por `history.replaceState` (não dispara nova navegação).
+- Arquitetura: `js/mapaviz.js` é **geometria pura** (medidas, `layoutMental`,
+  `layoutArvore`, `treemap`; testável no Node, sem DOM); `js/ui/mapas-visoes.js`
+  desenha cada visão; `js/ui/mapas.js` guarda o estado, o zoom e o painel.
+- A **ordem dos filhos é respeitada em todas as visões** (o treemap também mantém
+  a ordem). No mental os ramos seguem o sentido horário. Filhos de um nó com
+  `baralhoId` são ordenados e aparecem numerados.
+- Mental e Árvore são SVG; o tamanho do texto vem de um medidor de canvas
+  (`criarMedidor`) com a mesma fonte da página. Cada nó é `role="button"` com
+  `aria-label` completo e `aria-expanded`. Após redesenhar, o foco do teclado
+  volta ao tópico. A **Lista** é a alternativa mais acessível.
+- Cores: `--ramo-1..6` e `--ramo-texto` (texto sobre a cor do ramo, com
+  contraste nos dois temas). Ao entrar num ramo, ele mantém a cor de origem.
+- Para criar uma visualização nova: some o desenho em `mapas-visoes.js`, a
+  geometria em `mapaviz.js` (se precisar), o item em `VISOES` (`mapas.js`) e o
+  arquivo em `ARQUIVOS` de `sw.js`.
 - Hoje só visualiza. **Próximo passo: transformar o mapa em palácio.** A
   regra de conversão ainda não foi decidida com o autor; não invente uma.
 
@@ -183,5 +202,7 @@ Não há suíte no repositório (zero dependências). Para validar uma mudança:
 3. Confira o console limpo e recarregue para ver os dados persistirem.
 4. Em *Application → Service Workers*, marque *Offline* e percorra um palácio.
 5. Para zerar e recarregar a semente, apague as chaves `pm:v1:*` do localStorage.
-6. Ao mexer na semente, teste também a atualização de um aparelho que já tinha a
+6. Ao mexer nos mapas, confira as cinco visões em 360 px, abrindo e fechando
+   ramos, entrando num ramo e voltando pelo caminho.
+7. Ao mexer na semente, teste também a atualização de um aparelho que já tinha a
    versão anterior: nada pode duplicar e o histórico de revisão deve continuar.

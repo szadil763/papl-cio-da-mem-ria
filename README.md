@@ -49,8 +49,18 @@ funciona sem internet.
 
 ## Como usar
 
-0. **Mapas**: veja o conteúdo organizado como mapa mental, do tema central
-   até os tópicos. Cada ramo que é um baralho leva direto a ele.
+0. **Mapas**: veja o conteúdo organizado como mapa, do tema central até os
+   tópicos, em cinco visualizações:
+   - **Mental**: o tema no centro e os ramos coloridos para os dois lados;
+   - **Árvore**: organograma, com os ramos em colunas;
+   - **Kanban**: uma coluna por ramo, e os cartões abrem para mostrar os itens;
+   - **Blocos**: retângulos cujo tamanho mostra quantos tópicos cada ramo tem;
+   - **Lista**: recolhível, a mais simples de ler com leitor de tela.
+
+   Toque num tópico para abrir ou fechar seus ramos. **Ver só este ramo** entra
+   nele e o mostra como um mapa próprio; o caminho no topo volta. Itens de um
+   baralho aparecem numerados, porque a ordem importa. Cada baralho no mapa leva
+   direto a ele e à tela de ancorar. A visualização e o ramo ficam na URL.
 1. **Palácios**: crie um palácio e liste os lugares na ordem em que você anda
    por ele. Para reordenar, arraste pela alça ⠿, use os botões ↑ ↓ ou Alt+↑/↓.
 2. **Baralhos**: crie o conteúdo, item por item, em ordem. A palavra-chave
@@ -117,6 +127,7 @@ css/estilo.css         estilos, tema claro e escuro
 js/app.js              roteamento por hash e inicialização
 js/storage.js          camada de persistência (localStorage hoje, Firestore depois)
 js/srs.js              caixas de Leitner
+js/mapaviz.js          geometria dos mapas (mental, árvore, blocos), sem DOM
 js/semente.js          aplica a semente nova sem duplicar o que já existe
 js/mnemonic.js         gerador de cenas por template
 js/efeitos.js          efeitos de texto do modo filme (por sentido da palavra)
@@ -152,6 +163,9 @@ mas o teste final no aparelho fica a cargo de quem publicar.
 
 - **Transformar mapa mental em palácio.** O mapa hoje só é visualizado;
   criar e editar mapas também ficou para depois.
+- **Outros tipos de mapa**, candidatos para a próxima rodada: fluxograma ou
+  sequência (bom para etapas em ordem, como o NR-10), espinha de peixe, anéis
+  (sunburst), linha do tempo e mapa conceitual com ligações nomeadas.
 - **Percorrer o palácio ao contrário.** O percurso sempre anda da porta para a
   impressora. Por isso a reenergização da semente, ancorada na volta, aparece
   na revisão em ordem inversa (passo 5 primeiro).
