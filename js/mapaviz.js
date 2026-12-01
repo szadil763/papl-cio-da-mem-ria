@@ -85,6 +85,11 @@ export function caminhoAte(raiz, id, acumulado = []) {
   return null;
 }
 
+/** O mapa tem nós ligados a baralhos ou itens? Se tiver, não pode ser editado como texto. */
+export function temVinculos(no) {
+  return Boolean(no.baralhoId || no.itemId || (no.filhos ?? []).some(temVinculos));
+}
+
 /** Ids de todos os nós com filhos abaixo de `no` (para "abrir tudo"). */
 export function idsComFilhos(no, saida = new Set()) {
   for (const filho of no.filhos ?? []) {
