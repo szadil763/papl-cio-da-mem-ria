@@ -84,6 +84,28 @@ funciona sem internet.
    gerada por IA. O filme **não conta como revisão**: serve
    para reforçar a cena antes de percorrer sem ajuda.
 
+### Criar um mapa a partir de arquivos
+
+Em **Mapas → + Novo mapa**, envie arquivos com o conteúdo e o app monta o mapa:
+
+- **Formatos:** Word (`.docx`), PowerPoint (`.pptx`), texto e Markdown (`.txt`,
+  `.md`), HTML, OPML e JSON. Tudo é lido no seu aparelho; nada é enviado a lugar
+  nenhum e funciona sem internet. **PDF não é lido**: salve como Word ou texto.
+- **Estrutura:** o app aproveita o que o arquivo já tem. No Word, os estilos de
+  título e as listas com níveis; nos slides, o título e os tópicos de cada um (na
+  ordem da apresentação); no texto, títulos `#`, numeração `1.2.3`, listas com
+  marcadores e recuos; no HTML, títulos e listas (menu e rodapé são ignorados).
+  Sem nenhuma estrutura, cada parágrafo vira um ramo e suas frases, os filhos.
+- **Vários arquivos:** cada um vira um ramo do mapa. Com um arquivo só, os
+  títulos dele viram os ramos.
+- **Você confere e corrige antes de criar:** o resultado aparece como um texto
+  com um tópico por linha. Recue para criar sub-ramos (os botões **← Ramo** e
+  **Sub-ramo →** fazem isso nas linhas selecionadas) e edite à vontade. Também
+  dá para escrever o mapa do zero, sem arquivo.
+- **Depois:** **Editar texto** reabre o texto do mapa, e **Apagar** o remove.
+  Mapas com baralhos ligados (como o do SENAI) não são editados por texto, para
+  não perder as ligações.
+
 O app já vem com o conteúdo do **mapa SENAI 106-2026 (Eletroeletrônica e
 Automação)**:
 
@@ -128,6 +150,7 @@ js/app.js              roteamento por hash e inicialização
 js/storage.js          camada de persistência (localStorage hoje, Firestore depois)
 js/srs.js              caixas de Leitner
 js/mapaviz.js          geometria dos mapas (mental, árvore, blocos), sem DOM
+js/importar.js         lê arquivos (Word, PowerPoint, texto...) e monta a estrutura do mapa
 js/semente.js          aplica a semente nova sem duplicar o que já existe
 js/mnemonic.js         gerador de cenas por template
 js/efeitos.js          efeitos de texto do modo filme (por sentido da palavra)
@@ -161,6 +184,8 @@ mas o teste final no aparelho fica a cargo de quem publicar.
 
 ## O que ficou de fora do MVP
 
+- **PDF e formatos antigos do Office** (.doc, .ppt, .odt): não são lidos. Salve
+  como Word (.docx), PowerPoint (.pptx) ou texto (.txt).
 - **Transformar mapa mental em palácio.** O mapa hoje só é visualizado;
   criar e editar mapas também ficou para depois.
 - **Outros tipos de mapa**, candidatos para a próxima rodada: fluxograma ou

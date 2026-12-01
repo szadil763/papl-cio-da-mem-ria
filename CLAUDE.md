@@ -116,8 +116,30 @@ Regras e decisões:
 - Para criar uma visualização nova: some o desenho em `mapas-visoes.js`, a
   geometria em `mapaviz.js` (se precisar), o item em `VISOES` (`mapas.js`) e o
   arquivo em `ARQUIVOS` de `sw.js`.
-- Hoje só visualiza. **Próximo passo: transformar o mapa em palácio.** A
-  regra de conversão ainda não foi decidida com o autor; não invente uma.
+- **Criar e editar mapas** (`#/mapas/novo`, `#/mapas/editar/:id`, em
+  `js/ui/mapas-novo.js`) a partir de arquivos ou de texto digitado. O núcleo é
+  `js/importar.js`:
+  - leitores devolvem **entradas** `{ nivel, texto }` na ordem do documento;
+    `montarArvore` as transforma na árvore (não pula nível) e
+    `entradasParaTexto`/`parseTexto` fazem a ida e volta com o texto recuado
+    (`- tópico`, 2 espaços por nível) que o usuário revisa antes de salvar;
+  - formatos: `.docx` e `.pptx` (zip lido à mão em `lerZip`, com
+    `DecompressionStream`), `.txt/.md`, `.html`, `.opml`, `.json`. **PDF e
+    .doc/.ppt antigos não são lidos** (a mensagem orienta a salvar em
+    .docx/.txt); não prometa PDF sem uma biblioteca;
+  - a estrutura é **detectada sem IA** (estilos de título do Word, `#`, `1.2.3`,
+    marcadores, recuo, linha com `:` que adota a lista abaixo, frases de
+    parágrafos longos). Texto `.txt` é lido em UTF-8 e, se falhar, Windows-1252;
+  - um arquivo só: os títulos viram os ramos; vários: um ramo por arquivo
+    (`prepararArquivo`). Arquivos novos são **acrescentados** ao texto;
+  - `parseTexto`, `montarArvore`, `parseJson` e `lerZip` rodam no Node; os
+    leitores de Word, PowerPoint, HTML e OPML precisam de `DOMParser`;
+  - limite de 5000 tópicos por mapa e 600 caracteres por tópico;
+  - só mapas **sem `baralhoId`/`itemId`** (`temVinculos`) são editáveis como
+    texto, porque o texto não guarda as ligações.
+- Hoje, os mapas só são visualizados e editados por texto. **Próximo passo:
+  transformar o mapa em palácio.** A regra de conversão ainda não foi decidida
+  com o autor; não invente uma.
 
 ## Semente versionada (`data/seed.json` + `js/semente.js`)
 
@@ -204,5 +226,8 @@ Não há suíte no repositório (zero dependências). Para validar uma mudança:
 5. Para zerar e recarregar a semente, apague as chaves `pm:v1:*` do localStorage.
 6. Ao mexer nos mapas, confira as cinco visões em 360 px, abrindo e fechando
    ramos, entrando num ramo e voltando pelo caminho.
-7. Ao mexer na semente, teste também a atualização de um aparelho que já tinha a
+7. Ao mexer na importação, teste com arquivos de verdade de cada formato (um .docx
+   com títulos, lista e tabela; um .pptx com slides fora de ordem; um .txt em
+   Windows-1252) e confira os acentos e os níveis no texto gerado.
+8. Ao mexer na semente, teste também a atualização de um aparelho que já tinha a
    versão anterior: nada pode duplicar e o histórico de revisão deve continuar.
