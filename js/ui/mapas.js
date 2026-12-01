@@ -15,8 +15,9 @@
  */
 
 import * as db from '../storage.js';
-import { h, titulo, vazio, naoEncontrado, plural, anunciar } from './comum.js';
-import { caminhoAte, contarFolhas, idsComFilhos, corDoCaminho, NUM_CORES } from '../mapaviz.js';
+import { h, titulo, vazio, naoEncontrado, plural, anunciar, confirmar } from './comum.js';
+import { caminhoAte, idsComFilhos, corDoCaminho, temVinculos, NUM_CORES } from '../mapaviz.js';
+import * as novoMapa from './mapas-novo.js';
 import {
   criarMedidor, icone, desenharSvg, desenharKanban, desenharBlocos, desenharLista, desenharDetalhe,
 } from './mapas-visoes.js';
@@ -34,6 +35,8 @@ const ESCALA_MAX = 2.2;
 const limitar = (v, min, max) => Math.min(max, Math.max(min, v));
 
 export async function render(raiz, [id, visao, foco]) {
+  if (id === 'novo') return novoMapa.render(raiz, null);
+  if (id === 'editar' && visao) return novoMapa.render(raiz, visao);
   if (id) return verMapa(raiz, id, visao, foco);
   return lista(raiz);
 }
@@ -55,30 +58,48 @@ async function lista(raiz) {
   const mapas = (await db.listar('mapas'))
     .sort((a, b) => (a.criadoEm ?? '').localeCompare(b.criadoEm ?? ''));
 
+  const novo = h('a', { class: 'botao', href: '#/mapas/novo' }, '+ Novo mapa');
   raiz.append(
-    titulo('Mapas mentais'),
+    h('div', { class: 'cabecalho-secao' }, titulo('Mapas mentais'), novo),
     h('p', { class: 'dica' },
       'O mapa organiza o conteúdo em ramos, do tema central até os detalhes. ',
-      'Veja de cinco jeitos, abra os ramos com um toque e leve cada baralho para um palácio.'),
+      'Crie o seu a partir de arquivos (Word, PowerPoint, texto...), veja de cinco jeitos e leve cada baralho para um palácio.'),
   );
 
+  const semMapas = () => vazio('Nenhum mapa mental ainda.', h('a', { class: 'botao', href: '#/mapas/novo' }, 'Criar a partir de arquivos'));
   if (!mapas.length) {
-    raiz.append(vazio('Nenhum mapa mental ainda.'));
+    raiz.append(semMapas());
     return;
   }
 
-  raiz.append(h('ul', { class: 'cartoes' }, mapas.map((m) => {
+  const ul = h('ul', { class: 'cartoes' }, mapas.map((m) => {
     const ramos = m.raiz?.filhos ?? [];
     const { folhas } = contar(m.raiz);
     const href = `#/mapas/${encodeURIComponent(m.id)}`;
-    return h('li', { class: 'cartao' },
+    const card = h('li', { class: 'cartao' },
       h('h2', {}, h('a', { href }, m.nome)),
       h('p', { class: 'meta' }, `${plural(ramos.length, 'ramo', 'ramos')} · ${plural(folhas, 'tópico', 'tópicos')}`),
       h('ul', { class: 'trilha trilha-ramos', 'aria-label': `Ramos de ${m.nome}` },
-        ramos.map((r, i) => h('li', { 'data-cor': (i % NUM_CORES) + 1 }, h('span', {}, r.texto)))),
-      h('div', { class: 'acoes' }, h('a', { class: 'botao', href }, 'Abrir mapa')),
-    );
-  })));
+        ramos.slice(0, 12).map((r, i) => h('li', { 'data-cor': (i % NUM_CORES) + 1 }, h('span', {}, r.texto.length > 36 ? `${r.texto.slice(0, 35)}…` : r.texto)))),
+      h('div', { class: 'acoes' },
+        h('a', { class: 'botao', href }, 'Abrir mapa'),
+        temVinculos(m.raiz) ? null : h('a', { class: 'botao secundario', href: `#/mapas/editar/${encodeURIComponent(m.id)}` }, 'Editar texto'),
+        h('button', {
+          type: 'button', class: 'botao perigo', 'aria-label': `Apagar o mapa ${m.nome}`,
+          onclick: async () => {
+            const ok = await confirmar(`O mapa “${m.nome}” será apagado. Os baralhos e palácios não são afetados.`,
+              { tituloDialogo: 'Apagar mapa?', ok: 'Apagar', perigo: true });
+            if (!ok) return;
+            await db.remover('mapas', m.id);
+            card.remove();
+            anunciar('Mapa apagado.');
+            if (!ul.children.length) ul.replaceWith(semMapas());
+            novo.focus();
+          },
+        }, 'Apagar')));
+    return card;
+  }));
+  raiz.append(ul);
 }
 
 // ---------- Um mapa ----------
@@ -188,7 +209,13 @@ async function verMapa(raiz, id, visaoParam, focoParam) {
   function abrirTudo() {
     idsComFilhos(caminhoDoFoco().at(-1)).forEach((i) => estado.expandidos.add(i));
     desenhar();
-    if (cena) centrarRaiz();
+    if (cena) {
+      // Mapa aberto: ajusta o zoom para caber, sem ficar minúsculo, e volta ao centro.
+      const { caixa } = cena.lay;
+      estado.escala = limitar(Math.min(area.clientWidth / caixa.w, (window.innerHeight * 0.7) / caixa.h), 0.45, 1);
+      aplicarEscala();
+      centrarRaiz();
+    }
     anunciar('Todos os ramos abertos.');
   }
 
@@ -358,7 +385,9 @@ async function verMapa(raiz, id, visaoParam, focoParam) {
     painel,
     mapa.origem ? h('p', { class: 'meta', style: 'margin-top:1rem' }, `Origem: ${mapa.origem}`) : null,
     h('p', { class: 'dica' }, 'Em breve: transformar o mapa mental em palácio.'),
-    h('div', { class: 'acoes' }, h('a', { class: 'botao secundario', href: '#/mapas' }, 'Voltar aos mapas')),
+    h('div', { class: 'acoes' },
+      h('a', { class: 'botao secundario', href: '#/mapas' }, 'Voltar aos mapas'),
+      temVinculos(mapa.raiz) ? null : h('a', { class: 'botao secundario', href: `#/mapas/editar/${encodeURIComponent(mapa.id)}` }, 'Editar texto')),
   );
 
   desenhar();

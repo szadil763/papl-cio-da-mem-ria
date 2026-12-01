@@ -875,6 +875,19 @@ progress::-moz-progress-bar { background: var(--destaque); border-radius: 999px;
 .bl.sel { outline: 3px solid var(--texto); outline-offset: -3px; }
 .bl:focus-visible { outline: 3px solid var(--foco); outline-offset: -3px; }
 
+/* Criar mapa a partir de arquivos */
+.mn-solta { padding: 1rem; text-align: center; background: var(--superficie); border: 2px dashed var(--borda); border-radius: var(--raio); }
+.mn-solta.sobre { border-color: var(--destaque); background: var(--destaque-suave); }
+.mn-solta:focus-within { outline: 3px solid var(--foco); outline-offset: 2px; }
+.mn-solta .ajuda { margin: .75rem 0 0; }
+.mn-arquivos { list-style: none; margin: .6rem 0 0; padding: 0; display: grid; gap: .3rem; font-size: .92rem; }
+.mn-ok { color: var(--facil); font-weight: 600; }
+.mn-erro { color: var(--errei); font-weight: 600; }
+.mn-lendo { color: var(--texto-suave); }
+.mn-recuo { display: flex; gap: .5rem; margin-bottom: .5rem; }
+.mn-texto { min-height: 16rem; font: .88rem/1.45 ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; tab-size: 2; }
+.mn-resumo { margin: 0 0 .5rem; font-weight: 650; }
+
 /* Painel do tópico selecionado */
 .mv-painel:empty { display: none; }
 .mv-painel { margin-top: .75rem; }
