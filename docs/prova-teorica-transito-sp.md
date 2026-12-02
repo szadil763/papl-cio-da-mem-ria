@@ -97,6 +97,12 @@ de direção defensiva). Confira no texto atual antes de decorar:
 3. Em **Ancorar**, troque as cenas sugeridas pelas suas, e use **▶ Assistir filme**
    e o **Percurso** para revisar.
 
+## Simulado no app
+
+O simulado (`data/simulado-transito.json`) usa as regras da prova acima (30 questões,
+20 acertos, 60 min) e questões de estudo escritas a partir deste material.
+Quando uma regra daqui mudar, atualize também `prova` e as questões afetadas.
+
 ## Fontes
 
 - [Resolução CONTRAN nº 1.020/2025 (gov.br)](https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf/@@display-file/file)

@@ -263,7 +263,7 @@ a { color: var(--destaque-forte); }
 
 .navegacao {
   position: fixed; inset: auto 0 0 0; z-index: 20;
-  display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
+  display: grid; grid-template-columns: repeat(6, minmax(0, 1fr));
   height: calc(var(--altura-nav) + env(safe-area-inset-bottom));
   padding-bottom: env(safe-area-inset-bottom);
   background: var(--superficie);
@@ -272,7 +272,7 @@ a { color: var(--destaque-forte); }
 .navegacao a {
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
   color: var(--texto-suave) !important; text-decoration: none;
-  font-size: .78rem; font-weight: 600;
+  font-size: .72rem; font-weight: 600;
   min-width: 0;
 }
 .navegacao a[aria-current="page"] { color: var(--destaque-forte) !important; }
@@ -942,3 +942,55 @@ dialog h2 { font-size: 1.15rem; }
   .locus-grande { font-size: 2.5rem; }
   .cartoes.duas { grid-template-columns: 1fr 1fr; }
 }
+
+/* ---------- Simulado ---------- */
+
+.sm-regras { padding-left: 1.2rem; }
+.sm-continuar { background: var(--destaque-suave); border-radius: 12px; padding: .75rem 1rem; margin: 1rem 0; }
+.sm-historico { list-style: none; padding: 0; margin: 0; display: grid; gap: .5rem; }
+.sm-historico a {
+  display: grid; grid-template-columns: 1fr auto; gap: 0 .75rem; min-height: 44px; padding: .6rem .8rem;
+  border: 1px solid var(--borda); border-radius: 10px; background: var(--superficie); text-decoration: none; color: var(--texto);
+}
+.sm-hist-nota { font-weight: 700; text-align: right; }
+.sm-historico .meta { grid-column: 1 / -1; }
+.sm-topo { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; flex-wrap: wrap; }
+.sm-contador, .sm-tempo { margin: 0; font-weight: 700; }
+.sm-tempo { font-variant-numeric: tabular-nums; }
+.sm-tempo.alerta { color: var(--errei); }
+.sm-questao { margin-top: .75rem; }
+.sm-tema { margin: 0; color: var(--texto-suave); font-size: .85rem; font-weight: 600; }
+.sm-enunciado { font-size: 1.1rem; line-height: 1.4; }
+.sm-alternativas { display: grid; gap: .5rem; margin: .75rem 0; }
+.sm-alt {
+  position: relative; display: grid; grid-template-columns: auto 1fr; align-items: center; gap: .15rem .75rem;
+  min-height: 44px; padding: .65rem .8rem; border: 2px solid var(--borda); border-radius: 12px;
+  background: var(--superficie); cursor: pointer;
+}
+.sm-alt input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.sm-alt:has(input:checked) { border-color: var(--destaque); background: var(--destaque-suave); }
+.sm-alt:has(input:focus-visible) { outline: 3px solid var(--destaque); outline-offset: 2px; }
+.sm-letra {
+  display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 999px;
+  border: 2px solid currentColor; font-weight: 700; font-size: .85rem;
+}
+.sm-marca { grid-column: 2; font-weight: 700; font-size: .9rem; }
+.sm-alt.certa { border-color: var(--facil); border-style: solid; }
+.sm-alt.errada { border-color: var(--errei); border-style: dashed; }
+.sm-explicacao { border-left: 4px solid var(--borda); padding: .5rem .9rem; margin: .5rem 0; background: var(--superficie); border-radius: 0 10px 10px 0; }
+.sm-explicacao.certa { border-left-color: var(--facil); }
+.sm-explicacao.errada { border-left-color: var(--errei); }
+.sm-veredito { font-weight: 700; margin: 0 0 .25rem; }
+.sm-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(44px, 1fr)); gap: .4rem; margin-top: .6rem; }
+.sm-num { min-height: 44px; border: 2px solid var(--borda); border-radius: 10px; background: var(--superficie); color: var(--texto); font-weight: 600; }
+.sm-num.resp { background: var(--destaque-suave); }
+.sm-num.atual { border-color: var(--destaque); }
+.sm-status { font-size: 1.2rem; font-weight: 700; margin: .25rem 0; }
+.sm-status.aprovado { color: var(--facil); }
+.sm-status.reprovado { color: var(--errei); }
+.sm-temas { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: .6rem; }
+.sm-temas li { display: grid; grid-template-columns: 1fr auto; gap: .2rem .75rem; }
+.sm-temas progress { grid-column: 1 / -1; width: 100%; }
+.sm-tema-nota { font-weight: 700; }
+.sm-certa { color: var(--facil); font-weight: 600; margin: .25rem 0; }
+.sm-sua { color: var(--errei); font-weight: 600; margin: .25rem 0; }

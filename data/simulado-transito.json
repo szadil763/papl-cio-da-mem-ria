@@ -1,0 +1,1618 @@
+{
+ "id": "transito-sp",
+ "nome": "Prova teórica de trânsito (SP)",
+ "mapaId": "mapa-transito-sp",
+ "descricao": "Questões de estudo no estilo da prova teórica, baseadas no CTB e no conteúdo do app. Não são as questões oficiais do Banco Nacional de Questões.",
+ "prova": {
+  "questoes": 30,
+  "minimo": 20,
+  "minutos": 60,
+  "confira": "Nota mínima, tempo e número de questões seguem a Resolução CONTRAN 1.020/2025. Confira a regra vigente no Detran-SP."
+ },
+ "temas": [
+  {
+   "id": "legislacao",
+   "nome": "Legislação de trânsito",
+   "peso": 12
+  },
+  {
+   "id": "direcao-defensiva",
+   "nome": "Direção defensiva",
+   "peso": 10
+  },
+  {
+   "id": "primeiros-socorros",
+   "nome": "Primeiros socorros",
+   "peso": 3
+  },
+  {
+   "id": "meio-ambiente",
+   "nome": "Meio ambiente e cidadania",
+   "peso": 5
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q001",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-categorias",
+   "enunciado": "Um candidato quer conduzir um automóvel de passeio com 5 lugares e peso bruto total de 1.500 kg. Qual categoria da CNH ele precisa?",
+   "alternativas": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "correta": 0,
+   "explicacao": "A categoria B vale para veículos de até 3.500 kg de peso bruto e até 8 lugares, sem contar o do motorista."
+  },
+  {
+   "id": "q002",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-categorias",
+   "enunciado": "Qual é a categoria mínima exigida para conduzir uma motocicleta?",
+   "alternativas": [
+    "A",
+    "ACC",
+    "B",
+    "C"
+   ],
+   "correta": 0,
+   "explicacao": "A categoria ACC é só para ciclomotores (até 50 cm³). Motocicleta, motoneta e triciclo exigem a categoria A."
+  },
+  {
+   "id": "q003",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-categorias",
+   "enunciado": "Para conduzir um ônibus com 30 lugares para passageiros, é exigida a categoria:",
+   "alternativas": [
+    "D",
+    "B",
+    "C",
+    "E"
+   ],
+   "correta": 0,
+   "explicacao": "A categoria D é a dos veículos de transporte de passageiros com mais de 8 lugares, fora o do motorista."
+  },
+  {
+   "id": "q004",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-categorias",
+   "enunciado": "A categoria C da CNH autoriza conduzir veículos de:",
+   "alternativas": [
+    "carga com peso bruto total acima de 3.500 kg",
+    "passageiros com mais de 8 lugares",
+    "apenas ciclomotores",
+    "motocicletas e triciclos"
+   ],
+   "correta": 0,
+   "explicacao": "A categoria C é a dos veículos de carga acima de 3.500 kg. Passageiros é a D, e motos, a A."
+  },
+  {
+   "id": "q005",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-validade",
+   "enunciado": "Qual é a idade mínima para obter a habilitação para dirigir automóveis?",
+   "alternativas": [
+    "18 anos completos",
+    "16 anos",
+    "17 anos",
+    "21 anos"
+   ],
+   "correta": 0,
+   "explicacao": "É preciso ser penalmente imputável, ou seja, ter 18 anos completos."
+  },
+  {
+   "id": "q006",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-validade",
+   "enunciado": "A Permissão para Dirigir (PPD) tem validade de:",
+   "alternativas": [
+    "1 ano",
+    "6 meses",
+    "2 anos",
+    "5 anos"
+   ],
+   "correta": 0,
+   "explicacao": "O candidato aprovado recebe a PPD, que vale por 1 ano (CTB, art. 148)."
+  },
+  {
+   "id": "q007",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-validade",
+   "enunciado": "Ao fim da PPD, o condutor recebe a CNH definitiva se:",
+   "alternativas": [
+    "não cometeu infração grave ou gravíssima nem reincidiu em infração média",
+    "pagou todas as multas, inclusive as graves",
+    "fez um novo exame prático",
+    "completou 21 anos de idade"
+   ],
+   "correta": 0,
+   "explicacao": "A CNH definitiva exige que, durante a PPD, o condutor não tenha cometido infração grave ou gravíssima nem reincidido em média."
+  },
+  {
+   "id": "q008",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-validade",
+   "enunciado": "Qual é a validade da CNH de um condutor com 45 anos de idade?",
+   "alternativas": [
+    "10 anos",
+    "5 anos",
+    "3 anos",
+    "2 anos"
+   ],
+   "correta": 0,
+   "explicacao": "A CNH vale 10 anos até os 49 anos, 5 anos de 50 a 69 e 3 anos a partir dos 70."
+  },
+  {
+   "id": "q009",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-validade",
+   "enunciado": "Um condutor com 72 anos tem CNH com validade de:",
+   "alternativas": [
+    "3 anos",
+    "5 anos",
+    "10 anos",
+    "1 ano"
+   ],
+   "correta": 0,
+   "explicacao": "A partir dos 70 anos a validade da CNH é de 3 anos."
+  },
+  {
+   "id": "q010",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-vel-urbana",
+   "enunciado": "Em uma via arterial urbana sem sinalização de velocidade, a velocidade máxima permitida é:",
+   "alternativas": [
+    "60 km/h",
+    "40 km/h",
+    "80 km/h",
+    "30 km/h"
+   ],
+   "correta": 0,
+   "explicacao": "Sem placa, o CTB (art. 61) fixa: trânsito rápido 80, arterial 60, coletora 40 e local 30 km/h."
+  },
+  {
+   "id": "q011",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-vel-urbana",
+   "enunciado": "Sem placa de velocidade, qual é o limite em uma via local?",
+   "alternativas": [
+    "30 km/h",
+    "40 km/h",
+    "50 km/h",
+    "60 km/h"
+   ],
+   "correta": 0,
+   "explicacao": "Nas vias locais o limite supletivo é de 30 km/h."
+  },
+  {
+   "id": "q012",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-vel-urbana",
+   "enunciado": "Em uma via de trânsito rápido, sem sinalização de velocidade, o limite é de:",
+   "alternativas": [
+    "80 km/h",
+    "60 km/h",
+    "100 km/h",
+    "110 km/h"
+   ],
+   "correta": 0,
+   "explicacao": "Vias de trânsito rápido: 80 km/h quando não há placa."
+  },
+  {
+   "id": "q013",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-vel-urbana",
+   "enunciado": "Se há uma placa de limite de velocidade na via, o condutor deve:",
+   "alternativas": [
+    "respeitar o que a placa indica",
+    "seguir sempre os limites do CTB",
+    "usar a maior velocidade entre a placa e o CTB",
+    "ignorar a placa se não houver fiscalização"
+   ],
+   "correta": 0,
+   "explicacao": "Os limites do CTB só valem na falta de sinalização: a placa de velocidade prevalece."
+  },
+  {
+   "id": "q014",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-vel-rodovia",
+   "enunciado": "Em rodovia de pista dupla, sem placa de velocidade, um automóvel pode trafegar a no máximo:",
+   "alternativas": [
+    "110 km/h",
+    "100 km/h",
+    "120 km/h",
+    "90 km/h"
+   ],
+   "correta": 0,
+   "explicacao": "Pista dupla: 110 km/h para automóveis, camionetas e motos, e 90 km/h para os demais veículos."
+  },
+  {
+   "id": "q015",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-vel-rodovia",
+   "enunciado": "Em estrada (via rural sem pavimento), sem sinalização, o limite de velocidade é de:",
+   "alternativas": [
+    "60 km/h",
+    "80 km/h",
+    "40 km/h",
+    "90 km/h"
+   ],
+   "correta": 0,
+   "explicacao": "Estradas, isto é, vias rurais sem pavimento, têm limite de 60 km/h."
+  },
+  {
+   "id": "q016",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-vel-rodovia",
+   "enunciado": "Em rodovia de pista simples, sem placa, o limite para automóveis é de:",
+   "alternativas": [
+    "100 km/h",
+    "110 km/h",
+    "90 km/h",
+    "80 km/h"
+   ],
+   "correta": 0,
+   "explicacao": "Pista simples: 100 km/h para automóveis, camionetas e motos, e 90 km/h para os demais veículos."
+  },
+  {
+   "id": "q017",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-vias",
+   "enunciado": "A via que tem cruzamentos em nível, em geral com semáforo, e liga as regiões da cidade é a via:",
+   "alternativas": [
+    "arterial",
+    "local",
+    "de trânsito rápido",
+    "coletora"
+   ],
+   "correta": 0,
+   "explicacao": "A via arterial tem cruzamentos em nível, geralmente semaforizados, e permite o trânsito entre as regiões da cidade."
+  },
+  {
+   "id": "q018",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-vias",
+   "enunciado": "A via destinada apenas ao acesso às residências e a áreas restritas, com cruzamentos sem semáforo, é a via:",
+   "alternativas": [
+    "local",
+    "coletora",
+    "arterial",
+    "de trânsito rápido"
+   ],
+   "correta": 0,
+   "explicacao": "A via local serve ao acesso local, com cruzamentos em nível sem semáforo."
+  },
+  {
+   "id": "q019",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-preferencia",
+   "enunciado": "Ao se aproximar de uma rotatória sem sinalização, tem a preferência o condutor que:",
+   "alternativas": [
+    "já está circulando nela",
+    "vem pela direita, fora da rotatória",
+    "vem pela esquerda, fora da rotatória",
+    "dirige o veículo maior"
+   ],
+   "correta": 0,
+   "explicacao": "Na rotatória, a preferência é de quem já está circulando por ela (CTB, art. 29)."
+  },
+  {
+   "id": "q020",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-preferencia",
+   "enunciado": "Em um cruzamento sem nenhuma sinalização, a preferência de passagem é de quem:",
+   "alternativas": [
+    "vem pela direita do condutor",
+    "vem pela esquerda do condutor",
+    "dirige o veículo maior",
+    "chegou primeiro e acelerou"
+   ],
+   "correta": 0,
+   "explicacao": "Nos demais casos de cruzamento não sinalizado, tem preferência quem vem pela direita."
+  },
+  {
+   "id": "q021",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-preferencia",
+   "enunciado": "Uma ambulância com sirene e luz vermelha piscando se aproxima por trás. O condutor deve:",
+   "alternativas": [
+    "dar passagem, deslocando o veículo para a direita e parando se necessário",
+    "acelerar para sair da frente",
+    "manter a velocidade e a faixa",
+    "buzinar para que ela espere"
+   ],
+   "correta": 0,
+   "explicacao": "Os veículos de emergência em serviço têm prioridade: os demais devem deixar a passagem livre."
+  },
+  {
+   "id": "q022",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-preferencia",
+   "enunciado": "Ao passar por um ciclista, o condutor deve manter uma distância lateral mínima de:",
+   "alternativas": [
+    "1,5 m",
+    "0,5 m",
+    "1,0 m",
+    "2,5 m"
+   ],
+   "correta": 0,
+   "explicacao": "Deixar de guardar 1,5 m de distância lateral ao passar por bicicleta é infração média (CTB, art. 201)."
+  },
+  {
+   "id": "q023",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-preferencia",
+   "enunciado": "Um pedestre atravessa na faixa de segurança. O condutor deve:",
+   "alternativas": [
+    "parar e dar a preferência até que ele conclua a travessia",
+    "buzinar para avisar que vai passar",
+    "passar devagar sem parar",
+    "passar antes se houver espaço"
+   ],
+   "correta": 0,
+   "explicacao": "O pedestre na faixa tem prioridade, e não dar preferência é infração gravíssima (CTB, art. 214)."
+  },
+  {
+   "id": "q024",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-conduta",
+   "enunciado": "A ultrapassagem de outro veículo em movimento deve ser feita, em regra, pelo lado:",
+   "alternativas": [
+    "esquerdo",
+    "direito",
+    "que estiver livre, sem sinalizar",
+    "que o condutor preferir"
+   ],
+   "correta": 0,
+   "explicacao": "A ultrapassagem é feita pela esquerda, com a devida sinalização (CTB, art. 29)."
+  },
+  {
+   "id": "q025",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-conduta",
+   "enunciado": "É proibido ultrapassar:",
+   "alternativas": [
+    "em curvas, pontes e cruzamentos",
+    "em retas com boa visibilidade",
+    "em vias de mão dupla durante o dia",
+    "em nenhuma situação"
+   ],
+   "correta": 0,
+   "explicacao": "Não se deve ultrapassar onde a visibilidade é insuficiente ou a manobra é perigosa, como curvas, pontes e cruzamentos, nem sobre linha contínua."
+  },
+  {
+   "id": "q026",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-conduta",
+   "enunciado": "Nas rodovias, fora do perímetro urbano, o farol baixo deve ficar aceso:",
+   "alternativas": [
+    "também durante o dia",
+    "apenas à noite",
+    "só em caso de chuva",
+    "apenas em túneis"
+   ],
+   "correta": 0,
+   "explicacao": "Desde 2016 é obrigatório manter o farol baixo aceso nas rodovias, de dia e de noite (CTB, art. 40)."
+  },
+  {
+   "id": "q027",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-conduta",
+   "enunciado": "O pisca-alerta deve ser usado para:",
+   "alternativas": [
+    "indicar emergência ou veículo parado em situação de risco",
+    "agradecer a gentileza de outro condutor",
+    "substituir a seta nos cruzamentos",
+    "avisar que está dirigindo devagar na chuva"
+   ],
+   "correta": 0,
+   "explicacao": "O pisca-alerta serve às situações de emergência ou de imobilização do veículo em local de risco."
+  },
+  {
+   "id": "q028",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-conduta",
+   "enunciado": "O uso do cinto de segurança é obrigatório:",
+   "alternativas": [
+    "para todos os ocupantes do veículo",
+    "apenas para o condutor",
+    "apenas para quem vai no banco da frente",
+    "só nas rodovias"
+   ],
+   "correta": 0,
+   "explicacao": "Todos os ocupantes devem usar cinto, e não usar é infração grave (CTB, art. 167)."
+  },
+  {
+   "id": "q029",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-conduta",
+   "enunciado": "A buzina deve ser usada:",
+   "alternativas": [
+    "em toques breves, apenas para fazer advertências necessárias",
+    "para chamar pessoas na calçada",
+    "continuamente, em congestionamentos",
+    "sempre que o semáforo abrir"
+   ],
+   "correta": 0,
+   "explicacao": "O CTB (art. 41) só admite a buzina em toque breve, para advertir."
+  },
+  {
+   "id": "q030",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-conduta",
+   "enunciado": "O farol alto pode ser usado:",
+   "alternativas": [
+    "em vias sem iluminação, quando não há veículo à frente nem em sentido contrário",
+    "sempre que estiver escuro, mesmo com veículos à frente",
+    "em ruas bem iluminadas da cidade",
+    "ao cruzar com outro veículo, para avisá-lo"
+   ],
+   "correta": 0,
+   "explicacao": "O farol alto ofusca os demais. Só deve ser usado em via não iluminada e sem outro veículo à frente ou vindo em sentido contrário."
+  },
+  {
+   "id": "q031",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-tipos-sinal",
+   "enunciado": "A sinalização vertical é formada por:",
+   "alternativas": [
+    "placas",
+    "marcas no pavimento",
+    "semáforos",
+    "gestos do agente de trânsito"
+   ],
+   "correta": 0,
+   "explicacao": "As placas são a sinalização vertical. As marcas no pavimento são a horizontal, os semáforos são luminosos e há ainda a sonora e os gestos."
+  },
+  {
+   "id": "q032",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-prevalencia",
+   "enunciado": "Em um cruzamento com semáforo vermelho, um agente de trânsito faz sinal para seguir. O condutor deve:",
+   "alternativas": [
+    "obedecer ao agente de trânsito",
+    "obedecer ao semáforo e parar",
+    "aguardar o semáforo ficar verde",
+    "obedecer às placas da via"
+   ],
+   "correta": 0,
+   "explicacao": "As ordens do agente de trânsito prevalecem sobre as demais sinalizações."
+  },
+  {
+   "id": "q033",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-prevalencia",
+   "enunciado": "Na ordem de prevalência da sinalização, as indicações do semáforo prevalecem sobre:",
+   "alternativas": [
+    "as placas e as marcas no pavimento",
+    "as ordens do agente de trânsito",
+    "os gestos do agente de trânsito",
+    "nenhuma outra sinalização"
+   ],
+   "correta": 0,
+   "explicacao": "A ordem é: agente de trânsito, semáforo, placas e marcas, e por fim as regras gerais de circulação."
+  },
+  {
+   "id": "q034",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-placas",
+   "enunciado": "Uma placa circular com borda vermelha é uma placa de:",
+   "alternativas": [
+    "regulamentação",
+    "advertência",
+    "indicação",
+    "serviços auxiliares"
+   ],
+   "correta": 0,
+   "explicacao": "As placas de regulamentação, em geral circulares com borda vermelha, impõem proibições, restrições ou obrigações."
+  },
+  {
+   "id": "q035",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-placas",
+   "enunciado": "A placa de advertência tem, em geral, o formato:",
+   "alternativas": [
+    "de losango, na cor amarela",
+    "octogonal, na cor vermelha",
+    "triangular, com a ponta para baixo",
+    "circular, na cor azul"
+   ],
+   "correta": 0,
+   "explicacao": "As placas de advertência alertam para perigos à frente e são amarelas, em forma de losango."
+  },
+  {
+   "id": "q036",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-placas",
+   "enunciado": "A placa de parada obrigatória (PARE) tem o formato:",
+   "alternativas": [
+    "octogonal, na cor vermelha",
+    "triangular, com a ponta para baixo",
+    "circular, na cor amarela",
+    "retangular, na cor verde"
+   ],
+   "correta": 0,
+   "explicacao": "A placa R-1 é octogonal e vermelha."
+  },
+  {
+   "id": "q037",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-placas",
+   "enunciado": "A placa \"Dê a preferência\" tem o formato:",
+   "alternativas": [
+    "triangular, com a ponta para baixo",
+    "octogonal",
+    "de losango amarelo",
+    "circular com fundo vermelho"
+   ],
+   "correta": 0,
+   "explicacao": "A placa R-2 é um triângulo com a ponta para baixo, vermelho e branco."
+  },
+  {
+   "id": "q038",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-placas",
+   "enunciado": "A sinalização temporária de obras e desvios costuma ter a cor:",
+   "alternativas": [
+    "laranja",
+    "verde",
+    "azul",
+    "marrom"
+   ],
+   "correta": 0,
+   "explicacao": "Obras e desvios usam sinais na cor laranja."
+  },
+  {
+   "id": "q039",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-faixas",
+   "enunciado": "A linha amarela contínua no centro da pista indica:",
+   "alternativas": [
+    "proibição de ultrapassar, entre sentidos opostos",
+    "permissão para ultrapassar",
+    "separação de faixas do mesmo sentido",
+    "limite do estacionamento"
+   ],
+   "correta": 0,
+   "explicacao": "A cor amarela separa fluxos de sentidos opostos, e a linha contínua proíbe a ultrapassagem."
+  },
+  {
+   "id": "q040",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-faixas",
+   "enunciado": "A linha branca tracejada separa:",
+   "alternativas": [
+    "fluxos de mesmo sentido, permitindo a troca de faixa",
+    "sentidos opostos de circulação",
+    "a ciclovia da calçada",
+    "o estacionamento do canteiro central"
+   ],
+   "correta": 0,
+   "explicacao": "A cor branca separa fluxos de mesmo sentido, e a linha tracejada permite a ultrapassagem e a troca de faixa com segurança."
+  },
+  {
+   "id": "q041",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-faixas",
+   "enunciado": "A linha de retenção, na cor branca, indica:",
+   "alternativas": [
+    "o local onde o veículo deve parar",
+    "o local de estacionamento proibido",
+    "o sentido da circulação",
+    "a ciclofaixa"
+   ],
+   "correta": 0,
+   "explicacao": "A linha de retenção marca o ponto em que o veículo deve parar, por exemplo diante de um semáforo ou de uma placa PARE."
+  },
+  {
+   "id": "q042",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-gravidade",
+   "enunciado": "Quantos pontos vale uma infração de natureza média?",
+   "alternativas": [
+    "4 pontos",
+    "3 pontos",
+    "5 pontos",
+    "7 pontos"
+   ],
+   "correta": 0,
+   "explicacao": "Leve 3, média 4, grave 5 e gravíssima 7 pontos (CTB, art. 259)."
+  },
+  {
+   "id": "q043",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-gravidade",
+   "enunciado": "Uma infração grave soma quantos pontos e qual o valor da multa?",
+   "alternativas": [
+    "5 pontos e R$ 195,23",
+    "4 pontos e R$ 130,16",
+    "5 pontos e R$ 293,47",
+    "7 pontos e R$ 195,23"
+   ],
+   "correta": 0,
+   "explicacao": "Grave: 5 pontos e R$ 195,23 (valores do art. 258, vigentes desde 2016)."
+  },
+  {
+   "id": "q044",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-gravidade",
+   "enunciado": "O valor da multa de uma infração gravíssima, sem multiplicador, é de:",
+   "alternativas": [
+    "R$ 293,47",
+    "R$ 195,23",
+    "R$ 130,16",
+    "R$ 88,38"
+   ],
+   "correta": 0,
+   "explicacao": "Leve R$ 88,38, média R$ 130,16, grave R$ 195,23 e gravíssima R$ 293,47. Confira sempre a tabela vigente."
+  },
+  {
+   "id": "q045",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-suspensao",
+   "enunciado": "Um condutor com uma infração gravíssima nos últimos 12 meses tem o direito de dirigir suspenso ao atingir:",
+   "alternativas": [
+    "30 pontos",
+    "20 pontos",
+    "40 pontos",
+    "15 pontos"
+   ],
+   "correta": 0,
+   "explicacao": "O limite é de 40 pontos sem gravíssima, 30 com uma gravíssima e 20 com duas ou mais, em 12 meses (CTB, art. 261)."
+  },
+  {
+   "id": "q046",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-suspensao",
+   "enunciado": "Um condutor sem nenhuma infração gravíssima no período de 12 meses é suspenso ao completar:",
+   "alternativas": [
+    "40 pontos",
+    "20 pontos",
+    "30 pontos",
+    "25 pontos"
+   ],
+   "correta": 0,
+   "explicacao": "Sem infração gravíssima, o limite de pontos é de 40."
+  },
+  {
+   "id": "q047",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-suspensao",
+   "enunciado": "Qual é o limite de pontos de um condutor que exerce atividade remunerada ao volante?",
+   "alternativas": [
+    "40 pontos",
+    "20 pontos",
+    "30 pontos",
+    "60 pontos"
+   ],
+   "correta": 0,
+   "explicacao": "Para o motorista profissional o limite é de 40 pontos, independentemente das infrações gravíssimas."
+  },
+  {
+   "id": "q048",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-penalidades",
+   "enunciado": "A penalidade que retira, por prazo determinado, o direito de dirigir é a:",
+   "alternativas": [
+    "suspensão do direito de dirigir",
+    "advertência por escrito",
+    "multa",
+    "cassação da CNH"
+   ],
+   "correta": 0,
+   "explicacao": "A suspensão do direito de dirigir é temporária. A cassação é a perda da habilitação."
+  },
+  {
+   "id": "q049",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-medidas",
+   "enunciado": "A medida administrativa em que o veículo é levado a um depósito, em geral por guincho, é a:",
+   "alternativas": [
+    "remoção do veículo",
+    "retenção do veículo",
+    "transbordo",
+    "recolhimento do CRLV"
+   ],
+   "correta": 0,
+   "explicacao": "A remoção leva o veículo para o depósito do órgão de trânsito."
+  },
+  {
+   "id": "q050",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-infracoes",
+   "enunciado": "Avançar o sinal vermelho do semáforo é uma infração:",
+   "alternativas": [
+    "gravíssima",
+    "grave",
+    "média",
+    "leve"
+   ],
+   "correta": 0,
+   "explicacao": "Avançar o sinal vermelho é gravíssima: 7 pontos (CTB, art. 208)."
+  },
+  {
+   "id": "q051",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-infracoes",
+   "enunciado": "Dirigir segurando ou manuseando o telefone celular é uma infração:",
+   "alternativas": [
+    "gravíssima",
+    "grave",
+    "média",
+    "leve"
+   ],
+   "correta": 0,
+   "explicacao": "Segurar ou manusear o celular ao dirigir é gravíssima: 7 pontos e R$ 293,47 (CTB, art. 252)."
+  },
+  {
+   "id": "q052",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-infracoes",
+   "enunciado": "Dirigir usando fones de ouvido ligados ao celular ou a aparelho de som é uma infração:",
+   "alternativas": [
+    "média",
+    "gravíssima",
+    "leve",
+    "grave"
+   ],
+   "correta": 0,
+   "explicacao": "O uso de fones de ouvido ao dirigir é infração média, com 4 pontos."
+  },
+  {
+   "id": "q053",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-infracoes",
+   "enunciado": "Dirigir sem usar o cinto de segurança é uma infração:",
+   "alternativas": [
+    "grave",
+    "média",
+    "gravíssima",
+    "leve"
+   ],
+   "correta": 0,
+   "explicacao": "Não usar o cinto é infração grave, com 5 pontos."
+  },
+  {
+   "id": "q054",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-infracoes",
+   "enunciado": "Conduzir uma motocicleta sem capacete de segurança é uma infração:",
+   "alternativas": [
+    "gravíssima",
+    "grave",
+    "média",
+    "leve"
+   ],
+   "correta": 0,
+   "explicacao": "Conduzir moto sem capacete é infração gravíssima (CTB, art. 244)."
+  },
+  {
+   "id": "q055",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-infracoes",
+   "enunciado": "Transportar uma criança sem o dispositivo de retenção adequado à sua idade e altura é uma infração:",
+   "alternativas": [
+    "gravíssima",
+    "grave",
+    "média",
+    "leve"
+   ],
+   "correta": 0,
+   "explicacao": "Descumprir as regras do transporte de crianças é gravíssima, com retenção do veículo até a regularização (CTB, art. 168)."
+  },
+  {
+   "id": "q056",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-infracoes",
+   "enunciado": "Não dar a preferência ao pedestre que atravessa na faixa de segurança é uma infração:",
+   "alternativas": [
+    "gravíssima",
+    "grave",
+    "média",
+    "leve"
+   ],
+   "correta": 0,
+   "explicacao": "É infração gravíssima, de 7 pontos (CTB, art. 214)."
+  },
+  {
+   "id": "q057",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-infracoes",
+   "enunciado": "Dirigir sem possuir CNH é uma infração gravíssima com multa:",
+   "alternativas": [
+    "multiplicada por 3",
+    "de valor simples",
+    "multiplicada por 10",
+    "reduzida pela metade"
+   ],
+   "correta": 0,
+   "explicacao": "A multa de quem dirige sem CNH é de 3 vezes o valor da gravíssima: R$ 880,41 (CTB, art. 162)."
+  },
+  {
+   "id": "q058",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-excesso",
+   "enunciado": "Dirigir 30% acima da velocidade máxima permitida na via é uma infração:",
+   "alternativas": [
+    "grave",
+    "média",
+    "gravíssima",
+    "leve"
+   ],
+   "correta": 0,
+   "explicacao": "Até 20% acima: média. De 20% a 50% acima: grave. Mais de 50% acima: gravíssima."
+  },
+  {
+   "id": "q059",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-excesso",
+   "enunciado": "Dirigir mais de 50% acima da velocidade máxima permitida resulta em:",
+   "alternativas": [
+    "infração gravíssima, multa multiplicada por 3 e suspensão do direito de dirigir",
+    "infração média, sem suspensão",
+    "infração grave, com multa simples",
+    "infração leve"
+   ],
+   "correta": 0,
+   "explicacao": "Mais de 50% acima do limite é gravíssima, com multa 3 vezes maior e suspensão (CTB, art. 218)."
+  },
+  {
+   "id": "q060",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-excesso",
+   "enunciado": "Dirigir até 20% acima da velocidade máxima permitida é uma infração:",
+   "alternativas": [
+    "média",
+    "grave",
+    "gravíssima",
+    "leve"
+   ],
+   "correta": 0,
+   "explicacao": "Até 20% acima do limite é infração média, com 4 pontos."
+  },
+  {
+   "id": "q061",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-lei-seca",
+   "enunciado": "Dirigir sob a influência de álcool resulta em multa de R$ 2.934,70 e suspensão do direito de dirigir por:",
+   "alternativas": [
+    "12 meses",
+    "3 meses",
+    "6 meses",
+    "24 meses"
+   ],
+   "correta": 0,
+   "explicacao": "É infração gravíssima com multa 10 vezes maior e suspensão de 12 meses (CTB, art. 165)."
+  },
+  {
+   "id": "q062",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-lei-seca",
+   "enunciado": "Recusar-se a fazer o teste do bafômetro acarreta:",
+   "alternativas": [
+    "as mesmas penalidades de quem dirige sob efeito de álcool",
+    "apenas uma advertência",
+    "uma multa leve",
+    "nenhuma penalidade, pois é um direito do condutor"
+   ],
+   "correta": 0,
+   "explicacao": "A recusa tem a mesma multa e a mesma suspensão de 12 meses (CTB, art. 165-A)."
+  },
+  {
+   "id": "q063",
+   "tema": "legislacao",
+   "baralhoId": "bar-tr-lei-seca",
+   "enunciado": "Se o condutor reincidir na infração de dirigir sob efeito de álcool em até 12 meses, a multa será:",
+   "alternativas": [
+    "aplicada em dobro",
+    "reduzida pela metade",
+    "mantida no mesmo valor",
+    "substituída por advertência"
+   ],
+   "correta": 0,
+   "explicacao": "A reincidência no período de 12 meses dobra o valor da multa."
+  },
+  {
+   "id": "q064",
+   "tema": "direcao-defensiva",
+   "baralhoId": "bar-tr-dd-conceito",
+   "enunciado": "A direção defensiva consiste em:",
+   "alternativas": [
+    "dirigir de modo a evitar acidentes, apesar das falhas dos outros e das condições adversas",
+    "dirigir sempre abaixo de 40 km/h",
+    "dirigir apenas em vias conhecidas",
+    "usar equipamentos de proteção durante a viagem"
+   ],
+   "correta": 0,
+   "explicacao": "Dirigir defensivamente é antecipar-se aos riscos para evitar acidentes mesmo quando os outros erram ou as condições são ruins."
+  },
+  {
+   "id": "q065",
+   "tema": "direcao-defensiva",
+   "baralhoId": "bar-tr-dd-conceito",
+   "enunciado": "São elementos da direção defensiva:",
+   "alternativas": [
+    "conhecimento, atenção, previsão, decisão e habilidade",
+    "velocidade, potência e freio",
+    "pressa, cuidado e sorte",
+    "apenas habilidade e experiência"
+   ],
+   "correta": 0,
+   "explicacao": "Os cinco elementos são conhecimento, atenção, previsão, decisão e habilidade."
+  },
+  {
+   "id": "q066",
+   "tema": "direcao-defensiva",
+   "baralhoId": "bar-tr-dd-conceito",
+   "enunciado": "Na direção defensiva, a \"previsão\" é:",
+   "alternativas": [
+    "antecipar o que os outros condutores e pedestres podem fazer",
+    "calcular o tempo de viagem",
+    "saber o preço do combustível",
+    "ter capacidade de dirigir à noite"
+   ],
+   "correta": 0,
+   "explicacao": "Prever é imaginar as ações dos outros e se preparar para elas."
+  },
+  {
+   "id": "q067",
+   "tema": "direcao-defensiva",
+   "baralhoId": "bar-tr-dd-conceito",
+   "enunciado": "A \"atenção\" na direção defensiva exige:",
+   "alternativas": [
+    "observar à frente, aos lados e pelos retrovisores o tempo todo",
+    "olhar só o veículo da frente",
+    "ouvir música para relaxar",
+    "olhar o celular quando parado no semáforo"
+   ],
+   "correta": 0,
+   "explicacao": "A atenção deve estar na via inteira, e não em um único ponto."
+  },
+  {
+   "id": "q068",
+   "tema": "direcao-defensiva",
+   "baralhoId": "bar-tr-dd-conceito",
+   "enunciado": "As condições adversas são luz, tempo, via, trânsito, veículo e:",
+   "alternativas": [
+    "comportamento",
+    "combustível",
+    "tipo de CNH",
+    "cor do veículo"
+   ],
+   "correta": 0,
+   "explicacao": "As seis condições adversas são luz, tempo, via, trânsito, veículo e comportamento."
+  },
+  {
+   "id": "q069",
+   "tema": "direcao-defensiva",
+   "baralhoId": "bar-tr-dd-distancia",
+   "enunciado": "Em pista seca, a distância de seguimento recomendada em relação ao veículo da frente é de, no mínimo:",
+   "alternativas": [
+    "2 segundos",
+    "1 segundo",
+    "5 metros",
+    "10 segundos"
+   ],
+   "correta": 0,
+   "explicacao": "A referência é manter pelo menos 2 segundos: escolha um ponto fixo e conte depois que o veículo da frente passar por ele."
+  },
+  {
+   "id": "q070",
+   "tema": "direcao-defensiva",
+   "baralhoId": "bar-tr-dd-distancia",
+   "enunciado": "Com a pista molhada, a distância do veículo da frente deve:",
+   "alternativas": [
+    "aumentar",
+    "diminuir",
+    "permanecer igual",
+    "ser de 1 segundo"
+   ],
+   "correta": 0,
+   "explicacao": "Na chuva a frenagem é mais longa, então a distância de seguimento deve aumentar (4 segundos ou mais)."
+  },
+  {
+   "id": "q071",
+   "tema": "direcao-defensiva",
+   "baralhoId": "bar-tr-dd-distancia",
+   "enunciado": "A distância de parada de um veículo é a soma da distância de:",
+   "alternativas": [
+    "reação mais a distância de frenagem",
+    "frenagem mais a de seguimento",
+    "reação mais a de seguimento",
+    "percurso mais a de frenagem"
+   ],
+   "correta": 0,
+   "explicacao": "Parar leva um tempo de reação do condutor, e depois o veículo ainda percorre a distância de frenagem."
+  },
+  {
+   "id": "q072",
+   "tema": "direcao-defensiva",
+   "baralhoId": "bar-tr-dd-distancia",
+   "enunciado": "Se a velocidade do veículo dobra, a distância de frenagem pode ficar:",
+   "alternativas": [
+    "cerca de 4 vezes maior",
+    "2 vezes maior",
+    "igual",
+    "pela metade"
+   ],
+   "correta": 0,
+   "explicacao": "A distância de frenagem cresce com o quadrado da velocidade: dobrando a velocidade, ela chega a 4 vezes."
+  },
+  {
+   "id": "q073",
+   "tema": "direcao-defensiva",
+   "baralhoId": "bar-tr-dd-distancia",
+   "enunciado": "Quanto maior a velocidade do veículo, o campo de visão do condutor:",
+   "alternativas": [
+    "diminui",
+    "aumenta",
+    "não muda",
+    "dobra"
+   ],
+   "correta": 0,
+   "explicacao": "Em alta velocidade o campo de visão se estreita e a atenção fica concentrada à frente."
+  },
+  {
+   "id": "q074",
+   "tema": "direcao-defensiva",
+   "baralhoId": "bar-tr-dd-clima",
+   "enunciado": "Ao dirigir sob chuva forte, o condutor deve:",
+   "alternativas": [
+    "reduzir a velocidade e ligar o farol baixo",
+    "manter a velocidade e usar o pisca-alerta",
+    "usar o farol alto",
+    "aumentar a velocidade para sair logo da chuva"
+   ],
+   "correta": 0,
+   "explicacao": "Na chuva reduza a velocidade, acenda o farol baixo e aumente a distância do veículo da frente."
+  },
+  {
+   "id": "q075",
+   "tema": "direcao-defensiva",
+   "baralhoId": "bar-tr-dd-clima",
+   "enunciado": "Ao perceber a aquaplanagem, o condutor deve:",
+   "alternativas": [
+    "tirar o pé do acelerador, segurar firme o volante e não frear bruscamente",
+    "frear com força",
+    "virar o volante bruscamente",
+    "acelerar para sair da poça"
+   ],
+   "correta": 0,
+   "explicacao": "Frear ou esterçar bruscamente com os pneus sem contato com o solo faz perder o controle."
+  },
+  {
+   "id": "q076",
+   "tema": "direcao-defensiva",
+   "baralhoId": "bar-tr-dd-clima",
+   "enunciado": "Na neblina, o condutor deve usar:",
+   "alternativas": [
+    "farol baixo e, se houver, os faróis de neblina",
+    "o farol alto",
+    "apenas as lanternas",
+    "nenhum farol"
+   ],
+   "correta": 0,
+   "explicacao": "O farol alto reflete na neblina e piora a visão. Use o baixo e os de neblina."
+  },
+  {
+   "id": "q077",
+   "tema": "direcao-defensiva",
+   "baralhoId": "bar-tr-dd-clima",
+   "enunciado": "Diante de um alagamento com água acima da metade da roda, o condutor deve:",
+   "alternativas": [
+    "não atravessar",
+    "atravessar acelerando",
+    "atravessar devagar, sem medo",
+    "seguir o veículo da frente"
+   ],
+   "correta": 0,
+   "explicacao": "A água acima da metade da roda pode afogar o motor e arrastar o veículo: não atravesse."
+  },
+  {
+   "id": "q078",
+   "tema": "direcao-defensiva",
+   "baralhoId": "bar-tr-dd-clima",
+   "enunciado": "Ofuscado pelo farol alto de um veículo que vem em sentido contrário, o condutor deve:",
+   "alternativas": [
+    "reduzir a velocidade e olhar para a margem direita da pista",
+    "ligar o farol alto também",
+    "frear bruscamente",
+    "fechar os olhos por alguns segundos"
+   ],
+   "correta": 0,
+   "explicacao": "Desviar o olhar para a margem direita ajuda a manter a trajetória sem ser ofuscado."
+  },
+  {
+   "id": "q079",
+   "tema": "direcao-defensiva",
+   "baralhoId": "bar-tr-dd-clima",
+   "enunciado": "À noite, o condutor deve:",
+   "alternativas": [
+    "reduzir a velocidade, porque a visibilidade é menor",
+    "aumentar a velocidade, pois há menos trânsito",
+    "apagar os faróis para não ofuscar os outros",
+    "dirigir sempre com o farol alto"
+   ],
+   "correta": 0,
+   "explicacao": "À noite o campo de visão diminui, então a velocidade deve ser menor."
+  },
+  {
+   "id": "q080",
+   "tema": "direcao-defensiva",
+   "baralhoId": "bar-tr-dd-condutor",
+   "enunciado": "Ao sentir sono ao volante, o condutor deve:",
+   "alternativas": [
+    "parar em local seguro e descansar",
+    "tomar café e continuar",
+    "abrir os vidros e seguir viagem",
+    "aumentar o volume do som"
+   ],
+   "correta": 0,
+   "explicacao": "Café e vidro aberto não resolvem o sono: o correto é parar e descansar."
+  },
+  {
+   "id": "q081",
+   "tema": "direcao-defensiva",
+   "baralhoId": "bar-tr-dd-condutor",
+   "enunciado": "Em viagens longas, recomenda-se parar para descansar:",
+   "alternativas": [
+    "a cada 2 horas, aproximadamente",
+    "a cada 8 horas",
+    "apenas ao final da viagem",
+    "somente se sentir sono"
+   ],
+   "correta": 0,
+   "explicacao": "A recomendação é fazer pausas a cada 2 horas, mesmo sem cansaço aparente."
+  },
+  {
+   "id": "q082",
+   "tema": "direcao-defensiva",
+   "baralhoId": "bar-tr-dd-condutor",
+   "enunciado": "Sobre o álcool e a direção, é correto afirmar que ele:",
+   "alternativas": [
+    "reduz os reflexos, a atenção e a noção de distância",
+    "melhora a concentração em pequenas doses",
+    "só prejudica quem bebe muito",
+    "não afeta motoristas experientes"
+   ],
+   "correta": 0,
+   "explicacao": "O álcool prejudica o condutor desde as primeiras doses, qualquer que seja a experiência."
+  },
+  {
+   "id": "q083",
+   "tema": "direcao-defensiva",
+   "baralhoId": "bar-tr-dd-condutor",
+   "enunciado": "Ao tomar um medicamento que pode causar sono, o condutor deve:",
+   "alternativas": [
+    "ler a bula e evitar dirigir se houver essa advertência",
+    "dirigir normalmente",
+    "tomar o dobro da dose",
+    "dirigir apenas por vias conhecidas"
+   ],
+   "correta": 0,
+   "explicacao": "Remédios podem reduzir os reflexos. Leia a bula e, se houver risco, não dirija."
+  },
+  {
+   "id": "q084",
+   "tema": "direcao-defensiva",
+   "baralhoId": "bar-tr-dd-condutor",
+   "enunciado": "Usar o celular ao volante é perigoso porque:",
+   "alternativas": [
+    "tira a atenção da via: a 80 km/h, 2 segundos de distração são cerca de 44 m percorridos às cegas",
+    "só gasta a bateria do aparelho",
+    "só é proibido por causa da multa",
+    "não afeta quem usa o viva-voz"
+   ],
+   "correta": 0,
+   "explicacao": "A 80 km/h o veículo percorre cerca de 22 m por segundo: 2 segundos distraído são mais de 44 m."
+  },
+  {
+   "id": "q085",
+   "tema": "direcao-defensiva",
+   "baralhoId": "bar-tr-dd-veiculo",
+   "enunciado": "A profundidade mínima dos sulcos do pneu é de:",
+   "alternativas": [
+    "1,6 mm",
+    "3 mm",
+    "0,5 mm",
+    "5 mm"
+   ],
+   "correta": 0,
+   "explicacao": "Abaixo de 1,6 mm o pneu perde aderência, principalmente na chuva."
+  },
+  {
+   "id": "q086",
+   "tema": "direcao-defensiva",
+   "baralhoId": "bar-tr-dd-veiculo",
+   "enunciado": "Em um veículo com freios ABS, numa frenagem de emergência o condutor deve:",
+   "alternativas": [
+    "pisar firme no pedal e mantê-lo pressionado, mesmo que ele vibre",
+    "bombear o pedal várias vezes",
+    "soltar o pedal ao sentir a vibração",
+    "puxar o freio de mão"
+   ],
+   "correta": 0,
+   "explicacao": "No ABS a vibração é normal: mantenha o pé firme no pedal para o sistema evitar o travamento das rodas."
+  },
+  {
+   "id": "q087",
+   "tema": "direcao-defensiva",
+   "baralhoId": "bar-tr-dd-veiculo",
+   "enunciado": "A calibragem dos pneus deve ser conferida:",
+   "alternativas": [
+    "com os pneus frios, conforme o manual do veículo",
+    "com os pneus quentes, logo depois da viagem",
+    "só quando o pneu parecer murcho",
+    "uma vez por ano"
+   ],
+   "correta": 0,
+   "explicacao": "Medir com o pneu frio dá a pressão correta, e o valor certo está no manual."
+  },
+  {
+   "id": "q088",
+   "tema": "direcao-defensiva",
+   "baralhoId": "bar-tr-dd-veiculo",
+   "enunciado": "São equipamentos obrigatórios do carro: triângulo, macaco e:",
+   "alternativas": [
+    "chave de roda",
+    "rádio",
+    "tapetes",
+    "calotas"
+   ],
+   "correta": 0,
+   "explicacao": "Triângulo de sinalização, macaco e chave de roda são equipamentos obrigatórios."
+  },
+  {
+   "id": "q089",
+   "tema": "primeiros-socorros",
+   "baralhoId": "bar-tr-ps-pas",
+   "enunciado": "A sigla PAS, nos primeiros socorros, significa:",
+   "alternativas": [
+    "Proteger, Alertar, Socorrer",
+    "Parar, Avisar, Sair",
+    "Prevenir, Agir, Salvar",
+    "Prestar, Ajudar, Seguir"
+   ],
+   "correta": 0,
+   "explicacao": "PAS é a sequência: proteger o local, alertar o socorro e então socorrer a vítima."
+  },
+  {
+   "id": "q090",
+   "tema": "primeiros-socorros",
+   "baralhoId": "bar-tr-ps-pas",
+   "enunciado": "Em um acidente, a primeira ação (o \"P\" do PAS) é:",
+   "alternativas": [
+    "proteger e sinalizar o local para evitar novos acidentes",
+    "mover as vítimas imediatamente",
+    "dar água às vítimas",
+    "filmar o local"
+   ],
+   "correta": 0,
+   "explicacao": "Antes de ajudar, é preciso se proteger e sinalizar para não haver novos acidentes."
+  },
+  {
+   "id": "q091",
+   "tema": "primeiros-socorros",
+   "baralhoId": "bar-tr-ps-telefones",
+   "enunciado": "Qual é o telefone do SAMU?",
+   "alternativas": [
+    "192",
+    "193",
+    "190",
+    "191"
+   ],
+   "correta": 0,
+   "explicacao": "192 é o SAMU, serviço de atendimento médico de urgência."
+  },
+  {
+   "id": "q092",
+   "tema": "primeiros-socorros",
+   "baralhoId": "bar-tr-ps-telefones",
+   "enunciado": "Qual é o telefone do Corpo de Bombeiros?",
+   "alternativas": [
+    "193",
+    "192",
+    "190",
+    "199"
+   ],
+   "correta": 0,
+   "explicacao": "193 é o Corpo de Bombeiros, usado em resgates, incêndios e vítimas presas nas ferragens."
+  },
+  {
+   "id": "q093",
+   "tema": "primeiros-socorros",
+   "baralhoId": "bar-tr-ps-telefones",
+   "enunciado": "Qual é o telefone da Polícia Rodoviária Federal?",
+   "alternativas": [
+    "191",
+    "190",
+    "193",
+    "192"
+   ],
+   "correta": 0,
+   "explicacao": "191 é a Polícia Rodoviária Federal. A Polícia Militar é 190."
+  },
+  {
+   "id": "q094",
+   "tema": "primeiros-socorros",
+   "baralhoId": "bar-tr-ps-telefones",
+   "enunciado": "Qual é o telefone da Defesa Civil?",
+   "alternativas": [
+    "199",
+    "197",
+    "188",
+    "190"
+   ],
+   "correta": 0,
+   "explicacao": "199 é o telefone da Defesa Civil."
+  },
+  {
+   "id": "q095",
+   "tema": "primeiros-socorros",
+   "baralhoId": "bar-tr-ps-vitima",
+   "enunciado": "Em um acidente, a vítima só deve ser movida:",
+   "alternativas": [
+    "se houver risco de fogo ou explosão",
+    "sempre, para o acostamento",
+    "para sentar e respirar melhor",
+    "nunca, nem em caso de incêndio"
+   ],
+   "correta": 0,
+   "explicacao": "Mover a vítima pode agravar lesões na coluna. Só se faz isso diante de perigo imediato."
+  },
+  {
+   "id": "q096",
+   "tema": "primeiros-socorros",
+   "baralhoId": "bar-tr-ps-vitima",
+   "enunciado": "Em um motociclista caído, consciente e com dores, o capacete:",
+   "alternativas": [
+    "não deve ser retirado",
+    "deve ser retirado imediatamente",
+    "deve ser retirado para ele respirar melhor",
+    "deve ser trocado por um travesseiro"
+   ],
+   "correta": 0,
+   "explicacao": "Retirar o capacete pode agravar uma lesão no pescoço. Deve-se aguardar o socorro."
+  },
+  {
+   "id": "q097",
+   "tema": "primeiros-socorros",
+   "baralhoId": "bar-tr-ps-vitima",
+   "enunciado": "Uma vítima de acidente com sede pede água. O socorrista deve:",
+   "alternativas": [
+    "não dar nada para beber ou comer",
+    "dar água em pequenos goles",
+    "dar um refrigerante",
+    "dar um analgésico"
+   ],
+   "correta": 0,
+   "explicacao": "Não se dá comida, bebida nem remédio: a vítima pode precisar de cirurgia ou engasgar."
+  },
+  {
+   "id": "q098",
+   "tema": "primeiros-socorros",
+   "baralhoId": "bar-tr-ps-vitima",
+   "enunciado": "Para conter uma hemorragia externa, deve-se:",
+   "alternativas": [
+    "pressionar o ferimento com um pano limpo",
+    "aplicar pó de café",
+    "lavar com álcool e deixar aberto",
+    "soprar sobre o local"
+   ],
+   "correta": 0,
+   "explicacao": "A compressão direta com pano limpo é o método mais eficaz para estancar o sangramento."
+  },
+  {
+   "id": "q099",
+   "tema": "primeiros-socorros",
+   "baralhoId": "bar-tr-ps-vitima",
+   "enunciado": "Uma vítima inconsciente que não respira: após chamar o 192, o socorrista deve:",
+   "alternativas": [
+    "iniciar a massagem cardíaca, com compressões fortes e rápidas no centro do tórax",
+    "dar tapas no rosto",
+    "sentar a vítima",
+    "oferecer água"
+   ],
+   "correta": 0,
+   "explicacao": "Sem respiração, comece as compressões no centro do peito, de 100 a 120 por minuto, até a chegada do socorro."
+  },
+  {
+   "id": "q100",
+   "tema": "primeiros-socorros",
+   "baralhoId": "bar-tr-ps-vitima",
+   "enunciado": "Em uma queimadura leve, deve-se:",
+   "alternativas": [
+    "resfriar com água corrente e não estourar as bolhas",
+    "passar manteiga ou pasta de dente",
+    "estourar as bolhas",
+    "cobrir com algodão"
+   ],
+   "correta": 0,
+   "explicacao": "Água corrente alivia e resfria. Manteiga e pasta de dente pioram, e as bolhas protegem a pele."
+  },
+  {
+   "id": "q101",
+   "tema": "primeiros-socorros",
+   "baralhoId": "bar-tr-ps-vitima",
+   "enunciado": "Um objeto está cravado no corpo da vítima. O socorrista deve:",
+   "alternativas": [
+    "não retirá-lo",
+    "puxá-lo rapidamente",
+    "girá-lo para soltar",
+    "cortá-lo rente à pele"
+   ],
+   "correta": 0,
+   "explicacao": "Retirar o objeto pode causar hemorragia grave. Imobilize-o e aguarde o socorro."
+  },
+  {
+   "id": "q102",
+   "tema": "meio-ambiente",
+   "baralhoId": "bar-tr-ma-poluicao",
+   "enunciado": "A fumaça preta saindo do escapamento indica:",
+   "alternativas": [
+    "motor desregulado, que polui mais",
+    "motor em ótimo estado",
+    "combustível de alta qualidade",
+    "pneus bem calibrados"
+   ],
+   "correta": 0,
+   "explicacao": "Fumaça preta é sinal de combustão ruim: o motor precisa de manutenção e polui mais."
+  },
+  {
+   "id": "q103",
+   "tema": "meio-ambiente",
+   "baralhoId": "bar-tr-ma-poluicao",
+   "enunciado": "O descarte correto do óleo usado do motor é:",
+   "alternativas": [
+    "em pontos de coleta apropriados",
+    "no esgoto",
+    "no solo ou na rua",
+    "em terrenos baldios"
+   ],
+   "correta": 0,
+   "explicacao": "O óleo usado contamina o solo e a água, e deve ir para coleta e reciclagem."
+  },
+  {
+   "id": "q104",
+   "tema": "meio-ambiente",
+   "baralhoId": "bar-tr-ma-poluicao",
+   "enunciado": "Jogar lixo pela janela do veículo é:",
+   "alternativas": [
+    "infração de trânsito de natureza média",
+    "permitido se o lixo for orgânico",
+    "permitido nas rodovias",
+    "liberado fora da cidade"
+   ],
+   "correta": 0,
+   "explicacao": "Atirar objetos do veículo ou abandoná-los na via é infração média (CTB, art. 172)."
+  },
+  {
+   "id": "q105",
+   "tema": "meio-ambiente",
+   "baralhoId": "bar-tr-ma-poluicao",
+   "enunciado": "Som em volume excessivo no veículo e escapamento alterado causam:",
+   "alternativas": [
+    "poluição sonora e podem gerar infração",
+    "apenas economia de combustível",
+    "nenhum prejuízo",
+    "mais segurança no trânsito"
+   ],
+   "correta": 0,
+   "explicacao": "O ruído excessivo perturba o sossego e prejudica a audição e a atenção, além de ser infração."
+  },
+  {
+   "id": "q106",
+   "tema": "meio-ambiente",
+   "baralhoId": "bar-tr-ma-poluicao",
+   "enunciado": "Manter os pneus calibrados contribui para:",
+   "alternativas": [
+    "economizar combustível e poluir menos",
+    "aumentar o consumo de combustível",
+    "gastar mais o pneu",
+    "reduzir a aderência"
+   ],
+   "correta": 0,
+   "explicacao": "Pneus calibrados rodam com menos esforço, gastam menos combustível e duram mais."
+  },
+  {
+   "id": "q107",
+   "tema": "meio-ambiente",
+   "baralhoId": "bar-tr-ma-poluicao",
+   "enunciado": "Qual atitude reduz a poluição causada pelo trânsito?",
+   "alternativas": [
+    "usar transporte coletivo, carona ou bicicleta",
+    "usar o carro para trajetos curtos",
+    "deixar o motor ligado com o veículo parado",
+    "fazer manutenção só quando o veículo quebrar"
+   ],
+   "correta": 0,
+   "explicacao": "Menos veículos em circulação significam menos poluentes."
+  },
+  {
+   "id": "q108",
+   "tema": "meio-ambiente",
+   "baralhoId": "bar-tr-ma-poluicao",
+   "enunciado": "A manutenção em dia do veículo ajuda o meio ambiente porque:",
+   "alternativas": [
+    "reduz a emissão de poluentes",
+    "aumenta a fumaça",
+    "gasta mais combustível",
+    "não tem nenhum efeito"
+   ],
+   "correta": 0,
+   "explicacao": "Motor regulado queima melhor o combustível e emite menos poluentes."
+  },
+  {
+   "id": "q109",
+   "tema": "meio-ambiente",
+   "baralhoId": "bar-tr-ma-poluicao",
+   "enunciado": "Os pneus velhos devem ser:",
+   "alternativas": [
+    "entregues em pontos de coleta ou a recicladores",
+    "queimados",
+    "jogados em rios",
+    "deixados em terrenos"
+   ],
+   "correta": 0,
+   "explicacao": "Pneus descartados de forma errada acumulam água, atraem mosquitos e poluem."
+  },
+  {
+   "id": "q110",
+   "tema": "meio-ambiente",
+   "baralhoId": "bar-tr-ma-cidadania",
+   "enunciado": "Pelo princípio de que os veículos maiores protegem os menores, o condutor de um caminhão deve:",
+   "alternativas": [
+    "ter cuidado especial com carros, motos, bicicletas e pedestres",
+    "exigir preferência dos veículos menores",
+    "acelerar para liberar a via",
+    "ignorar os ciclistas"
+   ],
+   "correta": 0,
+   "explicacao": "Os maiores respondem pela segurança dos menores, os motorizados pelos não motorizados, e todos pelos pedestres."
+  },
+  {
+   "id": "q111",
+   "tema": "meio-ambiente",
+   "baralhoId": "bar-tr-ma-cidadania",
+   "enunciado": "Quanto a idosos, gestantes e pessoas com deficiência, o condutor deve:",
+   "alternativas": [
+    "dar a preferência e respeitar o tempo de travessia",
+    "buzinar para que se apressem",
+    "passar antes, pela esquerda",
+    "ignorá-los quando estiverem fora da faixa"
+   ],
+   "correta": 0,
+   "explicacao": "O respeito aos mais vulneráveis é parte da cidadania no trânsito."
+  },
+  {
+   "id": "q112",
+   "tema": "meio-ambiente",
+   "baralhoId": "bar-tr-ma-cidadania",
+   "enunciado": "O condutor que comete uma infração pode responder nas esferas:",
+   "alternativas": [
+    "administrativa, civil e penal",
+    "apenas administrativa",
+    "apenas penal",
+    "apenas na do município"
+   ],
+   "correta": 0,
+   "explicacao": "Dependendo do caso, a mesma conduta pode gerar multa (administrativa), indenização (civil) e processo (penal)."
+  },
+  {
+   "id": "q113",
+   "tema": "meio-ambiente",
+   "baralhoId": "bar-tr-ma-cidadania",
+   "enunciado": "Dar passagem e usar a seta, com gentileza, contribui para:",
+   "alternativas": [
+    "um trânsito mais seguro e harmônico",
+    "maior chance de multa",
+    "mais congestionamentos",
+    "mais velocidade média"
+   ],
+   "correta": 0,
+   "explicacao": "A gentileza reduz conflitos e acidentes."
+  }
+ ]
+}

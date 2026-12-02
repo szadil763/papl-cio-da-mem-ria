@@ -17,12 +17,13 @@ import * as srs from './srs.js';
 import { mesclar } from './semente.js';
 import { h } from './ui/comum.js';
 import * as mapas from './ui/mapas.js';
+import * as simulado from './ui/simulado.js';
 import * as palacios from './ui/palacios.js';
 import * as baralhos from './ui/baralhos.js';
 import * as ancorar from './ui/ancorar.js';
 import * as percurso from './ui/percurso.js';
 
-const TELAS = { mapas, palacios, baralhos, ancorar, percurso };
+const TELAS = { mapas, palacios, baralhos, ancorar, percurso, simulado };
 const ROTA_INICIAL = '#/percurso';
 
 let limparTelaAtual = null;

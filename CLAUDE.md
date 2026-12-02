@@ -41,8 +41,8 @@ próprio estudo e entrega baralhos prontos aos alunos.
   `async render(raiz, parametros)`. Se a tela registra ouvintes globais, ela
   devolve uma função de limpeza.
 - Rotas por hash: `#/secao/param1/param2` (ver o cabeçalho de `js/app.js`).
-- Seções: Mapas, Palácios, Baralhos, Ancorar e Percurso (o modo filme é parte
-  do Percurso).
+- Seções: Mapas, Palácios, Baralhos, Ancorar, Percurso (o modo filme é parte
+  do Percurso) e Simulado.
 - **Toda persistência passa por `js/storage.js`**, sempre com `await`. Nenhum
   outro módulo toca `localStorage`. A única exceção é a preferência de tema
   (`pm:tema`), que é do aparelho e não do usuário.
@@ -180,6 +180,33 @@ Regras e decisões:
 - Nunca afirme regra do CTB sem fonte: o doc separa o que foi confirmado do que
   vem do texto do CTB e precisa de conferência.
 
+## Simulado (`js/ui/simulado.js` + `js/simulado.js` + `data/simulado-transito.json`)
+
+- Sexta seção da navegação (`#/simulado`, `/treino`, `/prova/:id`, `/resultado/:id`).
+  Pedido do autor depois do conteúdo de trânsito. O simulado **mede**; quem
+  estuda é o palácio: cada questão errada aponta o baralho do assunto
+  (`#/mapas/mapa-transito-sp/lista/no-<baralhoId>`). Sem ranking, pontos,
+  sequência de dias ou comparação com outras pessoas (fora de escopo).
+- **Banco** (`validarBanco`): `{ id, nome, mapaId, prova: { questoes, minimo, minutos,
+  confira }, temas: [{ id, nome, peso }], questoes: [{ id, tema, baralhoId,
+  enunciado, alternativas[4], correta, explicacao }] }`. No arquivo a correta é
+  sempre o índice 0; as alternativas são **embaralhadas por tentativa** (`ordem`).
+  `resposta` guarda o índice do banco, não o da tela.
+- **Completo**: 30 questões na proporção dos `peso` (12/10/3/5), com cronômetro,
+  sem resposta na hora, corrige no fim. O tempo vem de `iniciadoEm + limiteMin`,
+  então vale mesmo se o app for fechado; ao reabrir vencido, finaliza sozinho.
+  **Treino**: tema e quantidade à escolha, explicação logo após cada resposta.
+  "Treinar as que errei" usa `ids`.
+- Tentativas ficam na coleção `simulados` (storage.js). Só uma em andamento por
+  banco; guardam-se as últimas 30 finalizadas (`MAX_HISTORICO`).
+- As questões são **de estudo, escritas por nós**; não são as da prova oficial
+  (o Banco Nacional de Questões não é público). A tela avisa para conferir a
+  regra vigente no Detran-SP. Regras da prova (30/20/60 min, Res. CONTRAN
+  1.020/2025) mudam: confira a fonte, edite `prova` no JSON e o doc.
+- Para somar questão: use um `baralhoId` existente da seed de trânsito, 4
+  alternativas diferentes, explicação que cite a regra, e rode
+  `simulado-teste` (valida pesos e baralhos). Aumente `VERSAO` em `sw.js`.
+
 ## Semente versionada (`data/seed.json` + `js/semente.js`)
 
 - `seed.json` tem `versao`. O app guarda a versão aplicada
@@ -271,5 +298,7 @@ Não há suíte no repositório (zero dependências). Para validar uma mudança:
 8. Ao mexer na conversão, teste com o mapa do SENAI (baralhos já existentes, nada
    duplica) e com um mapa criado do zero (baralhos novos, palácio novo, lugares
    completados), e repita a conversão para ver que não faz nada na segunda vez.
-9. Ao mexer na semente, teste também a atualização de um aparelho que já tinha a
+9. Ao mexer no simulado, faça uma prova completa (retome depois de recarregar,
+   deixe o tempo vencer) e um treino com feedback, em 360 px nos dois temas.
+10. Ao mexer na semente, teste também a atualização de um aparelho que já tinha a
    versão anterior: nada pode duplicar e o histórico de revisão deve continuar.

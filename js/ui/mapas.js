@@ -391,6 +391,7 @@ async function verMapa(raiz, id, visaoParam, focoParam) {
     mapa.origem ? h('p', { class: 'meta', style: 'margin-top:1rem' }, `Origem: ${mapa.origem}`) : null,
     h('div', { class: 'acoes' },
       botaoPalacio,
+      mapa.id === 'mapa-transito-sp' ? h('a', { class: 'botao secundario', href: '#/simulado' }, 'Fazer simulado') : null,
       h('a', { class: 'botao secundario', href: '#/mapas' }, 'Voltar aos mapas'),
       temVinculos(mapa.raiz) ? null : h('a', { class: 'botao secundario', href: `#/mapas/editar/${encodeURIComponent(mapa.id)}` }, 'Editar texto')),
   );

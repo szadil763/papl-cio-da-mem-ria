@@ -12,6 +12,8 @@
  *               srs: { caixa, proximaRevisao, acertos, erros } }
  *   mapas     { id, nome, criadoEm, origem?, raiz: No }
  *             No = { id, texto, filhos: [No], baralhoId?, itemId? }
+ *   simulados { id, bancoId, modo, tema, iniciadoEm, limiteMin, status,
+ *               questoes: [{ id, ordem, resposta, conferida }], ...resultado }
  *
  * Mapa para o Firestore (V2):
  *   listar(c)            -> getDocs(collection(db, 'usuarios', uid, c))
@@ -24,7 +26,7 @@
  */
 
 const PREFIXO = 'pm:v1:';
-const COLECOES = new Set(['palacios', 'baralhos', 'vinculos', 'mapas']);
+const COLECOES = new Set(['palacios', 'baralhos', 'vinculos', 'mapas', 'simulados']);
 const CHAVE_SEMEADO = PREFIXO + 'semeado';          // legado: semente versão 1
 const CHAVE_VERSAO_SEMENTE = PREFIXO + 'semente-versao';
 

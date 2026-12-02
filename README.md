@@ -174,6 +174,18 @@ O percurso sempre passa por todos os lugares, em ordem. Só os itens vencidos
 
 O arquivo leva só o baralho e as palavras-chave, nunca o seu palácio nem as suas cenas.
 
+### Simulado
+
+A seção **Simulado** treina para a prova teórica de trânsito de SP: 113 questões
+de estudo em 4 temas, com explicação e link para o baralho do assunto.
+
+- **Completo:** 30 questões, 60 minutos, 20 acertos para aprovar, resultado só no fim.
+- **Treino:** escolha o tema e a quantidade; a explicação aparece após cada resposta.
+- Alternativas embaralhadas a cada tentativa; o cronômetro continua se você fechar o app.
+- "Treinar as que errei" refaz só as questões erradas.
+
+As questões são de estudo, não as da prova oficial. Confira as regras vigentes no Detran-SP.
+
 ## Estrutura
 
 ```
