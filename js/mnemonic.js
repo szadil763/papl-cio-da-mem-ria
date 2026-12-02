@@ -25,10 +25,12 @@ const FEMININOS = new Set([
   'chave', 'ponte', 'corrente', 'parede', 'rede', 'lente', 'fonte', 'tomada',
   'mão', 'tensão', 'pressão', 'lei', 'cor', 'dor', 'flor', 'luz', 'voz', 'vez',
   'cruz', 'noz', 'foz', 'paz',
+  'enchente', 'tempestade', 'gaze', 'moto', 'árvore', 'grade',
 ]);
 const MASCULINOS = new Set([
   'sistema', 'problema', 'programa', 'tema', 'mapa', 'dia', 'clima', 'diagrama',
   'esquema', 'teorema', 'planeta', 'alicate', 'motor', 'laser', 'pc', 'led',
+  'coração', 'guarda', 'guardachuva',
 ]);
 const SUFIXOS_FEMININOS = /(ção|são|dade|tude|gem|ice|ez|ie|ura)$/;
 
