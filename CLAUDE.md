@@ -162,6 +162,24 @@ Regras e decisões:
     em foco), "Levar para um palácio" no painel do tópico, nos cartões do Kanban e
     na Lista.
 
+## Conteúdo de trânsito (seed v3)
+
+- Mapa `mapa-transito-sp` + 30 baralhos `bar-tr-*` (168 itens), com pesquisa e
+  fontes em `docs/prova-teorica-transito-sp.md`. A seed foi gerada por script e
+  agora **é editada direto no JSON**.
+- Regras de autoria: cada baralho tem **no máximo 8 itens** (cabe em "Minha casa"
+  e no trajeto); cada item tem `palavraChave` **concreta e imaginável**, sem
+  repetir dentro do baralho (as cenas dependem disso); ids `bar-tr-<curto>` e
+  `itm-tr-<curto>-<n>`.
+- **Dados que mudam com o tempo** (nota mínima, tempo de prova, taxas, valores de
+  multa, regras do processo de habilitação): ao atualizar, confira a fonte oficial,
+  edite a seed, **aumente `versao`** e atualize o doc. Quem já usa o app só recebe
+  baralhos e mapas **novos** (a mesclagem não sobrescreve nem corrige os que já
+  existem pelo mesmo nome), então uma correção de texto exige **id e nome novos**
+  ou aviso ao usuário.
+- Nunca afirme regra do CTB sem fonte: o doc separa o que foi confirmado do que
+  vem do texto do CTB e precisa de conferência.
+
 ## Semente versionada (`data/seed.json` + `js/semente.js`)
 
 - `seed.json` tem `versao`. O app guarda a versão aplicada

@@ -126,6 +126,21 @@ Kanban e na Lista). O app mostra o que vai acontecer **antes** de criar:
 - Os tópicos do mapa passam a apontar para os baralhos criados, então repetir a
   conversão não duplica nada. Mapas com baralhos ligados não são editados por texto.
 
+### Conteúdo pronto: prova teórica de trânsito (SP)
+
+Além do conteúdo do SENAI, o app traz o **mapa "Prova teórica de trânsito ·
+DETRAN-SP"**: 5 ramos (a prova, legislação de trânsito, direção defensiva,
+primeiros socorros, meio ambiente e cidadania), **30 baralhos e 168 itens**, todos
+ligados ao mapa. Cada baralho tem no máximo 8 itens, para caber nos seus palácios,
+e cada item vem com uma palavra-chave concreta para as cenas sugeridas.
+
+Para memorizar: abra o mapa, use **Levar este ramo para um palácio** e escolha um
+palácio seu. A pesquisa que embasa o conteúdo está em
+[`docs/prova-teorica-transito-sp.md`](docs/prova-teorica-transito-sp.md), com as
+fontes e a lista do que deve ser **conferido no Detran-SP** (nota mínima, tempo,
+taxas). Em dezembro de 2025 a nota mínima caiu de 21 para 20 acertos em 30.
+**Não use o app como única fonte**: confirme as regras vigentes antes da prova.
+
 O app já vem com o conteúdo do **mapa SENAI 106-2026 (Eletroeletrônica e
 Automação)**:
 
