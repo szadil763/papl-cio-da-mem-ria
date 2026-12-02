@@ -1,6 +1,6 @@
 {
-  "versao": 2,
-  "geradoEm": "2026-11-30",
+  "versao": 3,
+  "geradoEm": "2026-12-02",
   "origem": "Mapa interativo SENAI 106-2026 — Eletroeletrônica e Automação",
   "palacios": [
     {
@@ -758,6 +758,1254 @@
           "id": "itm-fa-6",
           "ordem": 6,
           "texto": "Qc = P x (tangente de fi 1 menos tangente de fi 2)"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-prova",
+      "nome": "A prova teórica em números",
+      "area": "A prova",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-prova-1",
+          "ordem": 1,
+          "texto": "30 questões de múltipla escolha",
+          "palavraChave": "caderno de prova"
+        },
+        {
+          "id": "itm-tr-prova-2",
+          "ordem": 2,
+          "texto": "4 alternativas por questão, só 1 correta",
+          "palavraChave": "gabarito"
+        },
+        {
+          "id": "itm-tr-prova-3",
+          "ordem": 3,
+          "texto": "20 acertos para ser aprovado (antes eram 21)",
+          "palavraChave": "nota"
+        },
+        {
+          "id": "itm-tr-prova-4",
+          "ordem": 4,
+          "texto": "Tempo: no mínimo 1 hora (o dobro em dislexia, TDAH e TEA)",
+          "palavraChave": "relógio"
+        },
+        {
+          "id": "itm-tr-prova-5",
+          "ordem": 5,
+          "texto": "Questões sorteadas do Banco Nacional de Questões",
+          "palavraChave": "cofre"
+        },
+        {
+          "id": "itm-tr-prova-6",
+          "ordem": 6,
+          "texto": "Reprovou: pode refazer; confira prazo e taxa no Detran-SP",
+          "palavraChave": "carimbo"
+        },
+        {
+          "id": "itm-tr-prova-7",
+          "ordem": 7,
+          "texto": "Curso teórico: sem carga horária mínima e com versão grátis no app CNH do Brasil",
+          "palavraChave": "celular"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-conteudo",
+      "nome": "O que a prova cobra",
+      "area": "A prova",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-conteudo-1",
+          "ordem": 1,
+          "texto": "Legislação de trânsito: o tema com mais questões",
+          "palavraChave": "livro"
+        },
+        {
+          "id": "itm-tr-conteudo-2",
+          "ordem": 2,
+          "texto": "Direção defensiva",
+          "palavraChave": "escudo"
+        },
+        {
+          "id": "itm-tr-conteudo-3",
+          "ordem": 3,
+          "texto": "Primeiros socorros",
+          "palavraChave": "maleta"
+        },
+        {
+          "id": "itm-tr-conteudo-4",
+          "ordem": 4,
+          "texto": "Meio ambiente e cidadania",
+          "palavraChave": "árvore"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-categorias",
+      "nome": "Categorias da CNH",
+      "area": "Habilitação",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-categorias-1",
+          "ordem": 1,
+          "texto": "ACC: ciclomotor (até 50 cm³)",
+          "palavraChave": "ciclomotor"
+        },
+        {
+          "id": "itm-tr-categorias-2",
+          "ordem": 2,
+          "texto": "A: moto, motoneta e triciclo",
+          "palavraChave": "moto"
+        },
+        {
+          "id": "itm-tr-categorias-3",
+          "ordem": 3,
+          "texto": "B: carro de até 3.500 kg e 8 lugares (fora o motorista)",
+          "palavraChave": "carro"
+        },
+        {
+          "id": "itm-tr-categorias-4",
+          "ordem": 4,
+          "texto": "C: veículo de carga acima de 3.500 kg",
+          "palavraChave": "caminhão"
+        },
+        {
+          "id": "itm-tr-categorias-5",
+          "ordem": 5,
+          "texto": "D: transporte de passageiros com mais de 8 lugares",
+          "palavraChave": "ônibus"
+        },
+        {
+          "id": "itm-tr-categorias-6",
+          "ordem": 6,
+          "texto": "E: combinação com reboque de 6.000 kg ou mais",
+          "palavraChave": "carreta"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-validade",
+      "nome": "Idade, permissão e validade da CNH",
+      "area": "Habilitação",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-validade-1",
+          "ordem": 1,
+          "texto": "Idade mínima para dirigir: 18 anos completos",
+          "palavraChave": "bolo"
+        },
+        {
+          "id": "itm-tr-validade-2",
+          "ordem": 2,
+          "texto": "Começa com a PPD (Permissão para Dirigir), que vale 1 ano",
+          "palavraChave": "calendário"
+        },
+        {
+          "id": "itm-tr-validade-3",
+          "ordem": 3,
+          "texto": "CNH definitiva: sem infração grave ou gravíssima e sem reincidir em média durante a PPD",
+          "palavraChave": "carteira"
+        },
+        {
+          "id": "itm-tr-validade-4",
+          "ordem": 4,
+          "texto": "Validade da CNH: 10 anos até 49 anos de idade",
+          "palavraChave": "jovem"
+        },
+        {
+          "id": "itm-tr-validade-5",
+          "ordem": 5,
+          "texto": "Validade da CNH: 5 anos de 50 a 69 anos",
+          "palavraChave": "grisalho"
+        },
+        {
+          "id": "itm-tr-validade-6",
+          "ordem": 6,
+          "texto": "Validade da CNH: 3 anos a partir dos 70 anos",
+          "palavraChave": "bengala"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-vel-urbana",
+      "nome": "Velocidade máxima em vias urbanas (sem placa)",
+      "area": "Circulação",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-vel-urbana-1",
+          "ordem": 1,
+          "texto": "Via de trânsito rápido: 80 km/h",
+          "palavraChave": "foguete"
+        },
+        {
+          "id": "itm-tr-vel-urbana-2",
+          "ordem": 2,
+          "texto": "Via arterial: 60 km/h",
+          "palavraChave": "veia"
+        },
+        {
+          "id": "itm-tr-vel-urbana-3",
+          "ordem": 3,
+          "texto": "Via coletora: 40 km/h",
+          "palavraChave": "funil"
+        },
+        {
+          "id": "itm-tr-vel-urbana-4",
+          "ordem": 4,
+          "texto": "Via local: 30 km/h",
+          "palavraChave": "tartaruga"
+        },
+        {
+          "id": "itm-tr-vel-urbana-5",
+          "ordem": 5,
+          "texto": "Se houver placa de velocidade, vale a placa",
+          "palavraChave": "placa"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-vel-rodovia",
+      "nome": "Velocidade máxima em rodovias e estradas (sem placa)",
+      "area": "Circulação",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-vel-rodovia-1",
+          "ordem": 1,
+          "texto": "Rodovia de pista dupla: 110 km/h para carro, camioneta e moto",
+          "palavraChave": "gêmeos"
+        },
+        {
+          "id": "itm-tr-vel-rodovia-2",
+          "ordem": 2,
+          "texto": "Rodovia de pista dupla: 90 km/h para os demais veículos",
+          "palavraChave": "caminhão"
+        },
+        {
+          "id": "itm-tr-vel-rodovia-3",
+          "ordem": 3,
+          "texto": "Rodovia de pista simples: 100 km/h para carro, camioneta e moto",
+          "palavraChave": "fita"
+        },
+        {
+          "id": "itm-tr-vel-rodovia-4",
+          "ordem": 4,
+          "texto": "Rodovia de pista simples: 90 km/h para os demais veículos",
+          "palavraChave": "ônibus"
+        },
+        {
+          "id": "itm-tr-vel-rodovia-5",
+          "ordem": 5,
+          "texto": "Estrada (sem pavimento): 60 km/h",
+          "palavraChave": "poeira"
+        },
+        {
+          "id": "itm-tr-vel-rodovia-6",
+          "ordem": 6,
+          "texto": "A placa de velocidade manda mais que esses limites",
+          "palavraChave": "placa"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-vias",
+      "nome": "Tipos de via",
+      "area": "Circulação",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-vias-1",
+          "ordem": 1,
+          "texto": "Via de trânsito rápido: sem cruzamentos em nível e sem acesso direto aos lotes",
+          "palavraChave": "viaduto"
+        },
+        {
+          "id": "itm-tr-vias-2",
+          "ordem": 2,
+          "texto": "Via arterial: cruzamentos em nível, em geral com semáforo, liga as regiões da cidade",
+          "palavraChave": "semáforo"
+        },
+        {
+          "id": "itm-tr-vias-3",
+          "ordem": 3,
+          "texto": "Via coletora: recolhe o trânsito das vias locais e leva às arteriais e de trânsito rápido",
+          "palavraChave": "funil"
+        },
+        {
+          "id": "itm-tr-vias-4",
+          "ordem": 4,
+          "texto": "Via local: cruzamentos sem semáforo, só para acesso às casas e áreas restritas",
+          "palavraChave": "portão"
+        },
+        {
+          "id": "itm-tr-vias-5",
+          "ordem": 5,
+          "texto": "Vias rurais: rodovias (pavimentadas) e estradas (sem pavimento)",
+          "palavraChave": "fazenda"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-preferencia",
+      "nome": "Preferência de passagem",
+      "area": "Circulação",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-preferencia-1",
+          "ordem": 1,
+          "texto": "Pedestre na faixa: o veículo para e dá a preferência",
+          "palavraChave": "zebra"
+        },
+        {
+          "id": "itm-tr-preferencia-2",
+          "ordem": 2,
+          "texto": "Rotatória: tem preferência quem já está circulando nela",
+          "palavraChave": "carrossel"
+        },
+        {
+          "id": "itm-tr-preferencia-3",
+          "ordem": 3,
+          "texto": "Cruzamento sem sinalização: preferência de quem vem pela direita",
+          "palavraChave": "mão direita"
+        },
+        {
+          "id": "itm-tr-preferencia-4",
+          "ordem": 4,
+          "texto": "Ambulância, bombeiros e polícia com sirene e luz piscando: dê passagem",
+          "palavraChave": "ambulância"
+        },
+        {
+          "id": "itm-tr-preferencia-5",
+          "ordem": 5,
+          "texto": "Os maiores protegem os menores e os motorizados protegem os não motorizados",
+          "palavraChave": "elefante"
+        },
+        {
+          "id": "itm-tr-preferencia-6",
+          "ordem": 6,
+          "texto": "Ao passar por ciclista: mantenha 1,5 m de distância lateral",
+          "palavraChave": "bicicleta"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-conduta",
+      "nome": "Regras de circulação e conduta",
+      "area": "Circulação",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-conduta-1",
+          "ordem": 1,
+          "texto": "Ultrapasse sempre pela esquerda",
+          "palavraChave": "canhoto"
+        },
+        {
+          "id": "itm-tr-conduta-2",
+          "ordem": 2,
+          "texto": "Ultrapassagem proibida: curvas, pontes, cruzamentos e onde há linha contínua",
+          "palavraChave": "curva"
+        },
+        {
+          "id": "itm-tr-conduta-3",
+          "ordem": 3,
+          "texto": "Farol baixo: à noite, em túneis e nas rodovias fora da cidade, mesmo de dia",
+          "palavraChave": "lanterna"
+        },
+        {
+          "id": "itm-tr-conduta-4",
+          "ordem": 4,
+          "texto": "Farol alto: só em via sem iluminação, sem veículo à frente ou vindo de frente",
+          "palavraChave": "holofote"
+        },
+        {
+          "id": "itm-tr-conduta-5",
+          "ordem": 5,
+          "texto": "Pisca-alerta: emergência ou veículo parado em situação de risco",
+          "palavraChave": "lâmpada"
+        },
+        {
+          "id": "itm-tr-conduta-6",
+          "ordem": 6,
+          "texto": "Buzina: toques breves, só para advertir",
+          "palavraChave": "buzina"
+        },
+        {
+          "id": "itm-tr-conduta-7",
+          "ordem": 7,
+          "texto": "Cinto de segurança: obrigatório para todos os ocupantes",
+          "palavraChave": "cinto"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-tipos-sinal",
+      "nome": "Tipos de sinalização",
+      "area": "Sinalização",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-tipos-sinal-1",
+          "ordem": 1,
+          "texto": "Vertical: as placas",
+          "palavraChave": "placa"
+        },
+        {
+          "id": "itm-tr-tipos-sinal-2",
+          "ordem": 2,
+          "texto": "Horizontal: as marcas no pavimento",
+          "palavraChave": "tinta"
+        },
+        {
+          "id": "itm-tr-tipos-sinal-3",
+          "ordem": 3,
+          "texto": "Dispositivos auxiliares: cones, tachas e balizadores",
+          "palavraChave": "cone"
+        },
+        {
+          "id": "itm-tr-tipos-sinal-4",
+          "ordem": 4,
+          "texto": "Luminosa: os semáforos",
+          "palavraChave": "semáforo"
+        },
+        {
+          "id": "itm-tr-tipos-sinal-5",
+          "ordem": 5,
+          "texto": "Sonora: os apitos",
+          "palavraChave": "apito"
+        },
+        {
+          "id": "itm-tr-tipos-sinal-6",
+          "ordem": 6,
+          "texto": "Gestos do agente de trânsito e do condutor",
+          "palavraChave": "luva branca"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-prevalencia",
+      "nome": "Quem manda mais na sinalização",
+      "area": "Sinalização",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-prevalencia-1",
+          "ordem": 1,
+          "texto": "1º: as ordens do agente de trânsito",
+          "palavraChave": "guarda"
+        },
+        {
+          "id": "itm-tr-prevalencia-2",
+          "ordem": 2,
+          "texto": "2º: o semáforo",
+          "palavraChave": "semáforo"
+        },
+        {
+          "id": "itm-tr-prevalencia-3",
+          "ordem": 3,
+          "texto": "3º: as placas e as marcas no pavimento",
+          "palavraChave": "placa"
+        },
+        {
+          "id": "itm-tr-prevalencia-4",
+          "ordem": 4,
+          "texto": "4º: as regras gerais de circulação",
+          "palavraChave": "manual"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-placas",
+      "nome": "Placas: formas e cores",
+      "area": "Sinalização",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-placas-1",
+          "ordem": 1,
+          "texto": "Regulamentação: círculo com borda vermelha (proíbe ou obriga)",
+          "palavraChave": "círculo"
+        },
+        {
+          "id": "itm-tr-placas-2",
+          "ordem": 2,
+          "texto": "Advertência: losango amarelo (perigo à frente)",
+          "palavraChave": "losango"
+        },
+        {
+          "id": "itm-tr-placas-3",
+          "ordem": 3,
+          "texto": "Indicação: retangulares, orientam o caminho e os serviços (verde, azul, marrom)",
+          "palavraChave": "mapa"
+        },
+        {
+          "id": "itm-tr-placas-4",
+          "ordem": 4,
+          "texto": "R-1 Pare: octogonal e vermelha",
+          "palavraChave": "octógono"
+        },
+        {
+          "id": "itm-tr-placas-5",
+          "ordem": 5,
+          "texto": "R-2 Dê a preferência: triângulo com a ponta para baixo",
+          "palavraChave": "triângulo"
+        },
+        {
+          "id": "itm-tr-placas-6",
+          "ordem": 6,
+          "texto": "Obras e desvios: laranja",
+          "palavraChave": "laranja"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-faixas",
+      "nome": "Faixas e linhas do pavimento",
+      "area": "Sinalização",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-faixas-1",
+          "ordem": 1,
+          "texto": "Linha amarela: separa sentidos opostos",
+          "palavraChave": "banana"
+        },
+        {
+          "id": "itm-tr-faixas-2",
+          "ordem": 2,
+          "texto": "Linha branca: separa fluxos do mesmo sentido",
+          "palavraChave": "giz"
+        },
+        {
+          "id": "itm-tr-faixas-3",
+          "ordem": 3,
+          "texto": "Linha contínua: não pode ultrapassar",
+          "palavraChave": "muro"
+        },
+        {
+          "id": "itm-tr-faixas-4",
+          "ordem": 4,
+          "texto": "Linha tracejada: ultrapassagem permitida com segurança",
+          "palavraChave": "zíper"
+        },
+        {
+          "id": "itm-tr-faixas-5",
+          "ordem": 5,
+          "texto": "Linha dupla contínua amarela: ultrapassagem proibida nos dois sentidos",
+          "palavraChave": "cerca"
+        },
+        {
+          "id": "itm-tr-faixas-6",
+          "ordem": 6,
+          "texto": "Linha de retenção (branca): é onde o veículo deve parar",
+          "palavraChave": "freio"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-gravidade",
+      "nome": "Gravidade, pontos e multa",
+      "area": "Infrações e penalidades",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-gravidade-1",
+          "ordem": 1,
+          "texto": "Leve: 3 pontos, R$ 88,38",
+          "palavraChave": "pluma"
+        },
+        {
+          "id": "itm-tr-gravidade-2",
+          "ordem": 2,
+          "texto": "Média: 4 pontos, R$ 130,16",
+          "palavraChave": "mochila"
+        },
+        {
+          "id": "itm-tr-gravidade-3",
+          "ordem": 3,
+          "texto": "Grave: 5 pontos, R$ 195,23",
+          "palavraChave": "bigorna"
+        },
+        {
+          "id": "itm-tr-gravidade-4",
+          "ordem": 4,
+          "texto": "Gravíssima: 7 pontos, R$ 293,47",
+          "palavraChave": "bomba"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-suspensao",
+      "nome": "Suspensão por pontos (em 12 meses)",
+      "area": "Infrações e penalidades",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-suspensao-1",
+          "ordem": 1,
+          "texto": "Nenhuma gravíssima: suspende ao atingir 40 pontos",
+          "palavraChave": "termômetro"
+        },
+        {
+          "id": "itm-tr-suspensao-2",
+          "ordem": 2,
+          "texto": "Uma gravíssima: suspende ao atingir 30 pontos",
+          "palavraChave": "cronômetro"
+        },
+        {
+          "id": "itm-tr-suspensao-3",
+          "ordem": 3,
+          "texto": "Duas ou mais gravíssimas: suspende ao atingir 20 pontos",
+          "palavraChave": "despertador"
+        },
+        {
+          "id": "itm-tr-suspensao-4",
+          "ordem": 4,
+          "texto": "Motorista profissional (EAR): limite de 40 pontos",
+          "palavraChave": "caminhoneiro"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-penalidades",
+      "nome": "Penalidades do CTB",
+      "area": "Infrações e penalidades",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-penalidades-1",
+          "ordem": 1,
+          "texto": "Advertência por escrito",
+          "palavraChave": "bilhete"
+        },
+        {
+          "id": "itm-tr-penalidades-2",
+          "ordem": 2,
+          "texto": "Multa",
+          "palavraChave": "boleto"
+        },
+        {
+          "id": "itm-tr-penalidades-3",
+          "ordem": 3,
+          "texto": "Suspensão do direito de dirigir",
+          "palavraChave": "cadeado"
+        },
+        {
+          "id": "itm-tr-penalidades-4",
+          "ordem": 4,
+          "texto": "Apreensão do veículo",
+          "palavraChave": "pátio"
+        },
+        {
+          "id": "itm-tr-penalidades-5",
+          "ordem": 5,
+          "texto": "Cassação da CNH",
+          "palavraChave": "tesoura"
+        },
+        {
+          "id": "itm-tr-penalidades-6",
+          "ordem": 6,
+          "texto": "Curso de reciclagem",
+          "palavraChave": "lixeira"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-medidas",
+      "nome": "Medidas administrativas",
+      "area": "Infrações e penalidades",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-medidas-1",
+          "ordem": 1,
+          "texto": "Retenção do veículo",
+          "palavraChave": "corrente"
+        },
+        {
+          "id": "itm-tr-medidas-2",
+          "ordem": 2,
+          "texto": "Remoção do veículo",
+          "palavraChave": "guincho"
+        },
+        {
+          "id": "itm-tr-medidas-3",
+          "ordem": 3,
+          "texto": "Recolhimento da CNH",
+          "palavraChave": "carteira"
+        },
+        {
+          "id": "itm-tr-medidas-4",
+          "ordem": 4,
+          "texto": "Recolhimento do CRLV",
+          "palavraChave": "documento"
+        },
+        {
+          "id": "itm-tr-medidas-5",
+          "ordem": 5,
+          "texto": "Transbordo do excesso de carga ou de passageiros",
+          "palavraChave": "balde"
+        },
+        {
+          "id": "itm-tr-medidas-6",
+          "ordem": 6,
+          "texto": "Teste de alcoolemia ou perícia",
+          "palavraChave": "bafômetro"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-infracoes",
+      "nome": "Infrações que mais caem",
+      "area": "Infrações e penalidades",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-infracoes-1",
+          "ordem": 1,
+          "texto": "Avançar o sinal vermelho: gravíssima (7 pontos)",
+          "palavraChave": "luz vermelha"
+        },
+        {
+          "id": "itm-tr-infracoes-2",
+          "ordem": 2,
+          "texto": "Celular na mão ao dirigir: gravíssima (7 pontos)",
+          "palavraChave": "celular"
+        },
+        {
+          "id": "itm-tr-infracoes-3",
+          "ordem": 3,
+          "texto": "Fones de ouvido ao dirigir: média (4 pontos)",
+          "palavraChave": "fone"
+        },
+        {
+          "id": "itm-tr-infracoes-4",
+          "ordem": 4,
+          "texto": "Sem cinto de segurança: grave (5 pontos)",
+          "palavraChave": "cinto"
+        },
+        {
+          "id": "itm-tr-infracoes-5",
+          "ordem": 5,
+          "texto": "Moto sem capacete: gravíssima (7 pontos)",
+          "palavraChave": "capacete"
+        },
+        {
+          "id": "itm-tr-infracoes-6",
+          "ordem": 6,
+          "texto": "Criança sem cadeirinha ou assento adequado: gravíssima (7 pontos)",
+          "palavraChave": "cadeirinha"
+        },
+        {
+          "id": "itm-tr-infracoes-7",
+          "ordem": 7,
+          "texto": "Não dar preferência ao pedestre na faixa: gravíssima (7 pontos)",
+          "palavraChave": "pedestre"
+        },
+        {
+          "id": "itm-tr-infracoes-8",
+          "ordem": 8,
+          "texto": "Dirigir sem CNH: gravíssima com multa ×3 (R$ 880,41)",
+          "palavraChave": "carteira"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-excesso",
+      "nome": "Excesso de velocidade: gravidade",
+      "area": "Infrações e penalidades",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-excesso-1",
+          "ordem": 1,
+          "texto": "Até 20% acima do limite: média (4 pontos)",
+          "palavraChave": "radar"
+        },
+        {
+          "id": "itm-tr-excesso-2",
+          "ordem": 2,
+          "texto": "De 20% a 50% acima do limite: grave (5 pontos)",
+          "palavraChave": "foguete"
+        },
+        {
+          "id": "itm-tr-excesso-3",
+          "ordem": 3,
+          "texto": "Mais de 50% acima do limite: gravíssima ×3 (R$ 880,41) e suspensão",
+          "palavraChave": "meteoro"
+        },
+        {
+          "id": "itm-tr-excesso-4",
+          "ordem": 4,
+          "texto": "Andar abaixo da metade da velocidade máxima, atrapalhando o trânsito: média",
+          "palavraChave": "lesma"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-lei-seca",
+      "nome": "Lei Seca",
+      "area": "Infrações e penalidades",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-lei-seca-1",
+          "ordem": 1,
+          "texto": "Dirigir sob efeito de álcool: gravíssima com multa ×10 (R$ 2.934,70)",
+          "palavraChave": "garrafa"
+        },
+        {
+          "id": "itm-tr-lei-seca-2",
+          "ordem": 2,
+          "texto": "Suspensão do direito de dirigir por 12 meses",
+          "palavraChave": "calendário"
+        },
+        {
+          "id": "itm-tr-lei-seca-3",
+          "ordem": 3,
+          "texto": "Recusar o bafômetro: mesma multa e mesma suspensão",
+          "palavraChave": "bafômetro"
+        },
+        {
+          "id": "itm-tr-lei-seca-4",
+          "ordem": 4,
+          "texto": "Reincidência em 12 meses: multa em dobro",
+          "palavraChave": "espelho"
+        },
+        {
+          "id": "itm-tr-lei-seca-5",
+          "ordem": 5,
+          "texto": "Crime (art. 306): a partir de 0,3 mg de álcool por litro de ar ou 6 decigramas por litro de sangue",
+          "palavraChave": "algema"
+        },
+        {
+          "id": "itm-tr-lei-seca-6",
+          "ordem": 6,
+          "texto": "Pena do crime: detenção de 6 meses a 3 anos, multa e suspensão",
+          "palavraChave": "grade"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-dd-conceito",
+      "nome": "Direção defensiva: conceito e elementos",
+      "area": "Direção defensiva",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-dd-conceito-1",
+          "ordem": 1,
+          "texto": "Direção defensiva: evitar acidentes apesar das falhas dos outros e das condições adversas",
+          "palavraChave": "escudo"
+        },
+        {
+          "id": "itm-tr-dd-conceito-2",
+          "ordem": 2,
+          "texto": "Conhecimento: saber as regras e conhecer o veículo",
+          "palavraChave": "livro"
+        },
+        {
+          "id": "itm-tr-dd-conceito-3",
+          "ordem": 3,
+          "texto": "Atenção: olhar à frente, aos lados e nos retrovisores",
+          "palavraChave": "olho"
+        },
+        {
+          "id": "itm-tr-dd-conceito-4",
+          "ordem": 4,
+          "texto": "Previsão: antecipar o que os outros podem fazer",
+          "palavraChave": "bola de cristal"
+        },
+        {
+          "id": "itm-tr-dd-conceito-5",
+          "ordem": 5,
+          "texto": "Decisão: escolher a manobra certa na hora certa",
+          "palavraChave": "moeda"
+        },
+        {
+          "id": "itm-tr-dd-conceito-6",
+          "ordem": 6,
+          "texto": "Habilidade: dominar o veículo e as manobras",
+          "palavraChave": "volante"
+        },
+        {
+          "id": "itm-tr-dd-conceito-7",
+          "ordem": 7,
+          "texto": "Condições adversas: luz, tempo, via, trânsito, veículo e comportamento",
+          "palavraChave": "tempestade"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-dd-distancia",
+      "nome": "Distância e velocidade",
+      "area": "Direção defensiva",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-dd-distancia-1",
+          "ordem": 1,
+          "texto": "Distância de seguimento: pelo menos 2 segundos do veículo da frente",
+          "palavraChave": "cronômetro"
+        },
+        {
+          "id": "itm-tr-dd-distancia-2",
+          "ordem": 2,
+          "texto": "Na chuva: aumente para 4 segundos ou mais",
+          "palavraChave": "guarda-chuva"
+        },
+        {
+          "id": "itm-tr-dd-distancia-3",
+          "ordem": 3,
+          "texto": "Distância de parada = distância de reação + distância de frenagem",
+          "palavraChave": "régua"
+        },
+        {
+          "id": "itm-tr-dd-distancia-4",
+          "ordem": 4,
+          "texto": "Dobrou a velocidade: a distância de frenagem pode ficar 4 vezes maior",
+          "palavraChave": "ladeira"
+        },
+        {
+          "id": "itm-tr-dd-distancia-5",
+          "ordem": 5,
+          "texto": "Quanto maior a velocidade, menor o campo de visão",
+          "palavraChave": "binóculo"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-dd-clima",
+      "nome": "Chuva, neblina e noite",
+      "area": "Direção defensiva",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-dd-clima-1",
+          "ordem": 1,
+          "texto": "Chuva: reduza a velocidade e ligue o farol baixo",
+          "palavraChave": "chuva"
+        },
+        {
+          "id": "itm-tr-dd-clima-2",
+          "ordem": 2,
+          "texto": "Aquaplanagem: tire o pé do acelerador, segure o volante e não freie bruscamente",
+          "palavraChave": "poça"
+        },
+        {
+          "id": "itm-tr-dd-clima-3",
+          "ordem": 3,
+          "texto": "Água acima da metade da roda: não atravesse",
+          "palavraChave": "enchente"
+        },
+        {
+          "id": "itm-tr-dd-clima-4",
+          "ordem": 4,
+          "texto": "Neblina: farol baixo e de neblina, nunca o alto",
+          "palavraChave": "névoa"
+        },
+        {
+          "id": "itm-tr-dd-clima-5",
+          "ordem": 5,
+          "texto": "Noite: reduza a velocidade, porque a visão diminui",
+          "palavraChave": "lua"
+        },
+        {
+          "id": "itm-tr-dd-clima-6",
+          "ordem": 6,
+          "texto": "Ofuscado por farol alto: reduza e olhe para a margem direita da pista",
+          "palavraChave": "sol"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-dd-condutor",
+      "nome": "O condutor: sono, álcool e distração",
+      "area": "Direção defensiva",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-dd-condutor-1",
+          "ordem": 1,
+          "texto": "Sono: pare em local seguro e descanse; café não resolve",
+          "palavraChave": "travesseiro"
+        },
+        {
+          "id": "itm-tr-dd-condutor-2",
+          "ordem": 2,
+          "texto": "Viagem longa: pare para descansar a cada 2 horas",
+          "palavraChave": "rede"
+        },
+        {
+          "id": "itm-tr-dd-condutor-3",
+          "ordem": 3,
+          "texto": "Álcool: reduz reflexos, atenção e noção de distância",
+          "palavraChave": "cerveja"
+        },
+        {
+          "id": "itm-tr-dd-condutor-4",
+          "ordem": 4,
+          "texto": "Remédios: leia a bula, alguns causam sono",
+          "palavraChave": "comprimido"
+        },
+        {
+          "id": "itm-tr-dd-condutor-5",
+          "ordem": 5,
+          "texto": "Celular: a 80 km/h, 2 segundos distraído são 44 metros percorridos às cegas",
+          "palavraChave": "tela"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-dd-veiculo",
+      "nome": "Veículo: pneus, freios e equipamentos",
+      "area": "Direção defensiva",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-dd-veiculo-1",
+          "ordem": 1,
+          "texto": "Pneu: sulco mínimo de 1,6 mm",
+          "palavraChave": "pneu"
+        },
+        {
+          "id": "itm-tr-dd-veiculo-2",
+          "ordem": 2,
+          "texto": "Calibragem: confira com os pneus frios, conforme o manual",
+          "palavraChave": "calibrador"
+        },
+        {
+          "id": "itm-tr-dd-veiculo-3",
+          "ordem": 3,
+          "texto": "Freio com ABS: pise firme e não solte o pedal, mesmo que vibre",
+          "palavraChave": "pedal"
+        },
+        {
+          "id": "itm-tr-dd-veiculo-4",
+          "ordem": 4,
+          "texto": "Freio sem ABS: freie e solte aos poucos, sem travar a roda",
+          "palavraChave": "roda"
+        },
+        {
+          "id": "itm-tr-dd-veiculo-5",
+          "ordem": 5,
+          "texto": "Equipamentos obrigatórios do carro: triângulo, macaco e chave de roda",
+          "palavraChave": "macaco"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-ps-pas",
+      "nome": "PAS: ordem do socorro",
+      "area": "Primeiros socorros",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-ps-pas-1",
+          "ordem": 1,
+          "texto": "P = Proteger: sinalize o local e proteja a si e à vítima",
+          "palavraChave": "colete"
+        },
+        {
+          "id": "itm-tr-ps-pas-2",
+          "ordem": 2,
+          "texto": "A = Alertar: chame o socorro (192 ou 193) e informe o local exato",
+          "palavraChave": "telefone"
+        },
+        {
+          "id": "itm-tr-ps-pas-3",
+          "ordem": 3,
+          "texto": "S = Socorrer: ajude sem piorar o estado da vítima",
+          "palavraChave": "maca"
+        },
+        {
+          "id": "itm-tr-ps-pas-4",
+          "ordem": 4,
+          "texto": "Sinalize com pisca-alerta e triângulo atrás do veículo",
+          "palavraChave": "triângulo"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-ps-telefones",
+      "nome": "Telefones de emergência",
+      "area": "Primeiros socorros",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-ps-telefones-1",
+          "ordem": 1,
+          "texto": "192: SAMU (emergência médica)",
+          "palavraChave": "ambulância"
+        },
+        {
+          "id": "itm-tr-ps-telefones-2",
+          "ordem": 2,
+          "texto": "193: Corpo de Bombeiros (resgate, incêndio, vítima presa nas ferragens)",
+          "palavraChave": "bombeiro"
+        },
+        {
+          "id": "itm-tr-ps-telefones-3",
+          "ordem": 3,
+          "texto": "190: Polícia Militar",
+          "palavraChave": "policial"
+        },
+        {
+          "id": "itm-tr-ps-telefones-4",
+          "ordem": 4,
+          "texto": "191: Polícia Rodoviária Federal",
+          "palavraChave": "rodovia"
+        },
+        {
+          "id": "itm-tr-ps-telefones-5",
+          "ordem": 5,
+          "texto": "199: Defesa Civil",
+          "palavraChave": "barragem"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-ps-vitima",
+      "nome": "Cuidados com a vítima",
+      "area": "Primeiros socorros",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-ps-vitima-1",
+          "ordem": 1,
+          "texto": "Não mova a vítima, salvo risco de fogo ou explosão",
+          "palavraChave": "estátua"
+        },
+        {
+          "id": "itm-tr-ps-vitima-2",
+          "ordem": 2,
+          "texto": "Motociclista: não retire o capacete",
+          "palavraChave": "capacete"
+        },
+        {
+          "id": "itm-tr-ps-vitima-3",
+          "ordem": 3,
+          "texto": "Não dê água, comida nem remédio",
+          "palavraChave": "copo"
+        },
+        {
+          "id": "itm-tr-ps-vitima-4",
+          "ordem": 4,
+          "texto": "Hemorragia: pressione o ferimento com pano limpo",
+          "palavraChave": "gaze"
+        },
+        {
+          "id": "itm-tr-ps-vitima-5",
+          "ordem": 5,
+          "texto": "Objeto cravado: não retire",
+          "palavraChave": "faca"
+        },
+        {
+          "id": "itm-tr-ps-vitima-6",
+          "ordem": 6,
+          "texto": "Vítima desacordada: veja se respira",
+          "palavraChave": "espelho"
+        },
+        {
+          "id": "itm-tr-ps-vitima-7",
+          "ordem": 7,
+          "texto": "Sem respirar: ligue 192 e faça massagem cardíaca (100 a 120 compressões por minuto)",
+          "palavraChave": "coração"
+        },
+        {
+          "id": "itm-tr-ps-vitima-8",
+          "ordem": 8,
+          "texto": "Queimadura: água corrente; não estoure bolhas",
+          "palavraChave": "torneira"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-ma-poluicao",
+      "nome": "Trânsito e meio ambiente",
+      "area": "Meio ambiente e cidadania",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-ma-poluicao-1",
+          "ordem": 1,
+          "texto": "Fumaça preta: motor desregulado; manutenção em dia polui menos",
+          "palavraChave": "fumaça"
+        },
+        {
+          "id": "itm-tr-ma-poluicao-2",
+          "ordem": 2,
+          "texto": "Som alto e escapamento alterado: poluição sonora e infração",
+          "palavraChave": "alto-falante"
+        },
+        {
+          "id": "itm-tr-ma-poluicao-3",
+          "ordem": 3,
+          "texto": "Óleo, pneus e baterias: descarte só em locais apropriados",
+          "palavraChave": "óleo"
+        },
+        {
+          "id": "itm-tr-ma-poluicao-4",
+          "ordem": 4,
+          "texto": "Jogar lixo do veículo na via: infração média",
+          "palavraChave": "lixo"
+        },
+        {
+          "id": "itm-tr-ma-poluicao-5",
+          "ordem": 5,
+          "texto": "Transporte coletivo, carona e bicicleta reduzem a poluição",
+          "palavraChave": "bicicleta"
+        },
+        {
+          "id": "itm-tr-ma-poluicao-6",
+          "ordem": 6,
+          "texto": "Pneus calibrados economizam combustível e poluem menos",
+          "palavraChave": "bomba de ar"
+        }
+      ]
+    },
+    {
+      "id": "bar-tr-ma-cidadania",
+      "nome": "Convívio e cidadania no trânsito",
+      "area": "Meio ambiente e cidadania",
+      "criadoEm": "2026-12-02",
+      "itens": [
+        {
+          "id": "itm-tr-ma-cidadania-1",
+          "ordem": 1,
+          "texto": "O maior protege o menor: o carro cuida da moto, a moto da bicicleta, todos do pedestre",
+          "palavraChave": "gigante"
+        },
+        {
+          "id": "itm-tr-ma-cidadania-2",
+          "ordem": 2,
+          "texto": "Pedestre: dê a preferência na faixa e respeite o tempo de travessia",
+          "palavraChave": "faixa"
+        },
+        {
+          "id": "itm-tr-ma-cidadania-3",
+          "ordem": 3,
+          "texto": "Idosos, gestantes e pessoas com deficiência: respeite as vagas e dê tempo de travessia",
+          "palavraChave": "cadeira de rodas"
+        },
+        {
+          "id": "itm-tr-ma-cidadania-4",
+          "ordem": 4,
+          "texto": "Dê passagem e use a seta: gentileza evita conflitos",
+          "palavraChave": "seta"
+        },
+        {
+          "id": "itm-tr-ma-cidadania-5",
+          "ordem": 5,
+          "texto": "Quem infringe responde nas esferas administrativa, civil e penal",
+          "palavraChave": "juiz"
         }
       ]
     }
@@ -1643,6 +2891,1290 @@
                     "id": "no-itm-fa-6",
                     "texto": "Qc = P x (tangente de fi 1 menos tangente de fi 2)",
                     "itemId": "itm-fa-6",
+                    "filhos": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mapa-transito-sp",
+      "nome": "Prova teórica de trânsito · DETRAN-SP",
+      "criadoEm": "2026-12-02",
+      "origem": "Pesquisa em fontes públicas (Resolução CONTRAN 1.020/2025, Código de Trânsito Brasileiro, Detran-SP e portais especializados), em 02/12/2026. Confira no Detran-SP o que muda com o tempo (nota mínima, tempo de prova, taxas).",
+      "raiz": {
+        "id": "no-tr-raiz",
+        "texto": "Prova teórica de trânsito",
+        "filhos": [
+          {
+            "id": "no-tr-a-prova",
+            "texto": "A prova",
+            "filhos": [
+              {
+                "id": "no-bar-tr-prova",
+                "texto": "A prova teórica em números",
+                "baralhoId": "bar-tr-prova",
+                "filhos": [
+                  {
+                    "id": "no-itm-tr-prova-1",
+                    "texto": "30 questões de múltipla escolha",
+                    "itemId": "itm-tr-prova-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-prova-2",
+                    "texto": "4 alternativas por questão, só 1 correta",
+                    "itemId": "itm-tr-prova-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-prova-3",
+                    "texto": "20 acertos para ser aprovado (antes eram 21)",
+                    "itemId": "itm-tr-prova-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-prova-4",
+                    "texto": "Tempo: no mínimo 1 hora (o dobro em dislexia, TDAH e TEA)",
+                    "itemId": "itm-tr-prova-4",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-prova-5",
+                    "texto": "Questões sorteadas do Banco Nacional de Questões",
+                    "itemId": "itm-tr-prova-5",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-prova-6",
+                    "texto": "Reprovou: pode refazer; confira prazo e taxa no Detran-SP",
+                    "itemId": "itm-tr-prova-6",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-prova-7",
+                    "texto": "Curso teórico: sem carga horária mínima e com versão grátis no app CNH do Brasil",
+                    "itemId": "itm-tr-prova-7",
+                    "filhos": []
+                  }
+                ]
+              },
+              {
+                "id": "no-bar-tr-conteudo",
+                "texto": "O que a prova cobra",
+                "baralhoId": "bar-tr-conteudo",
+                "filhos": [
+                  {
+                    "id": "no-itm-tr-conteudo-1",
+                    "texto": "Legislação de trânsito: o tema com mais questões",
+                    "itemId": "itm-tr-conteudo-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-conteudo-2",
+                    "texto": "Direção defensiva",
+                    "itemId": "itm-tr-conteudo-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-conteudo-3",
+                    "texto": "Primeiros socorros",
+                    "itemId": "itm-tr-conteudo-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-conteudo-4",
+                    "texto": "Meio ambiente e cidadania",
+                    "itemId": "itm-tr-conteudo-4",
+                    "filhos": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "no-tr-leg",
+            "texto": "Legislação de trânsito",
+            "filhos": [
+              {
+                "id": "no-tr-hab",
+                "texto": "Habilitação",
+                "filhos": [
+                  {
+                    "id": "no-bar-tr-categorias",
+                    "texto": "Categorias da CNH",
+                    "baralhoId": "bar-tr-categorias",
+                    "filhos": [
+                      {
+                        "id": "no-itm-tr-categorias-1",
+                        "texto": "ACC: ciclomotor (até 50 cm³)",
+                        "itemId": "itm-tr-categorias-1",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-categorias-2",
+                        "texto": "A: moto, motoneta e triciclo",
+                        "itemId": "itm-tr-categorias-2",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-categorias-3",
+                        "texto": "B: carro de até 3.500 kg e 8 lugares (fora o motorista)",
+                        "itemId": "itm-tr-categorias-3",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-categorias-4",
+                        "texto": "C: veículo de carga acima de 3.500 kg",
+                        "itemId": "itm-tr-categorias-4",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-categorias-5",
+                        "texto": "D: transporte de passageiros com mais de 8 lugares",
+                        "itemId": "itm-tr-categorias-5",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-categorias-6",
+                        "texto": "E: combinação com reboque de 6.000 kg ou mais",
+                        "itemId": "itm-tr-categorias-6",
+                        "filhos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "no-bar-tr-validade",
+                    "texto": "Idade, permissão e validade da CNH",
+                    "baralhoId": "bar-tr-validade",
+                    "filhos": [
+                      {
+                        "id": "no-itm-tr-validade-1",
+                        "texto": "Idade mínima para dirigir: 18 anos completos",
+                        "itemId": "itm-tr-validade-1",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-validade-2",
+                        "texto": "Começa com a PPD (Permissão para Dirigir), que vale 1 ano",
+                        "itemId": "itm-tr-validade-2",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-validade-3",
+                        "texto": "CNH definitiva: sem infração grave ou gravíssima e sem reincidir em média durante a PPD",
+                        "itemId": "itm-tr-validade-3",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-validade-4",
+                        "texto": "Validade da CNH: 10 anos até 49 anos de idade",
+                        "itemId": "itm-tr-validade-4",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-validade-5",
+                        "texto": "Validade da CNH: 5 anos de 50 a 69 anos",
+                        "itemId": "itm-tr-validade-5",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-validade-6",
+                        "texto": "Validade da CNH: 3 anos a partir dos 70 anos",
+                        "itemId": "itm-tr-validade-6",
+                        "filhos": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "no-tr-circ",
+                "texto": "Circulação",
+                "filhos": [
+                  {
+                    "id": "no-bar-tr-vel-urbana",
+                    "texto": "Velocidade máxima em vias urbanas (sem placa)",
+                    "baralhoId": "bar-tr-vel-urbana",
+                    "filhos": [
+                      {
+                        "id": "no-itm-tr-vel-urbana-1",
+                        "texto": "Via de trânsito rápido: 80 km/h",
+                        "itemId": "itm-tr-vel-urbana-1",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-vel-urbana-2",
+                        "texto": "Via arterial: 60 km/h",
+                        "itemId": "itm-tr-vel-urbana-2",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-vel-urbana-3",
+                        "texto": "Via coletora: 40 km/h",
+                        "itemId": "itm-tr-vel-urbana-3",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-vel-urbana-4",
+                        "texto": "Via local: 30 km/h",
+                        "itemId": "itm-tr-vel-urbana-4",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-vel-urbana-5",
+                        "texto": "Se houver placa de velocidade, vale a placa",
+                        "itemId": "itm-tr-vel-urbana-5",
+                        "filhos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "no-bar-tr-vel-rodovia",
+                    "texto": "Velocidade máxima em rodovias e estradas (sem placa)",
+                    "baralhoId": "bar-tr-vel-rodovia",
+                    "filhos": [
+                      {
+                        "id": "no-itm-tr-vel-rodovia-1",
+                        "texto": "Rodovia de pista dupla: 110 km/h para carro, camioneta e moto",
+                        "itemId": "itm-tr-vel-rodovia-1",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-vel-rodovia-2",
+                        "texto": "Rodovia de pista dupla: 90 km/h para os demais veículos",
+                        "itemId": "itm-tr-vel-rodovia-2",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-vel-rodovia-3",
+                        "texto": "Rodovia de pista simples: 100 km/h para carro, camioneta e moto",
+                        "itemId": "itm-tr-vel-rodovia-3",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-vel-rodovia-4",
+                        "texto": "Rodovia de pista simples: 90 km/h para os demais veículos",
+                        "itemId": "itm-tr-vel-rodovia-4",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-vel-rodovia-5",
+                        "texto": "Estrada (sem pavimento): 60 km/h",
+                        "itemId": "itm-tr-vel-rodovia-5",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-vel-rodovia-6",
+                        "texto": "A placa de velocidade manda mais que esses limites",
+                        "itemId": "itm-tr-vel-rodovia-6",
+                        "filhos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "no-bar-tr-vias",
+                    "texto": "Tipos de via",
+                    "baralhoId": "bar-tr-vias",
+                    "filhos": [
+                      {
+                        "id": "no-itm-tr-vias-1",
+                        "texto": "Via de trânsito rápido: sem cruzamentos em nível e sem acesso direto aos lotes",
+                        "itemId": "itm-tr-vias-1",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-vias-2",
+                        "texto": "Via arterial: cruzamentos em nível, em geral com semáforo, liga as regiões da cidade",
+                        "itemId": "itm-tr-vias-2",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-vias-3",
+                        "texto": "Via coletora: recolhe o trânsito das vias locais e leva às arteriais e de trânsito rápido",
+                        "itemId": "itm-tr-vias-3",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-vias-4",
+                        "texto": "Via local: cruzamentos sem semáforo, só para acesso às casas e áreas restritas",
+                        "itemId": "itm-tr-vias-4",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-vias-5",
+                        "texto": "Vias rurais: rodovias (pavimentadas) e estradas (sem pavimento)",
+                        "itemId": "itm-tr-vias-5",
+                        "filhos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "no-bar-tr-preferencia",
+                    "texto": "Preferência de passagem",
+                    "baralhoId": "bar-tr-preferencia",
+                    "filhos": [
+                      {
+                        "id": "no-itm-tr-preferencia-1",
+                        "texto": "Pedestre na faixa: o veículo para e dá a preferência",
+                        "itemId": "itm-tr-preferencia-1",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-preferencia-2",
+                        "texto": "Rotatória: tem preferência quem já está circulando nela",
+                        "itemId": "itm-tr-preferencia-2",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-preferencia-3",
+                        "texto": "Cruzamento sem sinalização: preferência de quem vem pela direita",
+                        "itemId": "itm-tr-preferencia-3",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-preferencia-4",
+                        "texto": "Ambulância, bombeiros e polícia com sirene e luz piscando: dê passagem",
+                        "itemId": "itm-tr-preferencia-4",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-preferencia-5",
+                        "texto": "Os maiores protegem os menores e os motorizados protegem os não motorizados",
+                        "itemId": "itm-tr-preferencia-5",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-preferencia-6",
+                        "texto": "Ao passar por ciclista: mantenha 1,5 m de distância lateral",
+                        "itemId": "itm-tr-preferencia-6",
+                        "filhos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "no-bar-tr-conduta",
+                    "texto": "Regras de circulação e conduta",
+                    "baralhoId": "bar-tr-conduta",
+                    "filhos": [
+                      {
+                        "id": "no-itm-tr-conduta-1",
+                        "texto": "Ultrapasse sempre pela esquerda",
+                        "itemId": "itm-tr-conduta-1",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-conduta-2",
+                        "texto": "Ultrapassagem proibida: curvas, pontes, cruzamentos e onde há linha contínua",
+                        "itemId": "itm-tr-conduta-2",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-conduta-3",
+                        "texto": "Farol baixo: à noite, em túneis e nas rodovias fora da cidade, mesmo de dia",
+                        "itemId": "itm-tr-conduta-3",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-conduta-4",
+                        "texto": "Farol alto: só em via sem iluminação, sem veículo à frente ou vindo de frente",
+                        "itemId": "itm-tr-conduta-4",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-conduta-5",
+                        "texto": "Pisca-alerta: emergência ou veículo parado em situação de risco",
+                        "itemId": "itm-tr-conduta-5",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-conduta-6",
+                        "texto": "Buzina: toques breves, só para advertir",
+                        "itemId": "itm-tr-conduta-6",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-conduta-7",
+                        "texto": "Cinto de segurança: obrigatório para todos os ocupantes",
+                        "itemId": "itm-tr-conduta-7",
+                        "filhos": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "no-tr-sinal",
+                "texto": "Sinalização",
+                "filhos": [
+                  {
+                    "id": "no-bar-tr-tipos-sinal",
+                    "texto": "Tipos de sinalização",
+                    "baralhoId": "bar-tr-tipos-sinal",
+                    "filhos": [
+                      {
+                        "id": "no-itm-tr-tipos-sinal-1",
+                        "texto": "Vertical: as placas",
+                        "itemId": "itm-tr-tipos-sinal-1",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-tipos-sinal-2",
+                        "texto": "Horizontal: as marcas no pavimento",
+                        "itemId": "itm-tr-tipos-sinal-2",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-tipos-sinal-3",
+                        "texto": "Dispositivos auxiliares: cones, tachas e balizadores",
+                        "itemId": "itm-tr-tipos-sinal-3",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-tipos-sinal-4",
+                        "texto": "Luminosa: os semáforos",
+                        "itemId": "itm-tr-tipos-sinal-4",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-tipos-sinal-5",
+                        "texto": "Sonora: os apitos",
+                        "itemId": "itm-tr-tipos-sinal-5",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-tipos-sinal-6",
+                        "texto": "Gestos do agente de trânsito e do condutor",
+                        "itemId": "itm-tr-tipos-sinal-6",
+                        "filhos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "no-bar-tr-prevalencia",
+                    "texto": "Quem manda mais na sinalização",
+                    "baralhoId": "bar-tr-prevalencia",
+                    "filhos": [
+                      {
+                        "id": "no-itm-tr-prevalencia-1",
+                        "texto": "1º: as ordens do agente de trânsito",
+                        "itemId": "itm-tr-prevalencia-1",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-prevalencia-2",
+                        "texto": "2º: o semáforo",
+                        "itemId": "itm-tr-prevalencia-2",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-prevalencia-3",
+                        "texto": "3º: as placas e as marcas no pavimento",
+                        "itemId": "itm-tr-prevalencia-3",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-prevalencia-4",
+                        "texto": "4º: as regras gerais de circulação",
+                        "itemId": "itm-tr-prevalencia-4",
+                        "filhos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "no-bar-tr-placas",
+                    "texto": "Placas: formas e cores",
+                    "baralhoId": "bar-tr-placas",
+                    "filhos": [
+                      {
+                        "id": "no-itm-tr-placas-1",
+                        "texto": "Regulamentação: círculo com borda vermelha (proíbe ou obriga)",
+                        "itemId": "itm-tr-placas-1",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-placas-2",
+                        "texto": "Advertência: losango amarelo (perigo à frente)",
+                        "itemId": "itm-tr-placas-2",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-placas-3",
+                        "texto": "Indicação: retangulares, orientam o caminho e os serviços (verde, azul, marrom)",
+                        "itemId": "itm-tr-placas-3",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-placas-4",
+                        "texto": "R-1 Pare: octogonal e vermelha",
+                        "itemId": "itm-tr-placas-4",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-placas-5",
+                        "texto": "R-2 Dê a preferência: triângulo com a ponta para baixo",
+                        "itemId": "itm-tr-placas-5",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-placas-6",
+                        "texto": "Obras e desvios: laranja",
+                        "itemId": "itm-tr-placas-6",
+                        "filhos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "no-bar-tr-faixas",
+                    "texto": "Faixas e linhas do pavimento",
+                    "baralhoId": "bar-tr-faixas",
+                    "filhos": [
+                      {
+                        "id": "no-itm-tr-faixas-1",
+                        "texto": "Linha amarela: separa sentidos opostos",
+                        "itemId": "itm-tr-faixas-1",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-faixas-2",
+                        "texto": "Linha branca: separa fluxos do mesmo sentido",
+                        "itemId": "itm-tr-faixas-2",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-faixas-3",
+                        "texto": "Linha contínua: não pode ultrapassar",
+                        "itemId": "itm-tr-faixas-3",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-faixas-4",
+                        "texto": "Linha tracejada: ultrapassagem permitida com segurança",
+                        "itemId": "itm-tr-faixas-4",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-faixas-5",
+                        "texto": "Linha dupla contínua amarela: ultrapassagem proibida nos dois sentidos",
+                        "itemId": "itm-tr-faixas-5",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-faixas-6",
+                        "texto": "Linha de retenção (branca): é onde o veículo deve parar",
+                        "itemId": "itm-tr-faixas-6",
+                        "filhos": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "no-tr-infr",
+                "texto": "Infrações e penalidades",
+                "filhos": [
+                  {
+                    "id": "no-bar-tr-gravidade",
+                    "texto": "Gravidade, pontos e multa",
+                    "baralhoId": "bar-tr-gravidade",
+                    "filhos": [
+                      {
+                        "id": "no-itm-tr-gravidade-1",
+                        "texto": "Leve: 3 pontos, R$ 88,38",
+                        "itemId": "itm-tr-gravidade-1",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-gravidade-2",
+                        "texto": "Média: 4 pontos, R$ 130,16",
+                        "itemId": "itm-tr-gravidade-2",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-gravidade-3",
+                        "texto": "Grave: 5 pontos, R$ 195,23",
+                        "itemId": "itm-tr-gravidade-3",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-gravidade-4",
+                        "texto": "Gravíssima: 7 pontos, R$ 293,47",
+                        "itemId": "itm-tr-gravidade-4",
+                        "filhos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "no-bar-tr-suspensao",
+                    "texto": "Suspensão por pontos (em 12 meses)",
+                    "baralhoId": "bar-tr-suspensao",
+                    "filhos": [
+                      {
+                        "id": "no-itm-tr-suspensao-1",
+                        "texto": "Nenhuma gravíssima: suspende ao atingir 40 pontos",
+                        "itemId": "itm-tr-suspensao-1",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-suspensao-2",
+                        "texto": "Uma gravíssima: suspende ao atingir 30 pontos",
+                        "itemId": "itm-tr-suspensao-2",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-suspensao-3",
+                        "texto": "Duas ou mais gravíssimas: suspende ao atingir 20 pontos",
+                        "itemId": "itm-tr-suspensao-3",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-suspensao-4",
+                        "texto": "Motorista profissional (EAR): limite de 40 pontos",
+                        "itemId": "itm-tr-suspensao-4",
+                        "filhos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "no-bar-tr-penalidades",
+                    "texto": "Penalidades do CTB",
+                    "baralhoId": "bar-tr-penalidades",
+                    "filhos": [
+                      {
+                        "id": "no-itm-tr-penalidades-1",
+                        "texto": "Advertência por escrito",
+                        "itemId": "itm-tr-penalidades-1",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-penalidades-2",
+                        "texto": "Multa",
+                        "itemId": "itm-tr-penalidades-2",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-penalidades-3",
+                        "texto": "Suspensão do direito de dirigir",
+                        "itemId": "itm-tr-penalidades-3",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-penalidades-4",
+                        "texto": "Apreensão do veículo",
+                        "itemId": "itm-tr-penalidades-4",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-penalidades-5",
+                        "texto": "Cassação da CNH",
+                        "itemId": "itm-tr-penalidades-5",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-penalidades-6",
+                        "texto": "Curso de reciclagem",
+                        "itemId": "itm-tr-penalidades-6",
+                        "filhos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "no-bar-tr-medidas",
+                    "texto": "Medidas administrativas",
+                    "baralhoId": "bar-tr-medidas",
+                    "filhos": [
+                      {
+                        "id": "no-itm-tr-medidas-1",
+                        "texto": "Retenção do veículo",
+                        "itemId": "itm-tr-medidas-1",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-medidas-2",
+                        "texto": "Remoção do veículo",
+                        "itemId": "itm-tr-medidas-2",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-medidas-3",
+                        "texto": "Recolhimento da CNH",
+                        "itemId": "itm-tr-medidas-3",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-medidas-4",
+                        "texto": "Recolhimento do CRLV",
+                        "itemId": "itm-tr-medidas-4",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-medidas-5",
+                        "texto": "Transbordo do excesso de carga ou de passageiros",
+                        "itemId": "itm-tr-medidas-5",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-medidas-6",
+                        "texto": "Teste de alcoolemia ou perícia",
+                        "itemId": "itm-tr-medidas-6",
+                        "filhos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "no-bar-tr-infracoes",
+                    "texto": "Infrações que mais caem",
+                    "baralhoId": "bar-tr-infracoes",
+                    "filhos": [
+                      {
+                        "id": "no-itm-tr-infracoes-1",
+                        "texto": "Avançar o sinal vermelho: gravíssima (7 pontos)",
+                        "itemId": "itm-tr-infracoes-1",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-infracoes-2",
+                        "texto": "Celular na mão ao dirigir: gravíssima (7 pontos)",
+                        "itemId": "itm-tr-infracoes-2",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-infracoes-3",
+                        "texto": "Fones de ouvido ao dirigir: média (4 pontos)",
+                        "itemId": "itm-tr-infracoes-3",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-infracoes-4",
+                        "texto": "Sem cinto de segurança: grave (5 pontos)",
+                        "itemId": "itm-tr-infracoes-4",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-infracoes-5",
+                        "texto": "Moto sem capacete: gravíssima (7 pontos)",
+                        "itemId": "itm-tr-infracoes-5",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-infracoes-6",
+                        "texto": "Criança sem cadeirinha ou assento adequado: gravíssima (7 pontos)",
+                        "itemId": "itm-tr-infracoes-6",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-infracoes-7",
+                        "texto": "Não dar preferência ao pedestre na faixa: gravíssima (7 pontos)",
+                        "itemId": "itm-tr-infracoes-7",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-infracoes-8",
+                        "texto": "Dirigir sem CNH: gravíssima com multa ×3 (R$ 880,41)",
+                        "itemId": "itm-tr-infracoes-8",
+                        "filhos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "no-bar-tr-excesso",
+                    "texto": "Excesso de velocidade: gravidade",
+                    "baralhoId": "bar-tr-excesso",
+                    "filhos": [
+                      {
+                        "id": "no-itm-tr-excesso-1",
+                        "texto": "Até 20% acima do limite: média (4 pontos)",
+                        "itemId": "itm-tr-excesso-1",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-excesso-2",
+                        "texto": "De 20% a 50% acima do limite: grave (5 pontos)",
+                        "itemId": "itm-tr-excesso-2",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-excesso-3",
+                        "texto": "Mais de 50% acima do limite: gravíssima ×3 (R$ 880,41) e suspensão",
+                        "itemId": "itm-tr-excesso-3",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-excesso-4",
+                        "texto": "Andar abaixo da metade da velocidade máxima, atrapalhando o trânsito: média",
+                        "itemId": "itm-tr-excesso-4",
+                        "filhos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "no-bar-tr-lei-seca",
+                    "texto": "Lei Seca",
+                    "baralhoId": "bar-tr-lei-seca",
+                    "filhos": [
+                      {
+                        "id": "no-itm-tr-lei-seca-1",
+                        "texto": "Dirigir sob efeito de álcool: gravíssima com multa ×10 (R$ 2.934,70)",
+                        "itemId": "itm-tr-lei-seca-1",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-lei-seca-2",
+                        "texto": "Suspensão do direito de dirigir por 12 meses",
+                        "itemId": "itm-tr-lei-seca-2",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-lei-seca-3",
+                        "texto": "Recusar o bafômetro: mesma multa e mesma suspensão",
+                        "itemId": "itm-tr-lei-seca-3",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-lei-seca-4",
+                        "texto": "Reincidência em 12 meses: multa em dobro",
+                        "itemId": "itm-tr-lei-seca-4",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-lei-seca-5",
+                        "texto": "Crime (art. 306): a partir de 0,3 mg de álcool por litro de ar ou 6 decigramas por litro de sangue",
+                        "itemId": "itm-tr-lei-seca-5",
+                        "filhos": []
+                      },
+                      {
+                        "id": "no-itm-tr-lei-seca-6",
+                        "texto": "Pena do crime: detenção de 6 meses a 3 anos, multa e suspensão",
+                        "itemId": "itm-tr-lei-seca-6",
+                        "filhos": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "no-tr-dd",
+            "texto": "Direção defensiva",
+            "filhos": [
+              {
+                "id": "no-bar-tr-dd-conceito",
+                "texto": "Direção defensiva: conceito e elementos",
+                "baralhoId": "bar-tr-dd-conceito",
+                "filhos": [
+                  {
+                    "id": "no-itm-tr-dd-conceito-1",
+                    "texto": "Direção defensiva: evitar acidentes apesar das falhas dos outros e das condições adversas",
+                    "itemId": "itm-tr-dd-conceito-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-dd-conceito-2",
+                    "texto": "Conhecimento: saber as regras e conhecer o veículo",
+                    "itemId": "itm-tr-dd-conceito-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-dd-conceito-3",
+                    "texto": "Atenção: olhar à frente, aos lados e nos retrovisores",
+                    "itemId": "itm-tr-dd-conceito-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-dd-conceito-4",
+                    "texto": "Previsão: antecipar o que os outros podem fazer",
+                    "itemId": "itm-tr-dd-conceito-4",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-dd-conceito-5",
+                    "texto": "Decisão: escolher a manobra certa na hora certa",
+                    "itemId": "itm-tr-dd-conceito-5",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-dd-conceito-6",
+                    "texto": "Habilidade: dominar o veículo e as manobras",
+                    "itemId": "itm-tr-dd-conceito-6",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-dd-conceito-7",
+                    "texto": "Condições adversas: luz, tempo, via, trânsito, veículo e comportamento",
+                    "itemId": "itm-tr-dd-conceito-7",
+                    "filhos": []
+                  }
+                ]
+              },
+              {
+                "id": "no-bar-tr-dd-distancia",
+                "texto": "Distância e velocidade",
+                "baralhoId": "bar-tr-dd-distancia",
+                "filhos": [
+                  {
+                    "id": "no-itm-tr-dd-distancia-1",
+                    "texto": "Distância de seguimento: pelo menos 2 segundos do veículo da frente",
+                    "itemId": "itm-tr-dd-distancia-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-dd-distancia-2",
+                    "texto": "Na chuva: aumente para 4 segundos ou mais",
+                    "itemId": "itm-tr-dd-distancia-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-dd-distancia-3",
+                    "texto": "Distância de parada = distância de reação + distância de frenagem",
+                    "itemId": "itm-tr-dd-distancia-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-dd-distancia-4",
+                    "texto": "Dobrou a velocidade: a distância de frenagem pode ficar 4 vezes maior",
+                    "itemId": "itm-tr-dd-distancia-4",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-dd-distancia-5",
+                    "texto": "Quanto maior a velocidade, menor o campo de visão",
+                    "itemId": "itm-tr-dd-distancia-5",
+                    "filhos": []
+                  }
+                ]
+              },
+              {
+                "id": "no-bar-tr-dd-clima",
+                "texto": "Chuva, neblina e noite",
+                "baralhoId": "bar-tr-dd-clima",
+                "filhos": [
+                  {
+                    "id": "no-itm-tr-dd-clima-1",
+                    "texto": "Chuva: reduza a velocidade e ligue o farol baixo",
+                    "itemId": "itm-tr-dd-clima-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-dd-clima-2",
+                    "texto": "Aquaplanagem: tire o pé do acelerador, segure o volante e não freie bruscamente",
+                    "itemId": "itm-tr-dd-clima-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-dd-clima-3",
+                    "texto": "Água acima da metade da roda: não atravesse",
+                    "itemId": "itm-tr-dd-clima-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-dd-clima-4",
+                    "texto": "Neblina: farol baixo e de neblina, nunca o alto",
+                    "itemId": "itm-tr-dd-clima-4",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-dd-clima-5",
+                    "texto": "Noite: reduza a velocidade, porque a visão diminui",
+                    "itemId": "itm-tr-dd-clima-5",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-dd-clima-6",
+                    "texto": "Ofuscado por farol alto: reduza e olhe para a margem direita da pista",
+                    "itemId": "itm-tr-dd-clima-6",
+                    "filhos": []
+                  }
+                ]
+              },
+              {
+                "id": "no-bar-tr-dd-condutor",
+                "texto": "O condutor: sono, álcool e distração",
+                "baralhoId": "bar-tr-dd-condutor",
+                "filhos": [
+                  {
+                    "id": "no-itm-tr-dd-condutor-1",
+                    "texto": "Sono: pare em local seguro e descanse; café não resolve",
+                    "itemId": "itm-tr-dd-condutor-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-dd-condutor-2",
+                    "texto": "Viagem longa: pare para descansar a cada 2 horas",
+                    "itemId": "itm-tr-dd-condutor-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-dd-condutor-3",
+                    "texto": "Álcool: reduz reflexos, atenção e noção de distância",
+                    "itemId": "itm-tr-dd-condutor-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-dd-condutor-4",
+                    "texto": "Remédios: leia a bula, alguns causam sono",
+                    "itemId": "itm-tr-dd-condutor-4",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-dd-condutor-5",
+                    "texto": "Celular: a 80 km/h, 2 segundos distraído são 44 metros percorridos às cegas",
+                    "itemId": "itm-tr-dd-condutor-5",
+                    "filhos": []
+                  }
+                ]
+              },
+              {
+                "id": "no-bar-tr-dd-veiculo",
+                "texto": "Veículo: pneus, freios e equipamentos",
+                "baralhoId": "bar-tr-dd-veiculo",
+                "filhos": [
+                  {
+                    "id": "no-itm-tr-dd-veiculo-1",
+                    "texto": "Pneu: sulco mínimo de 1,6 mm",
+                    "itemId": "itm-tr-dd-veiculo-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-dd-veiculo-2",
+                    "texto": "Calibragem: confira com os pneus frios, conforme o manual",
+                    "itemId": "itm-tr-dd-veiculo-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-dd-veiculo-3",
+                    "texto": "Freio com ABS: pise firme e não solte o pedal, mesmo que vibre",
+                    "itemId": "itm-tr-dd-veiculo-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-dd-veiculo-4",
+                    "texto": "Freio sem ABS: freie e solte aos poucos, sem travar a roda",
+                    "itemId": "itm-tr-dd-veiculo-4",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-dd-veiculo-5",
+                    "texto": "Equipamentos obrigatórios do carro: triângulo, macaco e chave de roda",
+                    "itemId": "itm-tr-dd-veiculo-5",
+                    "filhos": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "no-tr-ps",
+            "texto": "Primeiros socorros",
+            "filhos": [
+              {
+                "id": "no-bar-tr-ps-pas",
+                "texto": "PAS: ordem do socorro",
+                "baralhoId": "bar-tr-ps-pas",
+                "filhos": [
+                  {
+                    "id": "no-itm-tr-ps-pas-1",
+                    "texto": "P = Proteger: sinalize o local e proteja a si e à vítima",
+                    "itemId": "itm-tr-ps-pas-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-ps-pas-2",
+                    "texto": "A = Alertar: chame o socorro (192 ou 193) e informe o local exato",
+                    "itemId": "itm-tr-ps-pas-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-ps-pas-3",
+                    "texto": "S = Socorrer: ajude sem piorar o estado da vítima",
+                    "itemId": "itm-tr-ps-pas-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-ps-pas-4",
+                    "texto": "Sinalize com pisca-alerta e triângulo atrás do veículo",
+                    "itemId": "itm-tr-ps-pas-4",
+                    "filhos": []
+                  }
+                ]
+              },
+              {
+                "id": "no-bar-tr-ps-telefones",
+                "texto": "Telefones de emergência",
+                "baralhoId": "bar-tr-ps-telefones",
+                "filhos": [
+                  {
+                    "id": "no-itm-tr-ps-telefones-1",
+                    "texto": "192: SAMU (emergência médica)",
+                    "itemId": "itm-tr-ps-telefones-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-ps-telefones-2",
+                    "texto": "193: Corpo de Bombeiros (resgate, incêndio, vítima presa nas ferragens)",
+                    "itemId": "itm-tr-ps-telefones-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-ps-telefones-3",
+                    "texto": "190: Polícia Militar",
+                    "itemId": "itm-tr-ps-telefones-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-ps-telefones-4",
+                    "texto": "191: Polícia Rodoviária Federal",
+                    "itemId": "itm-tr-ps-telefones-4",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-ps-telefones-5",
+                    "texto": "199: Defesa Civil",
+                    "itemId": "itm-tr-ps-telefones-5",
+                    "filhos": []
+                  }
+                ]
+              },
+              {
+                "id": "no-bar-tr-ps-vitima",
+                "texto": "Cuidados com a vítima",
+                "baralhoId": "bar-tr-ps-vitima",
+                "filhos": [
+                  {
+                    "id": "no-itm-tr-ps-vitima-1",
+                    "texto": "Não mova a vítima, salvo risco de fogo ou explosão",
+                    "itemId": "itm-tr-ps-vitima-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-ps-vitima-2",
+                    "texto": "Motociclista: não retire o capacete",
+                    "itemId": "itm-tr-ps-vitima-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-ps-vitima-3",
+                    "texto": "Não dê água, comida nem remédio",
+                    "itemId": "itm-tr-ps-vitima-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-ps-vitima-4",
+                    "texto": "Hemorragia: pressione o ferimento com pano limpo",
+                    "itemId": "itm-tr-ps-vitima-4",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-ps-vitima-5",
+                    "texto": "Objeto cravado: não retire",
+                    "itemId": "itm-tr-ps-vitima-5",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-ps-vitima-6",
+                    "texto": "Vítima desacordada: veja se respira",
+                    "itemId": "itm-tr-ps-vitima-6",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-ps-vitima-7",
+                    "texto": "Sem respirar: ligue 192 e faça massagem cardíaca (100 a 120 compressões por minuto)",
+                    "itemId": "itm-tr-ps-vitima-7",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-ps-vitima-8",
+                    "texto": "Queimadura: água corrente; não estoure bolhas",
+                    "itemId": "itm-tr-ps-vitima-8",
+                    "filhos": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "no-tr-ma",
+            "texto": "Meio ambiente e cidadania",
+            "filhos": [
+              {
+                "id": "no-bar-tr-ma-poluicao",
+                "texto": "Trânsito e meio ambiente",
+                "baralhoId": "bar-tr-ma-poluicao",
+                "filhos": [
+                  {
+                    "id": "no-itm-tr-ma-poluicao-1",
+                    "texto": "Fumaça preta: motor desregulado; manutenção em dia polui menos",
+                    "itemId": "itm-tr-ma-poluicao-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-ma-poluicao-2",
+                    "texto": "Som alto e escapamento alterado: poluição sonora e infração",
+                    "itemId": "itm-tr-ma-poluicao-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-ma-poluicao-3",
+                    "texto": "Óleo, pneus e baterias: descarte só em locais apropriados",
+                    "itemId": "itm-tr-ma-poluicao-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-ma-poluicao-4",
+                    "texto": "Jogar lixo do veículo na via: infração média",
+                    "itemId": "itm-tr-ma-poluicao-4",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-ma-poluicao-5",
+                    "texto": "Transporte coletivo, carona e bicicleta reduzem a poluição",
+                    "itemId": "itm-tr-ma-poluicao-5",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-ma-poluicao-6",
+                    "texto": "Pneus calibrados economizam combustível e poluem menos",
+                    "itemId": "itm-tr-ma-poluicao-6",
+                    "filhos": []
+                  }
+                ]
+              },
+              {
+                "id": "no-bar-tr-ma-cidadania",
+                "texto": "Convívio e cidadania no trânsito",
+                "baralhoId": "bar-tr-ma-cidadania",
+                "filhos": [
+                  {
+                    "id": "no-itm-tr-ma-cidadania-1",
+                    "texto": "O maior protege o menor: o carro cuida da moto, a moto da bicicleta, todos do pedestre",
+                    "itemId": "itm-tr-ma-cidadania-1",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-ma-cidadania-2",
+                    "texto": "Pedestre: dê a preferência na faixa e respeite o tempo de travessia",
+                    "itemId": "itm-tr-ma-cidadania-2",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-ma-cidadania-3",
+                    "texto": "Idosos, gestantes e pessoas com deficiência: respeite as vagas e dê tempo de travessia",
+                    "itemId": "itm-tr-ma-cidadania-3",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-ma-cidadania-4",
+                    "texto": "Dê passagem e use a seta: gentileza evita conflitos",
+                    "itemId": "itm-tr-ma-cidadania-4",
+                    "filhos": []
+                  },
+                  {
+                    "id": "no-itm-tr-ma-cidadania-5",
+                    "texto": "Quem infringe responde nas esferas administrativa, civil e penal",
+                    "itemId": "itm-tr-ma-cidadania-5",
                     "filhos": []
                   }
                 ]

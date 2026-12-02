@@ -7,7 +7,7 @@
  * baixarem a versão nova.
  */
 
-const VERSAO = 'pm-v7';
+const VERSAO = 'pm-v8';
 const ARQUIVOS = [
   './',
   'index.html',
